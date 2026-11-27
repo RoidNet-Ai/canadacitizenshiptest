@@ -1,0 +1,34 @@
+/// Unified app configuration. App metadata and external links live here;
+/// nothing is hardcoded elsewhere.
+class AppConfig {
+  static const String appName = 'Canadian Citizenship Test Prep';
+  static const String shortName = 'Citizen Prep';
+  static const String packageName = 'com.roidnet.canadacitizenshiptest';
+
+  static String get packageSuffix =>
+      packageName.replaceFirst('com.roidnet.', '');
+
+  // Feature flags (hooks ready; no live third-party keys in this build).
+  static const bool adsEnabled = false; // AdConfig holds the hook points
+  static const bool iapEnabled = false; // IAPConfig holds the hook points
+
+  static String get privacyPolicyUrl =>
+      'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';
+  static String get termsOfUseUrl =>
+      'https://roidnet.com/links/app-terms.html?utm_source=$packageSuffix';
+
+  static const String supportEmail = 'info@roidnet.com';
+  static const String developerName = 'RoidNet';
+
+  static String get playStoreUrl =>
+      'https://play.google.com/store/apps/details?id=$packageName';
+
+  // Official sources linked inside the app.
+  static const String studyGuideUrl =
+      'https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html';
+  static const String testInfoUrl =
+      'https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/study.html';
+  static const String oathUrl =
+      'https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/oath-citizenship.html';
+  static const String electionsUrl = 'https://www.elections.ca';
+}

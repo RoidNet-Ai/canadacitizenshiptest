@@ -1,0 +1,118 @@
+# type | chapter | level | question | correct | wrong1 | wrong2 | wrong3 | explanation   (tf: statement | T/F | explanation). A trailing "~" in the explanation marks a time-sensitive fact.
+mc|apply|1|At what age are applicants exempt from writing the citizenship knowledge test?|55 and over|18 and over|40 and over|65 and over|Applicants aged 55 or older do not need to write the test.
+mc|apply|1|Which two things does the citizenship test check?|Knowledge of Canada and adequate English or French|Work history and tax record|Family ties and property owned|Sports knowledge and arts skills|The test covers knowledge of Canada, plus language ability shown in English or French.
+mc|apply|1|How many questions are on the official citizenship test?|20|10|30|50|The test has 20 multiple choice or true-or-false questions.
+mc|apply|1|How many of the 20 questions must be answered correctly to pass?|15|10|12|18|IRCC sets the passing score at 15 out of 20.
+mc|apply|2|How long do you get to complete the official test?|45 minutes|20 minutes|90 minutes|2 hours|The test is 45 minutes long.
+mc|apply|2|How many chances do you get to pass the citizenship test?|Three|One|Two|Five|IRCC allows up to three attempts at the test.
+mc|apply|1|What do you receive after passing the test and meeting every other requirement?|A Notice to Appear to Take the Oath of Citizenship|A passport on the spot|A voter card|A driver licence|The notice gives the date, time and place of the ceremony.
+mc|apply|1|What do you receive at the citizenship ceremony?|A Canadian Citizenship Certificate|A bank card|A health card|A tax number|After taking the oath and signing the oath form you receive your certificate.
+mc|apply|2|Who is named in the Oath of Citizenship as the person you are faithful to?|The Sovereign (currently King Charles the Third)|The Prime Minister|The Governor General|The flag and the Constitution|Canadians swear allegiance to the Sovereign, who personifies Canada, not to a flag or a document.~
+mc|apply|2|Which promise is part of the Oath of Citizenship?|To observe the laws of Canada and fulfil duties as a citizen|To vote in every election|To join the military|To pay off all personal debts|The oath includes observing Canada's laws, including the Constitution, and fulfilling your duties.
+tf|apply|1|The citizenship test can be taken in English or in French.|T|IRCC offers the test in either official language.
+tf|apply|2|Language ability is tested with separate grammar questions on the 20-question test.|F|The test is about Canada. A citizenship officer notes your language ability, for example at an interview.
+mc|rights|1|Which year was the Constitution amended to entrench the Canadian Charter of Rights and Freedoms?|1982|1867|1931|1960|Queen Elizabeth II proclaimed the amended Constitution in Ottawa in 1982.
+mc|rights|2|Which Canadian legal principle protects a person from unlawful detention by the state?|Habeas corpus|Responsible government|Royal assent|Multiculturalism|Habeas corpus comes from English common law.
+mc|rights|2|What 1215 document is part of the 800-year tradition of ordered liberty behind Canada's rights?|Magna Carta|Bill of Rights of 1982|Royal Proclamation|Quebec Act|Magna Carta, also called the Great Charter of Freedoms, signed in England in 1215.
+mc|rights|2|Which is NOT one of the sources of Canadian law named in the guide?|The United States Constitution|English common law|The civil code of France|Laws passed by Parliament and legislatures|Canadian law draws on legislatures, English common law, French civil law and an unwritten constitution inherited from Britain.
+tf|rights|1|Men and women are equal under the law in Canada.|T|Equality of women and men is a core Canadian value protected by law.
+tf|rights|1|Canada tolerates practices such as forced marriage when they are part of a person's culture.|F|Spousal abuse, honour killings, forced marriage and other gender-based violence are crimes and are severely punished.
+mc|rights|1|Which of these is a legal requirement for citizens when called?|Serving on a jury|Joining a political party|Volunteering at a food bank|Serving in the navy|Jury duty is required by law and keeps the justice system fair.
+tf|rights|1|Military service is compulsory in Canada.|F|There is no compulsory military service, but serving in the Canadian Forces is encouraged.
+mc|rights|1|Which are fundamental freedoms in the Charter?|Freedom of conscience and religion, expression and peaceful assembly|Freedom from all taxes|Freedom to ignore court orders|Freedom to vote at 14|The Charter lists conscience and religion, thought and expression (including the press), peaceful assembly and association.
+mc|rights|1|What do mobility rights allow Canadians to do?|Live and work anywhere in Canada and enter or leave the country freely|Skip border checks|Own two passports by right|Move between provinces only with a permit|Mobility rights also include the right to apply for a passport.
+mc|rights|2|What does the rule of law mean?|No person or group is above the law|Only judges must obey the law|Laws apply to citizens, not governments|The Prime Minister can overrule any law|Individuals and governments are bound by laws, not arbitrary actions.
+mc|rights|1|Which is a responsibility of Canadian citizens?|Obeying the law|Owning a home|Speaking both official languages|Joining a labour union|Obeying the law is one of Canada's founding principles.
+mc|rights|1|Voting is a responsibility in which elections?|Federal, provincial or territorial and local|Federal only|Provincial only|Local only|The right to vote comes with a responsibility to vote at every level.
+tf|rights|2|Volunteering in the community is required by law, like jury duty.|F|Volunteering is encouraged, but it is not a legal duty.
+mc|rights|2|What does the Charter say about Aboriginal peoples' rights?|Charter rights do not take away their treaty or other rights|Aboriginal rights are limited by the Charter|Aboriginal peoples are exempt from the Charter|The Charter does not mention them|The Charter protects existing Aboriginal and treaty rights.
+mc|rights|2|Which two languages have equal status in Parliament and the federal government?|English and French|English and Latin|French and Inuktitut|English and Cree|Official language rights give English and French equal standing.
+mc|rights|1|What does taking responsibility for oneself and one's family include?|Getting a job and caring for family|Quitting work to travel|Avoiding all government services|Moving every year|Work contributes to dignity, self-respect and national prosperity.
+mc|rights|1|How can citizens protect Canada's environment and heritage?|Avoid waste and pollution|Build near parks|Export natural resources|Ignore historic buildings|Every citizen can help protect natural, cultural and architectural heritage.
+mc|rights|2|Which youth program teaches discipline and responsibility?|The cadets|The Senate|The Coast Guard auxiliary only|The RCMP band|The cadets help young people build skills and responsibility.
+tf|rights|2|The Charter is the only place where Canadians' rights are found.|F|Rights also come from history, common law, statutes and the wider Constitution.
+mc|who|1|Who are the three founding peoples of Canada?|Aboriginal, French and British|Dutch, Spanish and Irish|Inuit, Vikings and Americans|Chinese, German and Italian|The guide names Aboriginal, French and British peoples as the founders.
+mc|who|1|What does the word Inuit mean?|The people|The land|The ice|The hunters|Inuit means "the people" in Inuktitut.
+mc|who|1|Which three groups make up Aboriginal peoples?|First Nations, Inuit and Métis|Cree, Dene and Sioux|Huron, Algonquin and Iroquois|Acadians, Quebecers and Métis|These three distinct groups are named in the Constitution.
+mc|who|2|Who are the Métis?|A distinct people of mixed Aboriginal and European ancestry|The people of Quebec|Arctic hunters|Descendants of Loyalists|Most Métis live in the Prairie provinces and speak Michif.
+mc|who|2|What do you call the Métis dialect?|Michif|Inuktitut|Acadian|Quebecois|Michif is the Métis language.
+mc|who|2|Which term began to be used in the 1970s for Indians?|First Nations|Natives|Inuit|Aboriginals|The term First Nations replaced "Indian" in common use.
+mc|who|2|Which treaty basis was set by the Royal Proclamation of 1763?|Aboriginal territorial rights|The Canadian flag|Responsible government|Bilingual services|King George III's proclamation was the basis for negotiating treaties.
+mc|who|2|When did the federal government apologize to former residential school students?|2008|1988|1995|2017|Ottawa formally apologized in 2008.
+mc|who|2|Which province is the only officially bilingual province?|New Brunswick|Quebec|Ontario|Manitoba|New Brunswick is the only officially bilingual province.
+mc|who|2|What was the Great Upheaval?|The deportation of Acadians|The Quebec referendum|A Prairie flood|The Fenian raids|More than two thirds of Acadians were deported between 1755 and 1763.
+mc|who|2|Who are the Acadians?|Descendants of French colonists in the Maritimes|People of Quebec City|A First Nation|British Loyalists|French colonists began settling in 1604 in what are now the Maritime provinces.
+tf|who|2|The House of Commons recognized in 2006 that Quebecois form a nation within a united Canada.|T|That motion was passed in 2006.
+mc|who|1|Which are Canada's two official languages?|English and French|English and Spanish|French and German|English and Mandarin|Both languages define everyday life and federal services.
+mc|who|3|After English, which language group is second most spoken at home in Vancouver and Toronto?|Chinese languages|Italian|Punjabi|Spanish|The guide notes Chinese languages are the second most spoken at home in both cities.
+mc|who|2|Since the 1970s, where have most immigrants come from?|Asia|Europe|Africa|South America|Most newcomers since the 1970s have arrived from Asian countries.
+tf|who|1|Canada is often called a land of immigrants.|T|Over 200 years millions of newcomers have helped build and defend Canada.
+tf|who|2|Most Canadians were not born in Canada.|F|The majority were born in Canada, as has been true since the 1800s.
+mc|who|2|Newcomers are expected to embrace which principle?|Democratic principles such as the rule of law|Any rules from their homeland|Violent conflict|Prejudice against rival groups|Hatred and extremism brought from conflict abroad do not belong in Canada.
+mc|who|3|What kind of Canadians did Governor General Lord Tweedsmuir say should keep their individuality?|Immigrant groups|Members of Parliament only|Members of the Senate|Police|He said immigrant groups should retain individuality while adding to the national character.
+mc|who|2|Canada is the only constitutional monarchy in which place?|North America|The Americas and Asia|Europe|Africa|Canada stands alone as a constitutional monarchy in North America.
+mc|who|3|What does Canada's founding phrase "Peace, Order and Good Government" come from?|The British North America Act of 1867|The Charter of 1982|Magna Carta|The Quebec Act|It appears in the original constitutional document.
+mc|history|1|Who were the first Europeans known to reach Newfoundland and Labrador about 1,000 years ago?|The Vikings|The Spanish|The Dutch|The Russians|L'Anse aux Meadows is a World Heritage site.
+mc|history|2|Which explorer mapped Canada's Atlantic coast in 1497?|John Cabot|Jacques Cartier|Samuel de Champlain|Henry Hudson|Cabot, an Italian immigrant to England, claimed the land for England.
+mc|history|2|What does kanata mean in the Iroquoian language?|Village|River|North|Home|Jacques Cartier heard the word, and the name Canada began to appear on maps by the 1550s.
+mc|history|2|Who built a fortress at present-day Québec City in 1608?|Samuel de Champlain|Jacques Cartier|Pierre de Monts|John Cabot|Champlain founded Québec in 1608.
+mc|history|3|Where was the first European settlement north of Florida founded in 1604?|St. Croix Island, then Port-Royal|Montreal|Halifax|Québec City|French explorers Pierre de Monts and Champlain settled there.
+mc|history|3|Which year did the French and the Iroquois make peace?|1701|1608|1759|1867|After a century of conflict they made peace in 1701.
+mc|history|2|What attracted trade in New France?|Beaver pelts for European demand|Gold from the Prairies|Oil in Alberta|Wheat exports|The fur trade was driven by the demand for beaver pelts.
+mc|history|2|What was the Hudson's Bay Company granted in 1670?|Exclusive trading rights over the Hudson Bay watershed|The right to govern Quebec|Land in Ontario|The Atlantic fishery|King Charles II granted the charter.
+mc|history|1|Which 1759 battle marked the end of France's empire in America?|The Battle of the Plains of Abraham|The Battle of Vimy Ridge|The Battle of Queenston Heights|The Battle of Châteauguay|Both commanders, Wolfe and Montcalm, were killed.
+mc|history|2|Which law of 1774 restored French civil law and allowed religious freedom for Catholics?|The Quebec Act|The Constitutional Act|The Official Languages Act|The Canada Health Act|It kept British criminal law and let Catholics hold public office.
+mc|history|2|Who were the Loyalists?|People loyal to the Crown who left the American Revolution|Soldiers of New France|Fur traders|Gold rush miners|More than 40,000 came to Nova Scotia and Quebec.
+mc|history|2|Which Mohawk leader led thousands of Loyalists to Canada?|Joseph Brant|Tecumseh|Louis Riel|Gabriel Dumont|Brant brought many Mohawk Loyalists north.
+mc|history|2|What did the Constitutional Act of 1791 do?|Divided Quebec into Upper and Lower Canada|Created Confederation|Abolished slavery|Created the RCMP|Upper Canada was mostly English-speaking, Lower Canada mostly French-speaking.
+mc|history|3|Where was the first elected representative assembly in what is now Canada held?|Halifax, Nova Scotia|Québec City|Toronto|Charlottetown|It was elected in 1758.
+mc|history|1|Which war ensured Canada remained independent of the United States?|The War of 1812|The Boer War|The Seven Years' War|The Korean War|Canadian volunteers, First Nations and British soldiers defeated the invasion.
+mc|history|2|Which Shawnee chief helped defend Canada in the War of 1812?|Tecumseh|Joseph Brant|Poundmaker|Big Bear|Tecumseh and Major-General Isaac Brock worked together.
+mc|history|2|Who warned of a planned American attack in 1813 after a 30 km walk?|Laura Secord|Mary Ann Shadd|Emily Stowe|Agnes Macphail|Her bravery contributed to victory at Beaver Dams.
+mc|history|2|Which battle saw 460 soldiers turn back 4,000 American invaders in 1813?|Châteauguay|Plains of Abraham|Vimy Ridge|Queenston Heights|Lieutenant-Colonel Charles de Salaberry led mostly French Canadiens.
+mc|history|3|Which Upper Canada leader helped make it the first British Empire province to move toward abolishing slavery?|John Graves Simcoe|Lord Durham|Sir John A. Macdonald|Lord Elgin|Upper Canada took the first steps in 1793.
+mc|history|2|What was the Underground Railroad?|A Christian anti-slavery network that helped slaves reach Canada|A subway system|A railway to the West|A fur-trade route|Thousands escaped from the United States by following the North Star.
+mc|history|2|Which year did the British Empire abolish slavery?|1833|1763|1867|1917|Slavery was abolished throughout the Empire in 1833.
+mc|history|2|What were Lord Durham's two main recommendations?|Merge Upper and Lower Canada and grant responsible government|Create the RCMP and the Senate|Build the railway and open the West|Start free trade and a central bank|He also controversially urged assimilation of French Canadians.
+mc|history|2|What does responsible government mean?|Ministers must have the support of a majority of elected representatives|The Governor rules alone|Judges choose ministers|Ministers are chosen by lottery|If the government loses a confidence vote it must resign.
+mc|history|3|Which was the first colony to attain full responsible government?|Nova Scotia|Ontario|Quebec|Prince Edward Island|It did so in 1847 to 1848.
+mc|history|2|Who became the first head of a responsible government in the Canadas in 1849?|Louis-Hippolyte La Fontaine|Robert Baldwin|Joseph Howe|George-Étienne Cartier|La Fontaine championed democracy and French language rights.
+mc|history|1|When did Confederation take place?|July 1, 1867|July 4, 1776|January 1, 1900|February 15, 1965|The Dominion of Canada was officially born on July 1, 1867.
+mc|history|1|Which provinces formed Canada in 1867?|Ontario, Quebec, Nova Scotia and New Brunswick|Ontario, Manitoba, Alberta and BC|Quebec, PEI, Manitoba and Yukon|Ontario and Quebec only|The old Province of Canada split into Ontario and Quebec.
+mc|history|1|Who was Canada's first Prime Minister?|Sir John A. Macdonald|Sir Wilfrid Laurier|Sir George-Étienne Cartier|Robert Borden|Macdonald is on the $10 bill.
+mc|history|2|What did Dominion Day become?|Canada Day|Victoria Day|Remembrance Day|Thanksgiving|July 1 has been officially called Canada Day since 1982.
+mc|history|2|Who suggested the name "Dominion of Canada" in 1864?|Sir Leonard Tilley|Lord Stanley|Louis Riel|Samuel de Champlain|It was inspired by Psalm 72.
+mc|history|2|Which law created the Dominion of Canada?|The British North America Act, 1867|The Constitution Act, 1982|The Quebec Act|The Statute of Westminster|It is now known as the Constitution Act, 1867.
+mc|history|2|Who led the Red River uprising of 1869 to 1870?|Louis Riel|Gabriel Dumont|Sam Steele|Joseph Howe|His uprising led to the creation of Manitoba.
+mc|history|2|Which province was created after the Red River uprising?|Manitoba|Saskatchewan|Alberta|British Columbia|Manitoba joined Canada in 1870.
+mc|history|2|When were the North West Mounted Police established?|1873|1867|1885|1914|Prime Minister Macdonald created the NWMP to pacify the West.
+mc|history|2|Which police force grew from the NWMP?|The Royal Canadian Mounted Police|The Ontario Provincial Police|The Sûreté du Québec|Toronto Police|Today the RCMP is the national police force.
+mc|history|3|Which year was Louis Riel executed for high treason after a second rebellion?|1885|1870|1905|1914|The decision was strongly opposed in Quebec.
+mc|history|1|Why was the Canadian Pacific Railway important?|It was a symbol of unity that linked the country from sea to sea|It carried fur to Europe|It started free trade|It defended the border|The last spike was driven on November 7, 1885.
+mc|history|2|Which province joined in 1871 after Ottawa promised a railway?|British Columbia|Alberta|Manitoba|Newfoundland|The railway fulfilled a national dream.
+mc|history|2|What was the Head Tax?|A race-based entry fee on Chinese immigrants|A tax on wheat|A fee for voting|A property tax|The Government of Canada apologized in 2006.
+mc|history|3|Which two provinces joined Canada in 1905?|Alberta and Saskatchewan|Manitoba and Yukon|Ontario and Quebec|BC and PEI|Both were created from the Northwest Territories.
+mc|history|2|Which province joined Canada in 1949?|Newfoundland and Labrador|Nunavut|Yukon|Prince Edward Island|It became the 10th province.
+mc|history|2|Which territory was created in 1999?|Nunavut|Yukon|Northwest Territories|Labrador|It was carved from the eastern part of the Northwest Territories.
+mc|history|2|Which province was the first to give women the vote in 1916?|Manitoba|Quebec|Ontario|Nova Scotia|Quebec granted women the vote in 1940.
+mc|history|2|Who founded the women's suffrage movement in Canada?|Dr. Emily Stowe|Laura Secord|Agnes Macphail|Mary Ann Shadd Cary|She was the first woman to practise medicine in Canada.
+mc|history|2|Who was Canada's first woman member of Parliament?|Agnes Macphail|Emily Stowe|Thérèse Casgrain|Mary Ann Shadd|She was elected in 1921.
+mc|history|2|When did most women aged 21 and over get the federal vote?|1918|1867|1940|1960|Federal voting rights were extended in 1917 and 1918.
+mc|history|2|Which Canadian prime minister encouraged immigration to the West and appears on the $5 bill?|Sir Wilfrid Laurier|Sir John A. Macdonald|Sir Robert Borden|William Lyon Mackenzie King|Laurier was the first French-Canadian prime minister since Confederation.
+mc|history|1|Which battle of April 9, 1917 is remembered as a birth of the nation?|Vimy Ridge|Dieppe|Juno Beach|Amiens|April 9 is celebrated as Vimy Day.
+mc|history|2|Who was Canada's greatest soldier of the First World War?|General Sir Arthur Currie|Isaac Brock|Sam Steele|Billy Bishop|He commanded the Canadian Corps.
+mc|history|2|How many Canadians served in the First World War?|More than 600,000|About 60,000|About 6 million|About 100,000|Most were volunteers, out of a population of eight million.
+mc|history|3|When did the First World War end with an armistice?|November 11, 1918|June 6, 1944|August 14, 1945|May 8, 1945|About 60,000 Canadians were killed.
+mc|history|3|Which group was interned as "enemy aliens" between 1914 and 1920?|Mainly Ukrainian men from Austria-Hungary|Chinese railway workers|Acadians|Loyalists|More than 8,000 people were held in 24 camps.
+mc|history|2|What was the Great Depression called in Canada?|The Dirty Thirties|The Roaring Twenties|The Quiet Revolution|The Great Upheaval|Unemployment reached 27% in 1933.
+mc|history|2|Which institution was created in 1934 to stabilize the financial system?|The Bank of Canada|The Montreal Stock Exchange|The Hudson's Bay Company|The RCMP|It manages the money supply as a central bank.
+mc|history|1|What happened on D-Day, June 6, 1944, for Canada?|Canadian troops captured Juno Beach|Canada ended the war|Japan surrendered|Canada joined NATO|About 15,000 Canadians stormed the beach.
+mc|history|2|Which country did the Canadian Army liberate in 1944 and 1945?|The Netherlands|Spain|Greece|Norway|The Dutch remember Canada's liberation.
+mc|history|2|Which battle was the finest hour of the Royal Canadian Navy?|The Battle of the Atlantic|The Battle of Britain|The Battle of Hong Kong|The Battle of Dieppe|The navy protected convoys from German submarines.
+mc|history|3|Which plan trained over 130,000 Allied air crew in Canada?|The British Commonwealth Air Training Plan|NORAD|NATO|The Marshall Plan|Canada contributed more to the Allied air effort than any other Commonwealth country.
+mc|history|3|How many Canadians and Newfoundlanders died in the Second World War?|44,000|4,400|440,000|110,000|More than one million served.
+mc|history|2|When did Canada apologize and compensate Japanese Canadians for wartime wrongs?|1988|1945|1960|2008|They had been forcibly relocated and their property sold.
+mc|history|1|What is Remembrance Day?|November 11, a day to honour those who served and died in wars|The anniversary of Confederation|Thanksgiving|A day for the Sovereign's birthday|Canadians wear the red poppy and observe a moment of silence at 11 o'clock.
+mc|history|2|Who wrote the poem "In Flanders Fields"?|Lieutenant-Colonel John McCrae|Robert Service|Pauline Johnson|Stephen Leacock|A Canadian medical officer composed it in 1915.
+mc|history|2|What does the Remembrance Day poppy honour?|The sacrifice of Canadians who served or died in wars|Canada's founding|Prime ministers|Farmers|About 110,000 Canadians have given their lives.
+mc|history|3|Which empire became a free association of states known as the Commonwealth after the First World War?|The British Empire|The French Empire|The Roman Empire|The Russian Empire|Canada remains a leading member.

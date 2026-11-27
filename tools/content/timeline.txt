@@ -1,0 +1,28 @@
+# year | label | detail | chapter
+1000|Vikings reach Newfoundland|The remains at L'Anse aux Meadows are a World Heritage site.|history
+1497|John Cabot maps the Atlantic coast|The first European to draw a map of Canada's East Coast.|history
+1534|Jacques Cartier's first voyage|He claims land for France and records the word kanata, "village".|history
+1604|First settlement north of Florida|De Monts and Champlain settle St. Croix Island, then Port-Royal.|history
+1608|Champlain founds Québec|A fortress is built where Québec City stands today.|history
+1670|Hudson's Bay Company chartered|King Charles II grants exclusive trading rights.|history
+1759|Plains of Abraham|Britain defeats France at Québec City.|history
+1774|Quebec Act|Religious freedom for Catholics and French civil law restored.|history
+1791|Constitutional Act|Quebec splits into Upper and Lower Canada.|history
+1812|War of 1812 begins|Canada defends itself against American invasion.|history
+1837|Rebellions in the Canadas|Armed rebellions near Montreal and Toronto are defeated.|history
+1849|Responsible government|La Fontaine leads the first responsible government in the Canadas.|history
+1867|Confederation|Ontario, Quebec, Nova Scotia and New Brunswick form the Dominion on July 1.|history
+1870|Manitoba joins|Created after the Red River uprising.|history
+1873|NWMP founded|The forerunner of the RCMP.|history
+1885|CPR completed|The last spike is driven on November 7.|history
+1905|Alberta and Saskatchewan join|Both are created from the Northwest Territories.|history
+1917|Vimy Ridge|Canadians win the battle on April 9.|history
+1918|First World War ends|The armistice is signed on November 11.|history
+1921|Agnes Macphail elected|The first woman member of Parliament.|history
+1944|D-Day|Canadians capture Juno Beach on June 6.|history
+1949|Newfoundland joins|It becomes the tenth province.|history
+1965|New flag raised|The maple leaf flag replaces the Red Ensign.|symbols
+1969|Official Languages Act|English and French services in federal institutions.|modern
+1980|O Canada becomes the anthem|Also the year of Terry Fox's Marathon of Hope.|symbols
+1982|Charter of Rights and Freedoms|The Constitution is amended and the Charter is entrenched.|rights
+1999|Nunavut created|Carved from the Northwest Territories.|history

@@ -1,0 +1,92 @@
+mc|modern|2|What began Canada's modern energy industry in 1947?|The discovery of oil in Alberta|The CPR|The Seaway|Hydro power in Quebec|Oil was discovered in Alberta in 1947.
+mc|modern|2|Which trade treaty, now the WTO, opened world trade after the Depression era?|GATT|NATO|NORAD|NAFTA|The General Agreement on Tariffs and Trade became the World Trade Organization.
+mc|modern|2|In which year did Japanese Canadians gain the right to vote?|1948|1867|1918|1982|They were the last group of Asian descent to be denied the vote.
+mc|modern|2|When were Aboriginal people granted the federal vote?|1960|1867|1918|1948|Today every citizen over 18 may vote.
+mc|modern|2|About how many refugees did Canada welcome from Hungary in 1956?|37,000|3,700|370,000|1,000|They escaped Soviet tyranny.
+mc|modern|3|After the Vietnam War, how many Vietnamese sought refuge in Canada?|Over 50,000|About 500|About 5,000|About 5 million|Many fled after 1975.
+mc|modern|2|What was the Quiet Revolution?|A period of rapid change in Quebec in the 1960s|A Prairie protest|A labour strike in Ontario|A treaty with Britain|Many Quebecers sought to separate during this era.
+mc|modern|2|Which law guarantees French and English services in the federal government?|The Official Languages Act|The Constitution Act, 1867|The Quebec Act|The Canada Health Act|It was passed in 1969.
+mc|modern|3|In which years did Quebec voters reject sovereignty in referendums?|1980 and 1995|1867 and 1982|1960 and 1970|1949 and 1999|Sovereignty was defeated both times.
+mc|modern|2|What happened to the Constitution in 1982?|It was amended without the agreement of Quebec|It was replaced by a new one|It was abolished|It was signed in Paris|The Charter was entrenched at that time.
+mc|modern|3|What is La Francophonie, which Canada helped found in 1970?|An association of French-speaking countries|A French-Canadian political party|A hockey league|A trade union|It links French-speaking nations.
+mc|modern|2|Which alliance did Canada join with democratic Western countries during the Cold War?|NATO|The League of Nations|ASEAN|The Warsaw Pact|NATO is a military alliance, and Canada also joined NORAD.
+mc|modern|2|In which war did Canada defend South Korea under the UN?|The Korean War|The Vietnam War|The Boer War|The Gulf War|Canada took part from 1950 to 1953.
+mc|modern|2|Which program ensures a basic standard of health coverage across provinces?|The Canada Health Act|The Official Languages Act|Employment Insurance|The Charter|The Act sets common elements for provincial health care.
+mc|modern|3|In which year were the Canada and Quebec Pension Plans introduced?|1965|1927|1940|1982|Old Age Security was devised as early as 1927.
+mc|modern|2|What is "employment insurance" formerly called?|Unemployment insurance|Old Age Security|Canada Pension Plan|Social assistance|It was introduced by the federal government in 1940.
+mc|modern|2|Who is responsible for publicly funded education in Canada?|The provinces and territories|The federal government|Municipalities|The Senate|Education is a provincial and territorial responsibility.
+mc|modern|2|Which group of painters, founded in 1920, captured rugged wilderness landscapes?|The Group of Seven|Les Automatistes|The Canadian Club|The Quiet Revolution|Tom Thomson's The Jack Pine is an iconic work of the era.
+mc|modern|3|Which Inuit artist pioneered modern Inuit art with prints and soapstone sculpture?|Kenojuak Ashevak|Emily Carr|Jean-Paul Riopelle|Louis-Philippe Hébert|She helped establish modern Inuit art.
+mc|modern|1|Who discovered insulin, saving millions of lives?|Sir Frederick Banting and Charles Best|Alexander Graham Bell|Wilder Penfield|John Hopps|Insulin treats diabetes and has saved 16 million lives.
+mc|modern|2|Which Canadian invented the telephone?|Alexander Graham Bell|Sandford Fleming|Reginald Fessenden|Joseph-Armand Bombardier|He hit on the idea at his summer house in Brantford.
+mc|modern|2|Who invented standard time zones?|Sir Sandford Fleming|Joseph-Armand Bombardier|Dr. John Hopps|James Naismith|His system is used worldwide.
+mc|modern|2|What did Joseph-Armand Bombardier invent?|The snowmobile|The pacemaker|The lightbulb|The basketball|He created a lightweight winter vehicle.
+mc|modern|2|What did Dr. John A. Hopps invent?|The first cardiac pacemaker|Insulin|The telephone|The Canadarm|It saves the lives of people with heart disorders.
+mc|modern|2|Who invented basketball in 1891?|James Naismith|Wayne Gretzky|Lord Stanley|Terry Fox|Naismith was Canadian.
+mc|modern|2|What was Terry Fox's "Marathon of Hope" for?|Cancer research|Spinal cord research|Veterans|Olympic sport|He ran across Canada after losing his right leg to cancer.
+mc|modern|3|Who circled the globe in a wheelchair in 1985 to raise funds for spinal cord research?|Rick Hansen|Terry Fox|Donovan Bailey|Wayne Gretzky|He is a fellow British Columbian.
+mc|modern|2|What is Canadarm used for?|A robotic arm used in outer space|Digging oil wells|Building bridges|Heart surgery|It was designed and built in Canada.
+mc|modern|3|Which player scored the goal in the 1972 Canada-Soviet Summit Series?|Paul Henderson|Wayne Gretzky|Terry Fox|Donovan Bailey|It is called "the goal heard around the world".
+mc|modern|3|Which trophy is awarded for Canadian football?|The Grey Cup|The Stanley Cup|The Clarkson Cup|The Vanier Cup|Lord Grey donated it in 1909.
+tf|modern|2|The Canadian Football League plays for the Stanley Cup.|F|The CFL's championship is the Grey Cup. The Stanley Cup is for the NHL.
+mc|gov|1|What type of government does Canada have?|A constitutional monarchy, a parliamentary democracy and a federal state|A republic|An absolute monarchy|A military government|These three descriptions appear throughout the guide.
+mc|gov|1|Who is Canada's head of state?|The Sovereign (King or Queen)|The Prime Minister|The Governor General|The Premier|The Sovereign is a hereditary head of state.
+mc|gov|1|Who is the head of government?|The Prime Minister|The Governor General|The Chief Justice|The Mayor of Ottawa|The Prime Minister directs the government of the country.
+mc|gov|2|Who represents the Sovereign in Canada?|The Governor General|The Prime Minister|The Speaker|The Chief Justice|The Governor General is appointed by the Sovereign on the advice of the Prime Minister.
+mc|gov|2|Who represents the Sovereign in each province?|The Lieutenant Governor|The Premier|The Mayor|The Commissioner|Lieutenant Governors are appointed by the Governor General on the Prime Minister's advice.
+mc|gov|2|Who represents the federal government in a territory?|The Commissioner|The Premier|The Lieutenant Governor|The Governor General|The Commissioner plays a ceremonial role.
+mc|gov|1|What are the three parts of Parliament?|The Sovereign, the Senate and the House of Commons|The Prime Minister, Cabinet and the courts|The Senate, courts and police|Premiers, mayors and MPs|Provincial legislatures have a Lieutenant Governor and an elected assembly.
+mc|gov|1|How do members of the House of Commons get their seats?|They are elected by voters|They are appointed by the Governor General|They are chosen by premiers|They inherit them|Voters in each electoral district elect one MP.
+mc|gov|2|How are Senators chosen?|Appointed by the Governor General on the advice of the Prime Minister|Elected by voters|Chosen by provincial premiers|Appointed by the Chief Justice|They serve until age 75.
+mc|gov|2|Until what age can a Senator serve?|75|65|70|80|Senators serve until they reach 75.
+mc|gov|2|What must happen before a bill becomes law?|It is passed by both houses and receives royal assent|The Prime Minister signs it|The Supreme Court approves it|Provinces vote on it|The Governor General grants assent on behalf of the Sovereign.
+mc|gov|2|Who selects the Cabinet ministers?|The Prime Minister|The Governor General|The Senate|The Speaker|Most ministers come from the House of Commons.
+mc|gov|2|What is the role of the Cabinet?|To make important decisions, prepare the budget and propose most new laws|To interpret laws|To enforce laws|To pick judges by vote|Ministers run federal government departments.
+mc|gov|2|Which three branches of government work together in Canada?|Executive, legislative and judicial|Federal, provincial and municipal|Senate, Commons and Crown|Army, navy and air force|Their balance helps secure Canadians' rights.
+mc|gov|1|What are the three levels of government?|Federal, provincial or territorial, and municipal|Federal, state and city|National, regional and tribal|Royal, civil and military|Each level has different responsibilities.
+mc|gov|2|Which of these is a federal responsibility?|Foreign policy|Highways|Education|Snow removal|Defence, currency, citizenship and criminal law are also federal.
+mc|gov|2|Which of these is a provincial responsibility?|Health care|Foreign policy|Currency|Defence|Provinces also handle education, natural resources and highways.
+mc|gov|3|Which areas do the federal and provincial governments share?|Agriculture and immigration|Currency and defence|Education and highways|Health and snow removal|Both levels have jurisdiction over those two areas.
+mc|gov|2|Which of these is a municipal responsibility?|Snow removal and garbage collection|Currency|Foreign policy|Criminal law|Municipalities also handle firefighting, transit and local roads.
+mc|gov|2|What does a Premier do?|Heads a provincial government like the Prime Minister does federally|Represents the Sovereign|Chairs the Senate|Leads a municipality|The Lieutenant Governor has a role like the Governor General's.
+mc|gov|2|What is an MPP?|A member of the Provincial Parliament|A Minister of Public Planning|A Member of the Police Panel|A Municipal Planning Person|Ontario uses MPP, Quebec MNA, and some provinces MLA or MHA.
+mc|gov|3|What do you call a Quebec member of the provincial legislature?|Member of the National Assembly (MNA)|Member of the Provincial Parliament|Member of the House of Assembly|Member of the Council|The Quebec legislature is the National Assembly.
+mc|gov|2|What does it mean to say a cabinet needs the confidence of the House?|It must resign if defeated in a non-confidence vote|It cannot be questioned|It must hold a referendum|It chooses the Speaker|The government depends on the support of the elected members.
+tf|gov|1|The Sovereign and the Prime Minister have the same role.|F|The Sovereign is head of state. The Prime Minister is head of government and directs governing.
+mc|gov|3|Which written document first defined federal and provincial responsibilities in 1867?|British North America Act, now the Constitution Act, 1867|The Charter of 1982|Magna Carta|The Quebec Act|The act sets the division of powers.
+mc|gov|3|What does the Sovereign link Canada to as Head of the Commonwealth?|Other Commonwealth nations|NATO only|The United Nations only|The Arctic Council|The guide says it links Canada to 53 other nations.~
+mc|elect|1|Who is eligible to vote in a federal election?|A Canadian citizen at least 18 on voting day who is on the voters' list|Any resident over 16|Anyone with a passport|Only property owners|Citizenship, age 18 and the voters' list are required.
+mc|elect|2|What does a voter information card tell you?|When and where to vote|Who to vote for|Your tax number|Your citizenship date|Elections Canada mails it after an election is called.
+mc|elect|2|Who produces the voters' lists for federal elections?|Elections Canada|The RCMP|The Senate|Political parties|It is a neutral agency of Parliament.
+mc|elect|2|Can you be added to the voters' list on election day?|Yes, at any time|No, only a month before|Only if you receive a card|Only if you pay a fee|You can be added even on election day.
+mc|elect|2|What do you bring to the polling station?|Your voter card and proof of identity and address|Your passport only|A party membership card|Nothing|Bring your card and identity and address documents.
+mc|elect|1|Are you required to tell others how you voted?|No, your vote is secret|Yes, your employer can ask|Yes, family can ask|Yes, the union can ask|Nobody can insist you tell them how you voted.
+mc|elect|1|How do you mark a ballot?|Make an X in the circle next to your candidate|Write the candidate's full name|Cross out other names|Sign it|Fold the ballot and give it to the poll officials.
+mc|elect|2|What are your options if you cannot vote on election day?|Advance polls or a special ballot|Vote by phone|Skip it|Vote the next week|Dates and places are on the voter information card.
+mc|elect|2|How is an MP chosen in an electoral district?|The candidate with the most votes wins|Only a majority above 50% wins|The party picks the winner|The Governor General picks|Voters pick one candidate and the winner takes the seat.
+mc|elect|1|Who can run as a candidate in a federal election?|Citizens aged 18 or older|Citizens over 21 only|Anyone living in Canada|Only party members|There can be many candidates in each district.
+mc|elect|2|When must federal elections be held under the fixed-date law?|Third Monday in October every four years|Every year on July 1|First Monday in September|Every five years in April|The Prime Minister may ask for an earlier election.
+mc|elect|3|How many electoral districts does the study guide say Canada has?|308|113|500|75|The guide says 308. Boundaries are reviewed from time to time, so always check Elections Canada for the current number.~
+mc|elect|2|Who invites a party leader to form the government after an election?|The Governor General|The Chief Justice|The Speaker|The Sovereign personally|The leader of the party with the most seats is usually invited.
+mc|elect|2|What is a minority government?|The governing party holds less than half the seats|The governing party has all seats|The Senate decides|A coalition of provinces|A majority government holds at least half the seats.
+mc|elect|2|What does "confidence" mean for the government?|Support of a majority of MPs|Public opinion polls|Senate approval|Court approval|Losing a confidence vote usually results in an election.
+mc|elect|2|What is the Official Opposition?|The opposition party with the most seats|The party that came last|The Senate|A union|Its role is to oppose and improve government proposals peacefully.
+mc|elect|2|What do municipal councils pass?|By-laws|Federal laws|Treaties|Constitutional amendments|By-laws apply only to the local community.
+mc|elect|2|Who heads a municipal government?|A mayor or reeve|A Premier|A Commissioner|A Lieutenant Governor|Councillors or aldermen also sit on councils.
+mc|elect|3|Who has major responsibilities on First Nations reserves?|Band chiefs and councillors|Premiers|The Senate|Mayors|They manage housing, schools and other services.
+tf|elect|2|Provincial and municipal elections follow the same rules as federal elections.|F|They are secret ballot elections, but the rules differ. Learn your local rules.
+tf|elect|1|Voting in Canada is by secret ballot.|T|No one can watch you vote or insist you reveal your vote.
+mc|justice|1|What does the presumption of innocence mean?|Everyone is innocent until proven guilty|Police decide guilt|Everyone is guilty until proven innocent|Judges must convict|It is the foundation of the criminal justice system.
+mc|justice|2|What is due process?|The government must respect every legal right a person has|A fast trial|Free lawyers for all|Police powers|It is a core principle of the legal system.
+mc|justice|1|What is the highest court in Canada?|The Supreme Court of Canada|The Federal Court|The Court of King's Bench|Provincial Court|It sits above all other courts.
+mc|justice|2|What do the courts do?|Settle disputes under the law|Make laws|Enforce laws|Collect taxes|Laws are made by elected representatives and enforced by police.
+mc|justice|2|Who enforces federal laws throughout Canada?|The RCMP|The OPP|Municipal bylaw officers|The Senate|The RCMP also serves as provincial police in most provinces and territories.
+mc|justice|3|In which provinces are there provincial police forces?|Ontario and Quebec|BC and Alberta|Manitoba and Nova Scotia|PEI and New Brunswick|The RCMP provides provincial policing elsewhere.
+mc|justice|1|May you question the police about their service or conduct?|Yes, there is a complaint process|No|Only with a lawyer|Only at court|Almost all forces have a way to raise concerns.
+mc|justice|1|What help is available if you cannot pay a lawyer?|Legal aid services|The Senate|The RCMP|Nothing|Legal aid is free or low cost in most communities.
+mc|justice|2|What does the blindfolded Lady Justice symbolize?|Impartial justice|Wealth|The police|The Senate|Laws are applied without regard to who people are.
+mc|justice|2|Who does the rule of law apply to?|Everyone, including judges, politicians and police|Citizens only|Immigrants only|Courts only|No one is above the law.
+tf|justice|1|The police are there to help and keep people safe.|T|You can call police in an accident, theft, assault, a crime in progress or if someone is missing.
+mc|justice|3|Which court deals with matters concerning the federal government?|The Federal Court|The Supreme Court of Canada|Provincial Court|Small claims court|Provinces also have appeal and trial courts.
+mc|justice|2|What do small claims courts handle?|Civil cases involving small sums of money|Murder trials|Constitutional cases|Federal elections|There are also family and traffic courts.
+mc|justice|2|On what principles is Canada's legal system founded?|Rule of law, freedom under the law, democratic principles and due process|Military rule|Majority rule only|Religious law|The heritage includes English common law and French civil law.

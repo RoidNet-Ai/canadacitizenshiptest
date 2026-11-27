@@ -1,0 +1,44 @@
+# chapter | title | body (original summary of facts)
+apply|The test at a glance|20 questions, multiple choice or true-or-false. 45 minutes. Pass with 15 correct. Up to three attempts. English or French.
+apply|After you pass|You receive a Notice to Appear with the date, time and place of your ceremony. At the ceremony you take the oath, sign the oath form and receive your certificate.
+apply|Who writes the test|Applicants aged 18 to 54 must show adequate knowledge of English or French. Applicants 55 and over do not write the test.
+apply|The oath in short|You promise to be faithful to the Sovereign, to observe Canada's laws including the Constitution, and to fulfil your duties as a citizen.
+rights|Where rights come from|Parliament and legislatures, English common law, French civil law and the unwritten constitution inherited from Britain. The Charter was entrenched in 1982.
+rights|Fundamental freedoms|Conscience and religion. Thought, belief, opinion and expression, including press. Peaceful assembly. Association.
+rights|Responsibilities|Obey the law. Take responsibility for yourself and family. Serve on a jury when called. Vote. Help others. Protect heritage and environment.
+rights|Defending Canada|No compulsory military service. You may serve in the regular forces, reserves, Coast Guard, police, fire or emergency services. Youth can join the cadets.
+who|Founding peoples|Aboriginal, French and British. Aboriginal peoples are First Nations, Inuit and Métis.
+who|Inuit and Métis|Inuit means "the people" and live across the Arctic. Métis are a distinct people of mixed Aboriginal and European ancestry and speak Michif.
+who|English and French|Both are official. New Brunswick is the only officially bilingual province. Acadians were deported in the Great Upheaval, 1755 to 1763.
+who|Diversity|Most Canadians were born in Canada. Since the 1970s most immigrants come from Asia. Newcomers are expected to embrace democratic principles and the rule of law.
+history|New France|Cartier's three voyages (1534 to 1542). Champlain founded Québec in 1608. Fur trade built on beaver pelts. The British won at the Plains of Abraham in 1759.
+history|British North America|Quebec Act 1774. Loyalists after 1776. Constitutional Act 1791 created Upper and Lower Canada. War of 1812 kept Canada independent.
+history|Responsible government|If the government loses a confidence vote it must resign. Nova Scotia first (1847 to 48). La Fontaine led the first one in the Canadas in 1849.
+history|Confederation|July 1, 1867: Ontario, Quebec, Nova Scotia and New Brunswick. Macdonald was first Prime Minister. Provinces joined: MB 1870, BC 1871, PEI 1873, AB and SK 1905, NL 1949. Nunavut 1999.
+history|West and railway|Riel and the Red River uprising 1869 to 70. NWMP 1873. CPR completed November 7, 1885. Chinese Head Tax apology in 2006.
+history|World wars|WWI: Vimy Ridge April 9, 1917, armistice Nov 11, 1918. WWII: D-Day June 6, 1944 at Juno Beach, liberation of the Netherlands, Battle of the Atlantic.
+history|Women and the vote|Manitoba first in 1916. Federal vote in 1917 and 1918. Agnes Macphail first woman MP 1921. Quebec 1940. Emily Stowe founded the movement.
+modern|Postwar Canada|Oil in Alberta 1947. GATT now WTO. Health Act, Employment Insurance, pensions. Japanese Canadians vote 1948. Aboriginal vote 1960.
+modern|Quebec|Quiet Revolution in the 1960s. Official Languages Act 1969. Referendums in 1980 and 1995. Constitution amended 1982.
+modern|Inventors|Bell telephone. Fleming time zones. Bombardier snowmobile. Banting and Best insulin. Hopps pacemaker. Canadarm. Naismith basketball.
+modern|Heroes and sport|Terry Fox, Marathon of Hope 1980. Rick Hansen 1985. Gretzky. Grey Cup (football, 1909). Group of Seven painters, 1920.
+gov|Three descriptions|Constitutional monarchy, parliamentary democracy, federal state. Three branches: executive, legislative, judicial. Three levels: federal, provincial or territorial, municipal.
+gov|Who is who|Sovereign is head of state. Prime Minister is head of government. The Governor General represents the Sovereign. Lieutenant Governors in provinces. Commissioners in territories.
+gov|Parliament|Sovereign, Senate, House of Commons. Senators are appointed and serve until 75. A bill must pass both houses and receive royal assent.
+gov|Who does what|Federal: defence, foreign policy, currency, criminal law, citizenship, interprovincial trade. Provincial: education, health, natural resources, highways. Shared: agriculture, immigration.
+elect|Who can vote|A citizen who is at least 18 and on the voters' list. Elections Canada runs it. You can be added on election day.
+elect|Voting day|Bring your voter card and proof of identity and address. Mark an X in the circle. Fold the ballot. Your vote is secret.
+elect|After the election|The candidate with the most votes wins the riding. The leader of the party with the most seats is invited to form government. Majority means half or more of the seats.
+elect|Opposition|The party with the second most seats is the Official Opposition. A defeat on a confidence vote means an election, usually.
+justice|Principles|Presumption of innocence, due process, rule of law for everyone including judges, politicians and police.
+justice|Courts and police|Supreme Court of Canada is highest. Courts settle disputes and police enforce laws. RCMP enforce federal law. Ontario and Quebec have provincial police forces.
+justice|Getting help|Police are there to help. You can raise concerns about police conduct. Legal aid is available if you cannot pay for a lawyer.
+symbols|Flag and colours|Flag raised 1965. Red and white are the national colours (1921). Union Jack is the Royal Flag. The maple leaf is the best-known symbol.
+symbols|Motto and arms|A mari usque ad mare: from sea to sea. Arms include symbols of England, France, Scotland, Ireland and maple leaves.
+symbols|Sports|Hockey is the national winter sport. Lacrosse is the national summer sport. Stanley Cup 1892, Grey Cup 1909, Clarkson Cup 2005.
+symbols|Honours and days|Victoria Cross is the highest honour. Order of Canada since 1967. O Canada proclaimed 1980. Remembrance Day is November 11.
+economy|Trade|Canada is a trading nation. Free trade with the U.S.A. in 1988. The U.S.A. is the largest partner and receives over three quarters of exports.
+economy|Three industries|Manufacturing, natural resources and services. More than 75% of working Canadians have service jobs.
+regions|Atlantic provinces|Newfoundland and Labrador (St. John's), PEI (Charlottetown), Nova Scotia (Halifax), New Brunswick (Fredericton).
+regions|Central and Prairies|Quebec (Québec City), Ontario (Toronto), Manitoba (Winnipeg), Saskatchewan (Regina), Alberta (Edmonton).
+regions|West Coast and North|British Columbia (Victoria). Nunavut (Iqaluit), Northwest Territories (Yellowknife), Yukon (Whitehorse). Ottawa is the national capital.
