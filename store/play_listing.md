@@ -10,7 +10,7 @@ Category: Education. Tags: Education, Exam prep, Study, Quiz, Flashcards, Learni
 
 Prepare for the Canadian citizenship test with a study plan that fits your day.
 
-Canadian Citizenship Test Prep turns the Discover Canada study guide into short lessons, practice questions and full mock tests. The real test has 20 questions, 45 minutes and a pass mark of 15 correct answers. Our test day mode copies that format so nothing surprises you.
+Canadian Citizenship Test Prep turns the Discover Canada study guide into short lessons, practice questions and a full Canadian citizenship practice test. The real test has 20 questions, 45 minutes and a pass mark of 15 correct answers. Our test day mode copies that format so nothing surprises you.
 
 WHAT YOU GET
 
@@ -21,6 +21,7 @@ WHAT YOU GET
 - Province Lab: tap the province or territory on a tile map, then match its capital
 - Timeline: browse key dates in Canadian history and play the order-the-events game
 - Oath practice: read the Oath of Citizenship, then hide words until you can say it from memory
+- Sample questions in English and French, written from the official facts, for any step of the naturalization process
 - Flashcards for rights and responsibilities, government, symbols, regions and more
 - Daily goal, streak and a countdown to your test date
 - Light and dark themes, adjustable text size
