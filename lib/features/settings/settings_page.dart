@@ -115,11 +115,17 @@ class SettingsPage extends ConsumerWidget {
             contentPadding: EdgeInsets.zero,
             leading: const Icon(Icons.ios_share_rounded),
             title: Text(tr('Share this app')),
-            onTap: () => SharePlus.instance.share(
-              ShareParams(
-                text: '${AppConfig.appName}: ${AppConfig.playStoreUrl}',
-              ),
-            ),
+            onTap: () {
+              final box = context.findRenderObject() as RenderBox?;
+              SharePlus.instance.share(
+                ShareParams(
+                  text: '${AppConfig.appName}: ${AppConfig.playStoreUrl}',
+                  sharePositionOrigin: box == null
+                      ? null
+                      : box.localToGlobal(Offset.zero) & box.size,
+                ),
+              );
+            },
           ),
           ListTile(
             contentPadding: EdgeInsets.zero,
