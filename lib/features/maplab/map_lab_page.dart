@@ -68,7 +68,7 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
                   style: Theme.of(context).textTheme.headlineSmall),
               const SizedBox(height: 16),
               AspectRatio(
-                aspectRatio: cols / rows,
+                aspectRatio: cols / (rows * 1.3),
                 child: LayoutBuilder(builder: (context, box) {
                   final w = box.maxWidth / cols;
                   final h = box.maxHeight / rows;

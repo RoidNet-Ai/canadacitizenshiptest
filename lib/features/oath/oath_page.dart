@@ -41,6 +41,15 @@ class _OathPageState extends State<OathPage> {
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
+          const SectionTitle('Hide words'),
+          Slider(
+            value: _hide,
+            divisions: 10,
+            label: '${(_hide * 100).round()}%',
+            onChanged: (v) => setState(() => _hide = v),
+          ),
+          Text('Say it aloud, then slide to hide more words. At 100% you recite it from memory.',
+              style: Theme.of(context).textTheme.bodyMedium),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(20),
@@ -51,15 +60,6 @@ class _OathPageState extends State<OathPage> {
                       ?.copyWith(height: 1.5)),
             ),
           ),
-          const SectionTitle('Hide words'),
-          Slider(
-            value: _hide,
-            divisions: 10,
-            label: '${(_hide * 100).round()}%',
-            onChanged: (v) => setState(() => _hide = v),
-          ),
-          Text('Say it aloud, then slide to hide more words. At 100% you recite it from memory.',
-              style: Theme.of(context).textTheme.bodyMedium),
           const SizedBox(height: 16),
           OutlinedButton(
             onPressed: () => launchUrl(Uri.parse(AppConfig.oathUrl),

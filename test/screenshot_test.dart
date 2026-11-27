@@ -1,0 +1,195 @@
+@Tags(['screenshots'])
+library;
+
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+import 'dart:ui' as ui;
+
+import 'package:canada_citizenship_test/app.dart';
+import 'package:canada_citizenship_test/core/data/models.dart';
+import 'package:canada_citizenship_test/core/engine/leitner.dart';
+import 'package:canada_citizenship_test/core/store/stores.dart';
+import 'package:canada_citizenship_test/features/quiz/quiz_page.dart';
+import 'package:canada_citizenship_test/features/quiz/results_page.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+final _now = DateTime(2026, 11, 26, 9);
+
+Future<void> _loadFonts() async {
+  final f = FontLoader('Roboto')
+    ..addFont(Future.value(ByteData.sublistView(
+        File('test/fonts/InterVariable.ttf').readAsBytesSync())));
+  await f.load();
+  final fr = FontLoader('Fraunces')
+    ..addFont(Future.value(ByteData.sublistView(
+        File('assets/fonts/Fraunces.ttf').readAsBytesSync())));
+  await fr.load();
+  final i = FontLoader('MaterialIcons')
+    ..addFont(Future.value(ByteData.sublistView(
+        File('test/fonts/MaterialIcons-Regular.otf').readAsBytesSync())));
+  await i.load();
+}
+
+Content _content() => Content.parse(
+      questions: File('assets/data/questions.json').readAsStringSync(),
+      facts: File('assets/data/facts.json').readAsStringSync(),
+      timeline: File('assets/data/timeline.json').readAsStringSync(),
+      provinces: File('assets/data/provinces.json').readAsStringSync(),
+    );
+
+Map<String, Object> _seed(Content c) {
+  final today = dayNumber(_now);
+  final stats = <String, List<int>>{};
+  for (var i = 0; i < c.questions.length; i++) {
+    if (i % 5 == 4) continue;
+    final box = 2 + i % 4;
+    stats[c.questions[i].id] = [box, 3, 2 + (i % 2), today + (i % 4) - 1];
+  }
+  final days = <String, int>{
+    for (var d = 1; d <= 6; d++) '${today - d}': 12 + d,
+    '$today': 14,
+  };
+  return {
+    'onboarded': true,
+    'theme': 'light',
+    'daily_goal': 20,
+    'test_date': DateTime(2027, 1, 15).toIso8601String(),
+    'stats': jsonEncode(stats),
+    'answers_by_day': jsonEncode(days),
+    'exams': [
+      jsonEncode(ExamResult(at: _now.subtract(const Duration(days: 2)), score: 16, total: 20, seconds: 1260, wrongIds: const []).toJson()),
+    ],
+  };
+}
+
+Future<void> _settle(WidgetTester t) async {
+  for (var i = 0; i < 8; i++) {
+    await t.pump(const Duration(milliseconds: 120));
+  }
+}
+
+Future<void> _save(WidgetTester t, String name) async {
+  Directory('/tmp/storeshots').createSync(recursive: true);
+  var ro = t.element(find.byType(RepaintBoundary).first).renderObject!;
+  while (!ro.isRepaintBoundary) {
+    ro = ro.parent!;
+  }
+  final layer = ro.debugLayer! as OffsetLayer;
+  final fut = layer.toImage(ro.paintBounds, pixelRatio: 3.0);
+  await t.runAsync(() async {
+    final img = await fut;
+    final bytes = await img.toByteData(format: ui.ImageByteFormat.png);
+    File('/tmp/storeshots/$name.png').writeAsBytesSync(bytes!.buffer.asUint8List());
+    img.dispose();
+  });
+}
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(_loadFonts);
+
+  for (final dark in [false]) {
+    testWidgets('store screenshots ${dark ? 'dark' : 'light'}', (t) async {
+      final c = _content();
+      t.view.physicalSize = const Size(1170, 2532);
+      t.view.devicePixelRatio = 3.0;
+      addTearDown(t.view.reset);
+      SharedPreferences.setMockInitialValues(
+          _seed(c)..['theme'] = dark ? 'dark' : 'light');
+      final prefs = await SharedPreferences.getInstance();
+      await t.pumpWidget(ProviderScope(
+        overrides: [
+          prefsProvider.overrideWithValue(prefs),
+          clockProvider.overrideWithValue(() => _now),
+        ],
+        child: const App(),
+      ));
+      await t.pump();
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+      for (var k = 0; k < 4 && find.byType(CircularProgressIndicator).evaluate().isNotEmpty; k++) {
+        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+        await _settle(t);
+      }
+      final sfx = dark ? '_dark' : '';
+      GoRouter r() => GoRouter.of(t.element(find.byType(RepaintBoundary).first));
+
+      await _save(t, 'home$sfx');
+      r().go('/path');
+      await _settle(t);
+      await _save(t, 'path$sfx');
+      r().go('/progress');
+      await _settle(t);
+      await _save(t, 'stats$sfx');
+      r().go('/explore');
+      await _settle(t);
+      await _save(t, 'explore$sfx');
+      if (dark) return;
+
+      final qs = c.inChapter('gov').take(5).toList();
+      r().push('/quiz', extra: QuizConfig(title: 'Government', questions: qs));
+      await _settle(t);
+      final opts = find.byType(InkWell);
+      // Tap the first option tile after the close button.
+      await t.tap(find.text(qs.first.correct));
+      await _settle(t);
+      await _save(t, 'quiz');
+      r().pop();
+      await _settle(t);
+
+      final rnd = Random(7);
+      final items = [for (final q in c.questions.take(20)) Presented.of(q, rnd)];
+      final answers = [for (var i = 0; i < 20; i++) i % 5 == 0 ? (items[i].correctIndex + 1) % items[i].options.length : items[i].correctIndex];
+      r().push('/results', extra: SessionOutcome(title: 'Test day', items: items, answers: answers, seconds: 1260, isExam: true));
+      await _settle(t);
+      await _save(t, 'results');
+      r().go('/');
+      await _settle(t);
+
+      r().push('/maplab');
+      await _settle(t);
+      final title = t.widgetList<Text>(find.textContaining('Tap ')).first.data!;
+      final target = c.provinces.firstWhere((p) => title == 'Tap ${p.name}');
+      await t.tap(find.text(target.code));
+      await _settle(t);
+      await _save(t, 'maplab');
+      r().pop();
+      await _settle(t);
+      r().push('/oath');
+      await _settle(t);
+      await t.tap(find.byType(Slider));
+      await _settle(t);
+      await _save(t, 'oath');
+      r().pop();
+      await _settle(t);
+      r().push('/timeline');
+      await _settle(t);
+      await _save(t, 'timeline');
+      r().pop();
+      await _settle(t);
+      r().push('/cards');
+      await _settle(t);
+      await t.tap(find.text('Tap to flip'));
+      await _settle(t);
+      await _save(t, 'cards');
+      expect(opts, findsWidgets);
+
+      // Dark theme: switch live, then capture the same screens again.
+      ProviderScope.containerOf(t.element(find.byType(RepaintBoundary).first))
+          .read(settingsProvider.notifier)
+          .setTheme('dark');
+      r().go('/');
+      await _settle(t);
+      await _save(t, 'home_dark');
+      r().go('/path');
+      await _settle(t);
+      await _save(t, 'path_dark');
+    });
+  }
+}
