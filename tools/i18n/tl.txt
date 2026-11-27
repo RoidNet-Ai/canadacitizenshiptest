@@ -190,3 +190,27 @@
 191|Pakinggan ang aralin
 192|{n} pangunahing punto
 193|Magsanay sa kabanatang ito
+194|Nagamit mo na ang libreng mock test ngayong araw
+195|Hindi natuloy ang pagbili. Hindi ka siningil.
+196|Drill sa mahihinang bahagi at Challenge tier
+197|Gumagana offline, walang account
+198|Hindi available ang pagbili ngayon.
+199|Nakakuha ka ng {n} o higit pa. Tatlong subok ang pinapayagan sa totoong pagsusulit.
+200|Kailangan mo ng {n} sa {t}. Tingnan ang mga mali sa ibaba at subukan ulit.
+201|Naka-off hangga't hindi mo ino-on. Nasa device na ito lang.
+202|Alisin ang ads at i-unlock ang lahat
+203|Tantiyang tsansang pumasa sa 20-tanong na test ngayon.
+204|20 tanong, 45 minuto, 15 tama para pumasa
+205|Ang pinakamahihirap na tanong, 20 bawat beses
+206|I-tap ang mga pangyayari mula pinakauna hanggang pinakahuli.
+207|Hindi tama. Nasa itaas ang mga taon.
+208|Mawawala ang mga sagot mo sa pagsubok na ito.
+209|{n} tanong, multiple choice at tama o mali
+210|I-tap ang probinsya, itugma ang kabisera
+211|I-browse ang mahahalagang petsa, saka ayusin ang pagkakasunod-sunod
+212|Basahin muna, saka bigkasin nang nakatago ang mga salita
+213|Tama. Sumali noong {y}.
+214|Iyon ay {name}. May bagong target sa itaas.
+215|Handa na ang {n} tanong mo. Ang maikling session ay nagpapanatili ng streak mo.
+216|{n} tanong, {p}% na-master
+217|{i} sa {n}

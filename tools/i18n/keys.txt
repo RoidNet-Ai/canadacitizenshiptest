@@ -192,3 +192,27 @@ Search terms
 Listen to lesson
 {n} key points
 Practice this chapter
+You have used today's free mock test
+The purchase did not go through. You were not charged.
+Weak-spot drills and the Challenge tier
+Works offline, no account needed
+Purchases are not available right now.
+You scored {n} or more. The real test allows three attempts.
+You need {n} of {t}. Review the misses below and try again.
+Off until you turn it on. Stays on this device.
+Remove ads and unlock everything
+Estimated chance of passing a 20 question test today.
+20 questions, 45 minutes, pass at 15
+The hardest questions, 20 at a time
+Tap the events from earliest to latest.
+Not quite. Years are shown above.
+Your answers in this attempt will be lost.
+{n} questions, multiple choice and true or false
+Tap the province, match the capital
+Browse key dates, then put them in order
+Read it, then recite it with words hidden
+Correct. Joined in {y}.
+That was {name}. New target above.
+Your {n} questions are ready. A short session keeps your streak going.
+{n} questions, {p}% mastered
+{i} of {n}

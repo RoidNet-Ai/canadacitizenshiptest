@@ -18,10 +18,15 @@ class QuestionHeader extends StatelessWidget {
     children: [
       Row(children: [Flexible(child: ChapterChip(question.chapter))]),
       const SizedBox(height: 16),
-      Text(
-        question.text,
-        style: Theme.of(context).textTheme.headlineSmall
-            ?.copyWith(height: 1.25),
+      // Questions are English or French: keep them left-to-right in RTL UIs.
+      SizedBox(
+        width: double.infinity,
+        child: Text(
+          question.text,
+          textDirection: TextDirection.ltr,
+          style: Theme.of(context).textTheme.headlineSmall
+              ?.copyWith(height: 1.25),
+        ),
       ),
       if (question.isTrueFalse)
         Padding(
@@ -120,6 +125,7 @@ class OptionTile extends StatelessWidget {
                 Expanded(
                   child: Text(
                     text,
+                    textDirection: TextDirection.ltr,
                     style: Theme.of(context).textTheme.bodyLarge
                         ?.copyWith(fontWeight: FontWeight.w600, height: 1.3),
                   ),
@@ -156,70 +162,73 @@ class ExplanationCard extends StatelessWidget {
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(
-                  correct ? Icons.check_circle_rounded : Icons.info_rounded,
-                  color: color,
-                  size: 20,
-                ),
-                const SizedBox(width: 8),
-                Text(
-                  correct ? tr('Correct') : tr('Not quite'),
-                  style: text.titleMedium?.copyWith(
-                    color: color,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-              ],
-            ),
-            if (!correct) ...[
-              const SizedBox(height: 8),
-              Text.rich(
-                TextSpan(
-                  children: [
-                    TextSpan(text: tr('Answer: ')),
-                    TextSpan(
-                      text: question.correct,
-                      style: const TextStyle(fontWeight: FontWeight.w800),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-            const SizedBox(height: 8),
-            Text(
-              question.explanation,
-              style: text.bodyMedium?.copyWith(height: 1.4),
-            ),
-            if (question.volatile) ...[
-              const SizedBox(height: 10),
+        child: Directionality(
+          textDirection: TextDirection.ltr,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
               Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Icon(
-                    Icons.update_rounded,
-                    size: 18,
-                    color: AppColors.gold(context),
+                    correct ? Icons.check_circle_rounded : Icons.info_rounded,
+                    color: color,
+                    size: 20,
                   ),
                   const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      tr(
-                        'This fact can change. It matches the study guide as published. Check the official site for updates.',
-                      ),
-                      style: text.bodySmall?.copyWith(
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      ),
+                  Text(
+                    correct ? tr('Correct') : tr('Not quite'),
+                    style: text.titleMedium?.copyWith(
+                      color: color,
+                      fontWeight: FontWeight.w800,
                     ),
                   ),
                 ],
               ),
+              if (!correct) ...[
+                const SizedBox(height: 8),
+                Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(text: tr('Answer: ')),
+                      TextSpan(
+                        text: question.correct,
+                        style: const TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+              const SizedBox(height: 8),
+              Text(
+                question.explanation,
+                style: text.bodyMedium?.copyWith(height: 1.4),
+              ),
+              if (question.volatile) ...[
+                const SizedBox(height: 10),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Icon(
+                      Icons.update_rounded,
+                      size: 18,
+                      color: AppColors.gold(context),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        tr(
+                          'This fact can change. It matches the study guide as published. Check the official site for updates.',
+                        ),
+                        style: text.bodySmall?.copyWith(
+                          color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ],
             ],
-          ],
+          ),
         ),
       ),
     );

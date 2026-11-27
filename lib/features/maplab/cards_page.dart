@@ -89,7 +89,7 @@ class _CardsPageState extends ConsumerState<CardsPage> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  '${(_i % c.facts.length) + 1} of ${c.facts.length} · ${chapterById(f.chapter).title}',
+                  '${tr('{i} of {n}', {'i': (_i % c.facts.length) + 1, 'n': c.facts.length})} · ${chapterById(f.chapter).title}',
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],

@@ -243,4 +243,6 @@ const Map<String, String> frStrings = {
   "Listen to lesson": "Écouter la leçon",
   "{n} key points": "{n} points clés",
   "Practice this chapter": "Pratiquer ce chapitre",
+  "{n} questions, {p}% mastered": "{n} questions, {p} % maîtrisé",
+  "{i} of {n}": "{i} sur {n}",
 };

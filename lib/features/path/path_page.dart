@@ -61,7 +61,7 @@ class PathPage extends ConsumerWidget {
                           ?.copyWith(fontWeight: FontWeight.w700),
                     ),
                     Text(
-                      '${qs.length} questions, ${(m * 100).round()}% mastered',
+                      tr('{n} questions, {p}% mastered', {'n': qs.length, 'p': (m * 100).round()}),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ],

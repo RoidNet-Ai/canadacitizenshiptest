@@ -184,34 +184,39 @@ class ResultsPage extends StatelessWidget {
                 child: Card(
                   child: Padding(
                     padding: const EdgeInsets.all(16),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          o.items[i].question.text,
-                          style: Theme.of(context).textTheme.titleMedium
-                              ?.copyWith(fontWeight: FontWeight.w700),
-                        ),
-                        const SizedBox(height: 8),
-                        if (o.answers[i] != null)
+                    child: Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
                           Text(
-                            tr('You chose: {a}', {
-                              'a': o.items[i].options[o.answers[i]!],
+                            o.items[i].question.text,
+                            style: Theme.of(context).textTheme.titleMedium
+                                ?.copyWith(fontWeight: FontWeight.w700),
+                          ),
+                          const SizedBox(height: 8),
+                          if (o.answers[i] != null)
+                            Text(
+                              tr('You chose: {a}', {
+                                'a': o.items[i].options[o.answers[i]!],
+                              }),
+                              style: TextStyle(
+                                color: AppColors.maple_(context),
+                              ),
+                            ),
+                          Text(
+                            tr('Correct: {a}', {
+                              'a': o.items[i].question.correct,
                             }),
-                            style: TextStyle(color: AppColors.maple_(context)),
+                            style: TextStyle(
+                              color: AppColors.success(context),
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
-                        Text(
-                          tr('Correct: {a}', {
-                            'a': o.items[i].question.correct,
-                          }),
-                          style: TextStyle(
-                            color: AppColors.success(context),
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        Text(o.items[i].question.explanation),
-                      ],
+                          const SizedBox(height: 6),
+                          Text(o.items[i].question.explanation),
+                        ],
+                      ),
                     ),
                   ),
                 ),
