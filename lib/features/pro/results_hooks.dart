@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/services/telemetry.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -25,6 +26,7 @@ class _ResultsHooksState extends ConsumerState<ResultsHooks> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
+      Telemetry.log(widget.outcome.isExam ? 'exam_complete' : 'round_complete', {'score': widget.outcome.score, 'total': widget.outcome.items.length});
       final pro = ref.read(proProvider);
       if (pro) return;
       final prefs = ref.read(prefsProvider);

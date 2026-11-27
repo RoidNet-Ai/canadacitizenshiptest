@@ -217,4 +217,6 @@ const Map<String, String> stringsPa = {
   "Your {n} questions are ready. A short session keeps your streak going.": "ਤੁਹਾਡੇ {n} ਸਵਾਲ ਤਿਆਰ ਹਨ। ਛੋਟਾ ਸੈਸ਼ਨ ਤੁਹਾਡਾ ਸਿਲਸਿਲਾ ਬਣਾਈ ਰੱਖਦਾ ਹੈ।",
   "{n} questions, {p}% mastered": "{n} ਸਵਾਲ, {p}% ਪੱਕੇ",
   "{i} of {n}": "{n} ਵਿੱਚੋਂ {i}",
+  "Later": "ਬਾਅਦ ਵਿੱਚ",
+  "Update now": "ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ",
 };

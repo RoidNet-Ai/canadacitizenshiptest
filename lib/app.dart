@@ -13,6 +13,7 @@ import 'features/exam/exam_page.dart';
 import 'features/home/home_page.dart';
 import 'features/home/shell.dart';
 import 'features/maplab/cards_page.dart';
+import 'core/services/app_update_service.dart';
 import 'features/learn/glossary_page.dart';
 import 'features/learn/lessons_page.dart';
 import 'features/maplab/explore_page.dart';
@@ -41,7 +42,10 @@ GoRouter buildRouter(bool Function() onboarded) => GoRouter(
       builder: (c, s, shell) => AppShell(shell: shell),
       branches: [
         StatefulShellBranch(
-          routes: [GoRoute(path: '/', builder: (c, s) => const HomePage())],
+          routes: [GoRoute(
+              path: '/',
+              builder: (c, s) => const UpdateOnLaunch(child: HomePage()),
+            )],
         ),
         StatefulShellBranch(
           routes: [GoRoute(path: '/path', builder: (c, s) => const PathPage())],

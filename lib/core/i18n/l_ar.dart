@@ -217,4 +217,6 @@ const Map<String, String> stringsAr = {
   "Your {n} questions are ready. A short session keeps your streak going.": "أسئلتك ({n}) جاهزة. جلسة قصيرة تحافظ على تتابع أيامك.",
   "{n} questions, {p}% mastered": "{n} سؤالًا، أتقنت {p}%",
   "{i} of {n}": "{i} من {n}",
+  "Later": "لاحقًا",
+  "Update now": "حدّث الآن",
 };

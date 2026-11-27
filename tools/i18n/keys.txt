@@ -216,3 +216,5 @@ That was {name}. New target above.
 Your {n} questions are ready. A short session keeps your streak going.
 {n} questions, {p}% mastered
 {i} of {n}
+Later
+Update now

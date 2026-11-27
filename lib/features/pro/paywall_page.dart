@@ -7,6 +7,7 @@ import '../../core/config/app_config.dart';
 import '../../core/config/iap_config.dart';
 import '../../core/i18n/tr.dart';
 import '../../core/purchases/purchases.dart';
+import '../../core/services/telemetry.dart';
 import '../../core/store/stores.dart';
 import '../../core/theme/app_theme.dart';
 
@@ -73,7 +74,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     final id = _selected ?? _defaultId(offers);
     if (id == null) return;
     setState(() => _busy = true);
+    Telemetry.log('purchase_start', {'product': id});
     final r = await ref.read(purchaseGatewayProvider).buy(id);
+    Telemetry.log('purchase_result', {'product': id, 'result': r.name});
     if (!mounted) return;
     setState(() => _busy = false);
     switch (r) {

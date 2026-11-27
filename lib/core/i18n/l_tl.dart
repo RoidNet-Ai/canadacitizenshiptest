@@ -217,4 +217,6 @@ const Map<String, String> stringsTl = {
   "Your {n} questions are ready. A short session keeps your streak going.": "Handa na ang {n} tanong mo. Ang maikling session ay nagpapanatili ng streak mo.",
   "{n} questions, {p}% mastered": "{n} tanong, {p}% na-master",
   "{i} of {n}": "{i} sa {n}",
+  "Later": "Mamaya na",
+  "Update now": "I-update ngayon",
 };

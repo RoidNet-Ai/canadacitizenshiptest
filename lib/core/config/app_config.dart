@@ -13,6 +13,10 @@ class AppConfig {
   static const bool adsEnabled = bool.fromEnvironment('ADS_ENABLED');
   static const bool iapEnabled = bool.fromEnvironment('IAP_ENABLED');
 
+  /// True only in builds that ship google-services.json (CI fetches it from
+  /// the shared Firebase project): --dart-define=FIREBASE_ENABLED=true.
+  static const bool firebaseEnabled = bool.fromEnvironment('FIREBASE_ENABLED');
+
   static String get privacyPolicyUrl =>
       'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';
   static String get termsOfUseUrl =>
@@ -20,6 +24,9 @@ class AppConfig {
 
   static const String supportEmail = 'info@roidnet.com';
   static const String developerName = 'RoidNet';
+
+  // Set once the App Store listing exists; the update dialog falls back to Play.
+  static const String appStoreUrl = '';
 
   static String get playStoreUrl =>
       'https://play.google.com/store/apps/details?id=$packageName';

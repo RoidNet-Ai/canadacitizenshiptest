@@ -217,4 +217,6 @@ const Map<String, String> stringsHi = {
   "Your {n} questions are ready. A short session keeps your streak going.": "आपके {n} प्रश्न तैयार हैं। छोटा सत्र आपकी स्ट्रीक बनाए रखता है।",
   "{n} questions, {p}% mastered": "{n} प्रश्न, {p}% सीखे",
   "{i} of {n}": "{n} में से {i}",
+  "Later": "बाद में",
+  "Update now": "अभी अपडेट करें",
 };

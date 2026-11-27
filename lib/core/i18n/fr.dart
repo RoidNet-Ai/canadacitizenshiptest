@@ -245,4 +245,6 @@ const Map<String, String> frStrings = {
   "Practice this chapter": "Pratiquer ce chapitre",
   "{n} questions, {p}% mastered": "{n} questions, {p} % maîtrisé",
   "{i} of {n}": "{i} sur {n}",
+  "Later": "Plus tard",
+  "Update now": "Mettre à jour",
 };

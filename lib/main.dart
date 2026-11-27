@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'core/services/telemetry.dart';
 import 'core/store/stores.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await Telemetry.init();
   final prefs = await SharedPreferences.getInstance();
   runApp(
     ProviderScope(

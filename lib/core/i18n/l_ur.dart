@@ -217,4 +217,6 @@ const Map<String, String> stringsUr = {
   "Your {n} questions are ready. A short session keeps your streak going.": "آپ کے {n} سوالات تیار ہیں۔ مختصر سیشن آپ کا سلسلہ برقرار رکھتا ہے۔",
   "{n} questions, {p}% mastered": "{n} سوالات، {p}% مہارت",
   "{i} of {n}": "{n} میں سے {i}",
+  "Later": "بعد میں",
+  "Update now": "ابھی اپ ڈیٹ کریں",
 };

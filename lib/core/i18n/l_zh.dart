@@ -217,4 +217,6 @@ const Map<String, String> stringsZh = {
   "Your {n} questions are ready. A short session keeps your streak going.": "您有 {n} 道题待复习。短短一节学习就能保持连续天数。",
   "{n} questions, {p}% mastered": "{n} 题，已掌握 {p}%",
   "{i} of {n}": "第 {i} 张，共 {n} 张",
+  "Later": "以后再说",
+  "Update now": "立即更新",
 };
