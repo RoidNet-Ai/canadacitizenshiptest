@@ -35,45 +35,49 @@ class PathPage extends ConsumerWidget {
             final qs = c.inChapter(ch.id);
             final m = mastery(qs, stats);
             final left = i.isEven;
-            final node = Column(children: [
-              ProgressRing(
-                value: m,
-                size: 76,
-                stroke: 7,
-                color: m >= 0.8 ? AppColors.success(context) : scheme.primary,
-                child: Icon(ch.icon, color: scheme.primary),
-              ),
-            ]);
+            final node = Column(
+              children: [
+                ProgressRing(
+                  value: m,
+                  size: 76,
+                  stroke: 7,
+                  color: m >= 0.8 ? AppColors.success(context) : scheme.primary,
+                  child: Icon(ch.icon, color: scheme.primary),
+                ),
+              ],
+            );
             final label = Expanded(
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 child: Column(
-                  crossAxisAlignment:
-                      left ? CrossAxisAlignment.start : CrossAxisAlignment.end,
+                  crossAxisAlignment: left
+                      ? CrossAxisAlignment.start
+                      : CrossAxisAlignment.end,
                   children: [
-                    Text('${i + 1}. ${ch.title}',
-                        textAlign: left ? TextAlign.start : TextAlign.end,
-                        style: Theme.of(context)
-                            .textTheme
-                            .titleMedium
-                            ?.copyWith(fontWeight: FontWeight.w700)),
-                    Text('${qs.length} questions, ${(m * 100).round()}% mastered',
-                        style: Theme.of(context).textTheme.bodySmall),
+                    Text(
+                      '${i + 1}. ${ch.title}',
+                      textAlign: left ? TextAlign.start : TextAlign.end,
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(fontWeight: FontWeight.w700),
+                    ),
+                    Text(
+                      '${qs.length} questions, ${(m * 100).round()}% mastered',
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
                   ],
                 ),
               ),
             );
             return Padding(
               padding: EdgeInsets.only(
-                  bottom: 18, left: left ? 0 : 36, right: left ? 36 : 0),
+                bottom: 18,
+                left: left ? 0 : 36,
+                right: left ? 36 : 0,
+              ),
               child: InkWell(
                 borderRadius: BorderRadius.circular(20),
                 onTap: () => context.push('/chapter/${ch.id}'),
-                child: Row(
-                  children: left
-                      ? [node, label]
-                      : [label, node],
-                ),
+                child: Row(children: left ? [node, label] : [label, node]),
               ),
             );
           },
@@ -106,12 +110,15 @@ class ChapterPage extends ConsumerWidget {
               Text(ch.blurb, style: Theme.of(context).textTheme.bodyLarge),
               const SizedBox(height: 16),
               FilledButton(
-                onPressed: () => context.push('/quiz',
-                    extra: QuizConfig(
-                        title: ch.title,
-                        questions: (c.inChapter(chapterId)..shuffle(Random()))
-                            .take(10)
-                            .toList())),
+                onPressed: () => context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: ch.title,
+                    questions: (c.inChapter(
+                      chapterId,
+                    )..shuffle(Random())).take(10).toList(),
+                  ),
+                ),
                 child: Text(tr('Practice 10 questions')),
               ),
               const SizedBox(height: 16),
@@ -124,9 +131,11 @@ class ChapterPage extends ConsumerWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(f.title,
-                              style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                                  fontWeight: FontWeight.w700)),
+                          Text(
+                            f.title,
+                            style: Theme.of(context).textTheme.titleMedium
+                                ?.copyWith(fontWeight: FontWeight.w700),
+                          ),
                           const SizedBox(height: 6),
                           Text(f.body, style: const TextStyle(height: 1.4)),
                         ],

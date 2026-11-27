@@ -2,7 +2,7 @@
 
 Title (30/30): Canadian Citizenship Test Prep
 
-Short (76/80): Canadian citizenship test practice: 20-question mock tests & Discover Canada
+Short (72/80): Canadian citizenship test 2027: 20-question mock tests & Discover Canada
 
 Category: Education. Tags: Education, Exam prep, Study, Quiz, Flashcards, Learning
 

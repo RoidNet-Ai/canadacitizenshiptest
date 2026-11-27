@@ -48,7 +48,9 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 16),
-            child: Center(child: Text(tr('Score {a} / {b}', {'a': _score, 'b': _rounds}))),
+            child: Center(
+              child: Text(tr('Score {a} / {b}', {'a': _score, 'b': _rounds})),
+            ),
           ),
         ],
       ),
@@ -65,65 +67,80 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
-              Text(_found ? tr('What is the capital of {name}?', {'name': provinceName(_target)}) : tr('Tap {name}', {'name': provinceName(_target)}),
-                  style: Theme.of(context).textTheme.headlineSmall),
+              Text(
+                _found
+                    ? tr('What is the capital of {name}?', {
+                        'name': provinceName(_target),
+                      })
+                    : tr('Tap {name}', {'name': provinceName(_target)}),
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
               const SizedBox(height: 16),
               AspectRatio(
                 aspectRatio: cols / (rows * 1.3),
-                child: LayoutBuilder(builder: (context, box) {
-                  final w = box.maxWidth / cols;
-                  final h = box.maxHeight / rows;
-                  return Stack(children: [
-                    for (final p in c.provinces)
-                      Positioned(
-                        left: p.col * w,
-                        top: p.row * h,
-                        width: w,
-                        height: h,
-                        child: Padding(
-                          padding: const EdgeInsets.all(2),
-                          child: Semantics(
-                            button: true,
-                            label: p.name,
-                            child: Material(
-                              color: _found && p == _target
-                                  ? AppColors.success(context)
-                                  : p == _wrongTap
+                child: LayoutBuilder(
+                  builder: (context, box) {
+                    final w = box.maxWidth / cols;
+                    final h = box.maxHeight / rows;
+                    return Stack(
+                      children: [
+                        for (final p in c.provinces)
+                          Positioned(
+                            left: p.col * w,
+                            top: p.row * h,
+                            width: w,
+                            height: h,
+                            child: Padding(
+                              padding: const EdgeInsets.all(2),
+                              child: Semantics(
+                                button: true,
+                                label: p.name,
+                                child: Material(
+                                  color: _found && p == _target
+                                      ? AppColors.success(context)
+                                      : p == _wrongTap
                                       ? AppColors.maple_(context)
                                       : p.isTerritory
-                                          ? AppColors.tint(context)
-                                          : scheme.primary,
-                              borderRadius: BorderRadius.circular(8),
-                              child: InkWell(
-                                borderRadius: BorderRadius.circular(8),
-                                onTap: _found
-                                    ? null
-                                    : () => setState(() {
-                                          _rounds++;
-                                          if (p == _target) {
-                                            _found = true;
-                                          } else {
-                                            _wrongTap = p;
-                                            _next(c.provinces);
-                                          }
-                                        }),
-                                child: Center(
-                                  child: Text(p.code,
-                                      style: TextStyle(
+                                      ? AppColors.tint(context)
+                                      : scheme.primary,
+                                  borderRadius: BorderRadius.circular(8),
+                                  child: InkWell(
+                                    borderRadius: BorderRadius.circular(8),
+                                    onTap: _found
+                                        ? null
+                                        : () => setState(() {
+                                            _rounds++;
+                                            if (p == _target) {
+                                              _found = true;
+                                            } else {
+                                              _wrongTap = p;
+                                              _next(c.provinces);
+                                            }
+                                          }),
+                                    child: Center(
+                                      child: Text(
+                                        p.code,
+                                        style: TextStyle(
                                           fontWeight: FontWeight.w800,
-                                          color: (_found && p == _target) || p == _wrongTap
+                                          color:
+                                              (_found && p == _target) ||
+                                                  p == _wrongTap
                                               ? Colors.black
                                               : p.isTerritory
-                                                  ? scheme.onSurface
-                                                  : scheme.onPrimary)),
+                                              ? scheme.onSurface
+                                              : scheme.onPrimary,
+                                        ),
+                                      ),
+                                    ),
+                                  ),
                                 ),
                               ),
                             ),
                           ),
-                        ),
-                      ),
-                  ]);
-                }),
+                      ],
+                    );
+                  },
+                ),
               ),
               const SizedBox(height: 20),
               if (_found)
@@ -137,20 +154,38 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
                               setState(() => _capitalPick = o);
                               final ok = o == capitalName(_target);
                               if (ok) _score++;
-                              ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                                  content: Text(ok
-                                      ? tr('Correct. Joined in {y}.', {'y': _target.year})
-                                      : tr('It is {c}.', {'c': capitalName(_target)}))));
-                              Future.delayed(const Duration(milliseconds: 900), () {
-                                if (mounted) setState(() => _next(c.provinces));
-                              });
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  content: Text(
+                                    ok
+                                        ? tr('Correct. Joined in {y}.', {
+                                            'y': _target.year,
+                                          })
+                                        : tr('It is {c}.', {
+                                            'c': capitalName(_target),
+                                          }),
+                                  ),
+                                ),
+                              );
+                              Future.delayed(
+                                const Duration(milliseconds: 900),
+                                () {
+                                  if (mounted) {
+                                    setState(() => _next(c.provinces));
+                                  }
+                                },
+                              );
                             },
                       child: Text(o),
                     ),
                   ),
               if (_wrongTap != null && !_found)
-                Text(tr('That was {name}. New target above.', {'name': provinceName(_wrongTap!)}),
-                    style: TextStyle(color: AppColors.maple_(context))),
+                Text(
+                  tr('That was {name}. New target above.', {
+                    'name': provinceName(_wrongTap!),
+                  }),
+                  style: TextStyle(color: AppColors.maple_(context)),
+                ),
             ],
           );
         },

@@ -1,0 +1,369 @@
+# type | chapter | level | question | correct | wrong1 | wrong2 | wrong3 | explanation   (tf: statement | T/F | explanation). A trailing "~" in the explanation marks a time-sensitive fact.
+mc|symbols|1|When was the current Canadian flag first raised?|1965|1867|1921|1982|The red-white-red flag was raised for the first time in 1965.
+mc|symbols|2|Since which year have red and white been the national colours of Canada?|1921|1867|1965|1982|Red and white were already colours of France and England, and became Canada's national colours in 1921.
+mc|symbols|2|For about how long did the Canadian Red Ensign serve as the flag?|About 100 years|About 20 years|About 50 years|About 200 years|The Red Ensign was the Canadian flag for roughly a century.
+mc|symbols|2|Since when have maple leaves appeared on Canadian uniforms and insignia?|The 1850s|The 1700s|The 1920s|The 1960s|Maple leaves have been used on Canadian uniforms since the 1850s.
+mc|symbols|2|Who adopted the maple leaf as a symbol in the 1700s?|French Canadians|The Hudson's Bay Company|The Royal Navy|The Loyalists|French Canadians took up the maple leaf in the 1700s.
+mc|symbols|1|What does the national motto A mari usque ad mare mean?|From sea to sea|Peace and order|Strong and free|One nation under the Crown|The Latin motto means "from sea to sea".
+mc|symbols|2|The coat of arms contains symbols of which four places?|England, France, Scotland and Ireland|England, Wales, Spain and Portugal|France, Spain, Germany and Italy|England, Scotland, Norway and Denmark|The arms combine the symbols of England, France, Scotland and Ireland, plus maple leaves.
+mc|symbols|2|Where can the coat of arms be seen?|On government documents and public buildings|Only on military uniforms|Only on postage stamps|Only on provincial licence plates|The arms appear on dollar bills, government documents and public buildings.
+mc|symbols|2|In which style are the Parliament Buildings designed?|Gothic Revival|Modern glass and steel|Spanish colonial|Art deco|The Parliament Buildings use the Gothic Revival style popular in the time of Queen Victoria.
+mc|symbols|3|Which part of the original Parliament buildings still stands today?|The Library|The Centre Block|The Peace Tower|The Senate chamber|The Centre Block burned in 1916. Only the Library remains from the original building.
+mc|symbols|2|When was the Peace Tower completed?|1927|1867|1916|1945|The Peace Tower was completed in 1927 in memory of the First World War.
+mc|symbols|2|What do the Books of Remembrance in the Peace Tower list?|People who died serving Canada in wars or on duty|Every Prime Minister of Canada|All new citizens each year|Winners of the Victoria Cross only|The Memorial Chamber holds the names of those who died serving Canada.
+mc|symbols|2|What happened to the Centre Block in 1916?|It was destroyed by an accidental fire|It was opened to the public|It was bombed in wartime|It was moved to a new site|The Centre Block burned in 1916 and was rebuilt in 1922.
+mc|symbols|2|What is Canada's most popular spectator sport?|Ice hockey|Soccer|Curling|Lacrosse|Hockey is the most popular spectator sport and the national winter sport.
+mc|symbols|2|Which sport is the official national summer sport?|Lacrosse|Baseball|Soccer|Canoeing|Lacrosse, first played by Aboriginal peoples, is the national summer sport.
+mc|symbols|2|Which game has the most registered players in Canada?|Soccer|Hockey|Football|Curling|Soccer has more registered players than any other game.
+mc|symbols|2|Who brought the ice game of curling to Canada?|Scottish pioneers|French explorers|Dutch settlers|Viking sailors|Curling was introduced by Scottish pioneers.
+mc|symbols|2|Who donated the Stanley Cup?|Lord Stanley, the Governor General|Wayne Gretzky|The Hudson's Bay Company|Queen Victoria|Lord Stanley gave the Stanley Cup in 1892.
+mc|symbols|3|When was the Stanley Cup donated?|1892|1867|1909|1934|Lord Stanley donated the Cup in 1892.
+mc|symbols|3|Who established the Clarkson Cup for women's hockey?|Adrienne Clarkson|Lord Stanley|Lord Grey|Kim Campbell|Adrienne Clarkson, the 26th Governor General, set it up in 2005.
+mc|symbols|3|Who was the first Governor General of Asian origin?|Adrienne Clarkson|Michaelle Jean|Roland Michener|Vincent Massey|Adrienne Clarkson was the 26th Governor General and the first of Asian origin.
+mc|symbols|2|What does the beaver represent?|A symbol of the Hudson's Bay Company and Canadian industry|The royal family|The French king|The Canadian Navy|The beaver was adopted as a symbol of the Hudson's Bay Company long ago.
+mc|symbols|2|On which coin does the beaver appear?|The five-cent coin|The dollar coin|The twenty-five-cent coin|The ten-cent coin|The beaver is on the nickel.
+mc|symbols|3|Which two provinces have a beaver on their coat of arms?|Saskatchewan and Alberta|Quebec and Ontario|Manitoba and Nova Scotia|Newfoundland and Prince Edward Island|The beaver appears on the arms of Saskatchewan and Alberta.
+mc|symbols|2|What is the fleur-de-lys?|A lily that symbolized French royalty|A type of maple leaf|A Mohawk symbol|The Quebec bird|The fleur-de-lys was the symbol of French royalty and New France.
+mc|symbols|3|Which year did Quebec adopt its own flag with the Cross and fleur-de-lys?|1948|1867|1965|1980|Quebec adopted its flag in 1948.
+mc|symbols|2|For about how long has the Crown been a symbol of the state in Canada?|400 years|50 years|100 years|1,000 years|The Crown has been a symbol of the state for 400 years.
+mc|symbols|1|In which year did Canada become a constitutional monarchy in its own right?|1867|1759|1931|1982|Canada has been a constitutional monarchy since Confederation in 1867.
+mc|symbols|1|When was O Canada proclaimed the national anthem?|1980|1867|1965|1920|O Canada became the national anthem in 1980.
+mc|symbols|2|Where was O Canada first sung?|Québec City|Toronto|Halifax|Ottawa|It was first sung in Québec City in 1880.
+mc|symbols|2|Which statement about the anthem is true?|English and French Canadians sing different words|The words are the same in both languages|It has never been sung in French|It is a translation of God Save the Queen|The English and French words differ.
+mc|symbols|2|What is the Victoria Cross?|The highest honour for valour|A medal for public service|A sports trophy|A cross awarded for long service|The V.C. is awarded for the most conspicuous bravery.
+mc|symbols|3|Who was the first black man awarded the Victoria Cross?|William Hall|Filip Konowal|Paul Triquet|Robert Hampton Gray|Able Seaman William Hall of Nova Scotia earned it at the Siege of Lucknow.
+mc|symbols|3|Who was the last Canadian to receive the Victoria Cross to date?|Robert Hampton Gray|Billy Bishop|Paul Triquet|Filip Konowal|Gray was killed in August 1945, a few days before the war ended.
+mc|symbols|3|Which Victoria Cross recipient was born in Ukraine?|Filip Konowal|Billy Bishop|Paul Triquet|William Hall|Konowal showed courage at Hill 70 in 1917.
+mc|symbols|3|Where did Paul Triquet earn the Victoria Cross?|Casa Berardi, Italy|Vimy Ridge|Dieppe|Juno Beach|Triquet led his men at Casa Berardi in 1943.
+mc|symbols|3|Which flying ace earned the Victoria Cross in the First World War?|Billy Bishop|Robert Hampton Gray|Paul Triquet|Wolfe|Billy Bishop was born in Owen Sound, Ontario.
+mc|symbols|2|When did Canada start its own honours system with the Order of Canada?|1967|1867|1947|1982|The Order of Canada was created in 1967, the centennial of Confederation.
+mc|symbols|2|What are official awards called in Canada?|Honours|Titles|Certificates|Prizes|Official awards are honours: orders, decorations and medals.
+mc|symbols|2|Which musician received the Order of Canada in 1973 in the guide's photo?|Oscar Peterson|Wayne Gretzky|Healey Willan|Glenn Gould|The jazz pianist Oscar Peterson is shown receiving it.
+mc|symbols|1|Which holiday falls on July 1?|Canada Day|Victoria Day|Labour Day|Thanksgiving|Canada Day is July 1.
+mc|symbols|1|On what date is Remembrance Day?|November 11|April 9|June 24|December 26|Remembrance Day is November 11.
+mc|symbols|2|When is Labour Day?|The first Monday of September|The second Monday of October|July 1|January 11|Labour Day is the first Monday in September.
+mc|symbols|2|What is celebrated on Victoria Day?|The Sovereign's birthday|Confederation|The end of the First World War|The first Parliament|Victoria Day falls on the Monday before May 25.
+mc|symbols|3|When is Fête nationale in Quebec?|June 24|July 1|April 9|November 11|It marks the Feast of St. John the Baptist on June 24.
+mc|symbols|2|What does Vimy Day, April 9, remember?|The Battle of Vimy Ridge|The Quebec Act|The Charter of Rights|The Battle of the Plains of Abraham|April 9 remembers Vimy Ridge in 1917.
+mc|symbols|3|Which two days honour Canada's early Prime Ministers?|January 11 and November 20|January 1 and July 1|June 24 and September 1|April 9 and May 25|They are Sir John A. Macdonald Day and Sir Wilfrid Laurier Day.
+mc|symbols|2|On what date is Boxing Day?|December 26|December 25|January 1|January 11|Boxing Day is December 26.
+mc|symbols|3|When is Good Friday?|The Friday before Easter Sunday|The Monday after Easter|April 9|November 11|Good Friday is the Friday immediately before Easter Sunday.
+tf|symbols|1|The Maple Leaf flag was first raised in 1965.|T|The flag was first raised in 1965.
+tf|symbols|1|Canada's national anthem is God Save the Queen.|F|The national anthem is O Canada. God Save the Queen is the Royal Anthem.
+tf|symbols|2|The Royal Anthem can be played on any occasion to honour the Sovereign.|T|Canadians may play or sing it whenever they wish to honour the Sovereign.
+tf|symbols|2|The snowmobile is the national symbol of Canada.|F|The maple leaf is the best-known symbol.
+tf|symbols|2|Lacrosse was first played by Aboriginal peoples.|T|Lacrosse is an ancient sport first played by Aboriginal peoples.
+tf|symbols|1|Basketball is the national winter sport.|F|Hockey is considered the national winter sport.
+tf|symbols|2|The Official Languages Act was passed in 1969.|T|The act sets equality for French and English in federal institutions.
+mc|symbols|3|Which of these is NOT an objective of the Official Languages Act?|Make French the only language of government|Establish equality of French and English in federal institutions|Support official language minority communities|Promote equality of French and English in society|The act aims for equality, not for a single language.
+mc|economy|2|About what share of Canadian exports goes to the U.S.A.?|Over three-quarters|About one-tenth|About one-third|Exactly half|More than three-quarters of exports go to the U.S.A.~
+mc|economy|3|What does the Peace Arch at Blaine, Washington, symbolize?|Close ties between Canada and the U.S.A.|Canada's independence from Britain|The end of the War of 1812|The Alaska boundary|Its inscription speaks of "children of a common mother".
+mc|economy|2|What are Canada's three main types of industry?|Manufacturing, natural resources and service|Banking, fashion and tourism|Farming, mining and sports|Media, retail and shipping|The guide names manufacturing, natural resources and service industries.
+mc|economy|2|About what share of working Canadians have jobs in service industries?|More than 75%|About 10%|About 25%|About 50%|More than three-quarters work in services.~
+mc|economy|2|Which of these is a natural resources industry?|Forestry|Banking|Retail|Education|Forestry, fishing, agriculture, mining and energy are natural resources industries.
+mc|economy|2|Which of these is a service industry?|Tourism|Mining|Fishing|Forestry|Service jobs include tourism, banking, education and health care.
+mc|economy|2|In which year did Mexico become a partner in NAFTA?|1994|1988|1867|2008|Mexico joined the broader North American Free Trade Agreement in 1994.
+tf|economy|2|Canada is among the ten largest economies in the world.|T|The guide places Canada among the ten largest economies.~
+tf|economy|2|Most of Canada's exports are destined for Europe.|F|Over three-quarters go to the United States.
+mc|regions|1|How many provinces does Canada have?|Ten|Eight|Twelve|Thirteen|Canada has ten provinces and three territories.
+mc|regions|1|How many territories does Canada have?|Three|Two|Four|Five|The territories are Yukon, the Northwest Territories and Nunavut.
+mc|regions|2|Which river is Ottawa located on?|The Ottawa River|The St. Lawrence River|The Fraser River|The Mackenzie River|Ottawa sits on the Ottawa River.
+mc|regions|2|Who chose Ottawa as the capital in 1857?|Queen Victoria|Sir John A. Macdonald|Lord Durham|Samuel de Champlain|Queen Victoria chose Ottawa in 1857.
+mc|regions|3|What is the Rideau Canal today?|A tourist attraction and winter skateway|A military fort|A major railway|A hydro-electric dam|It was once a military waterway.
+mc|regions|2|How many regions does the guide say Canada has?|Five|Three|Four|Seven|The regions are Atlantic, Central, Prairie, West Coast and North.
+mc|regions|1|Canada is the second largest country on earth. About how big is it?|10 million square kilometres|1 million square kilometres|5 million square kilometres|20 million square kilometres|The guide gives 10 million square kilometres.
+mc|regions|2|Which province has its own time zone and is the most easterly point in North America?|Newfoundland and Labrador|Nova Scotia|Prince Edward Island|New Brunswick|Newfoundland and Labrador has its own time zone.
+mc|regions|2|What contributes much of the economy of Newfoundland and Labrador today?|Off-shore oil and gas|Wheat|Car making|Diamonds|Off-shore oil and gas make a substantial contribution.
+mc|regions|2|Which province was founded by the United Empire Loyalists and has the St. John River system?|New Brunswick|Nova Scotia|Quebec|Prince Edward Island|New Brunswick has the second largest river system on the Atlantic coast.
+mc|regions|2|Which is the principal Acadian city in New Brunswick?|Moncton|Saint John|Fredericton|Halifax|Moncton is the principal Francophone Acadian centre.
+mc|regions|2|Which is the largest city and port of New Brunswick?|Saint John|Moncton|Fredericton|Bathurst|Saint John is the largest city, port and manufacturing centre.
+mc|regions|2|About how much of New Brunswick's population lives and works in French?|About one-third|About one-tenth|About half|Almost all|About a third of the population lives in French.~
+mc|regions|2|Which is the smallest province?|Prince Edward Island|Nova Scotia|New Brunswick|Newfoundland and Labrador|P.E.I. is the smallest province.
+mc|regions|2|What crop is P.E.I. especially known for?|Potatoes|Wheat|Canola|Grapes|P.E.I. is known for red soil and potatoes.
+mc|regions|2|What connects P.E.I. to the mainland?|The Confederation Bridge|The Rideau Canal|The Peace Arch|The Trans-Canada Highway only|It is one of the longest continuous multispan bridges in the world.
+mc|regions|2|Who wrote Anne of Green Gables?|Lucy Maud Montgomery|Pauline Johnson|Margaret Laurence|Stephen Leacock|The story is set in P.E.I.
+mc|regions|2|Which province is called the birthplace of Confederation?|Prince Edward Island|Quebec|Ontario|Nova Scotia|The Charlottetown Conference of 1864 is why P.E.I. holds this name.
+mc|regions|2|Which Atlantic province is the most populous?|Nova Scotia|New Brunswick|Newfoundland and Labrador|Prince Edward Island|Nova Scotia is the most populous Atlantic province.~
+mc|regions|2|Where are the world's highest tides?|The Bay of Fundy|Hudson Bay|Lake Superior|The Gulf of St. Lawrence|The highest tides are in the Bay of Fundy, Nova Scotia.
+mc|regions|3|Where is Canada's largest naval base on the east coast?|Halifax|Québec City|St. John's|Victoria|Halifax is home to Canada's largest naval base.
+mc|regions|3|About how many annual festivals does Nova Scotia have?|Over 700|About 50|About 100|About 2,000|Nova Scotia has over 700 festivals each year.
+mc|regions|2|Where do more than half of Canadians live?|Near the Great Lakes and St. Lawrence River|On the Prairies|On the West Coast|In the North|Central Canada is home to over half of all Canadians.
+mc|regions|2|How much of Canadian manufactured goods do Ontario and Quebec produce?|More than three-quarters|About one-tenth|About one-third|About half|Together they make more than three-quarters.~
+mc|regions|2|What fraction of Quebecers speak French as their first language?|More than three-quarters|About one-quarter|About half|Under one-tenth|More than three-quarters have French as their first language.~
+mc|regions|2|What is Canada's main producer of pulp and paper?|Quebec|Alberta|Nova Scotia|Manitoba|Quebec is the main producer of pulp and paper.
+mc|regions|2|What makes Quebec Canada's largest producer of hydro-electricity?|Its huge supply of fresh water|Its coal mines|Its oil sands|Its tides|Fresh water supplies its hydro-electric power.
+mc|regions|2|Montreal is the second largest mainly French-speaking city in the world after which city?|Paris|Brussels|Geneva|Marseille|Only Paris is bigger.
+mc|regions|2|Which city is Canada's second largest?|Montreal|Vancouver|Ottawa|Calgary|Montreal is the second largest city and famous for diversity.~
+mc|regions|2|Which is the largest city and main financial centre of Canada?|Toronto|Montreal|Ottawa|Vancouver|Toronto is the largest city and main financial centre.
+mc|regions|2|About what share of Canadians live in Ontario?|More than one-third|About one-tenth|About half|About one-quarter|Ontario has over 12 million people.~
+mc|regions|2|Which is the largest freshwater lake in the world, lying between Ontario and the U.S.A.?|Lake Superior|Lake Erie|Lake Huron|Lake Ontario|Lake Superior is the largest freshwater lake in the world.
+mc|regions|3|Which Great Lake lies entirely in the U.S.A.?|Lake Michigan|Lake Huron|Lake Erie|Lake Ontario|Lake Michigan is in the U.S.A. only.
+mc|regions|2|Which Ontario region is known for vineyards and fruit?|Niagara|Muskoka|Algonquin|Windsor|Niagara is known for vineyards, wines and fruit.
+mc|regions|2|What is the Prairie climate like?|Mostly dry, cold winters and hot summers|Mild and wet all year|Tropical|Cool and humid year round|The Prairies are mostly dry.
+mc|regions|2|Which famous Winnipeg intersection is in the Exchange District?|Portage and Main|Yonge and Bloor|Robson and Granville|Rideau and Sussex|Portage and Main is the most famous intersection in Canada.
+mc|regions|3|Which Winnipeg neighbourhood is the largest French community in Western Canada?|St. Boniface|Exchange District|Fort Garry|The Forks|St. Boniface has about 45,000 Francophones.~
+mc|regions|2|Which province has the largest share of Aboriginal people?|Manitoba|Ontario|Quebec|Nova Scotia|Manitoba has the largest Aboriginal population of any province, over 15%.~
+mc|regions|2|Which province was once known as the "wheat province"?|Saskatchewan|Manitoba|Alberta|Ontario|Saskatchewan was the "breadbasket of the world".
+mc|regions|3|How much of Canada's arable land does Saskatchewan have?|About 40%|About 10%|About 20%|About 75%|Saskatchewan has 40% of the arable land.~
+mc|regions|3|Which two minerals does Saskatchewan have the world's richest deposits of?|Uranium and potash|Gold and silver|Diamonds and copper|Zinc and lead|Potash is used in fertilizer.
+mc|regions|2|Which city is home to the RCMP training academy?|Regina|Edmonton|Winnipeg|Ottawa|Regina is home to the RCMP training academy.
+mc|regions|2|What is the largest city in Saskatchewan?|Saskatoon|Regina|Moose Jaw|Prince Albert|Saskatoon is the largest city.
+mc|regions|2|After whom were Alberta and Lake Louise named?|Princess Louise Caroline Alberta|Queen Victoria|Queen Elizabeth I|Lord Strathcona|She was the fourth daughter of Queen Victoria.
+mc|regions|2|When was Banff National Park established?|1885|1867|1905|1949|Banff was established in 1885.
+mc|regions|2|What do the Alberta Badlands contain?|Rich deposits of prehistoric fossils|Diamond mines|Wheat fields|Hydro dams|They hold some of the world's richest dinosaur finds.
+mc|regions|2|Which province is the largest producer of oil and gas?|Alberta|Saskatchewan|British Columbia|Newfoundland and Labrador|Alberta leads, with oil sands in the north.
+mc|regions|2|What is B.C.'s most valuable forestry industry known for?|Lumber, newsprint and pulp and paper|Wheat|Potash|Cod|About half of B.C.'s goods are forestry products.
+mc|regions|2|Which valley in B.C. is known for fruit orchards and wine?|Okanagan Valley|Fraser Valley|Peace River|Kootenay|The Okanagan is known for fruit and wine.
+mc|regions|2|About how many provincial parks does B.C. have?|About 600|About 60|About 6,000|About 20|B.C. has the most extensive park system.
+mc|regions|2|Which languages are the most spoken in B.C. cities after English?|Chinese and Punjabi|French and Spanish|German and Italian|Arabic and Urdu|Large Asian communities speak Chinese and Punjabi.
+mc|regions|2|What is Canada's busiest port?|The Port of Vancouver|The Port of Halifax|The Port of Montreal|The Port of Saint John|Vancouver is the largest and busiest and the gateway to Asia-Pacific.
+mc|regions|2|Which city is the headquarters of the navy's Pacific fleet?|Victoria|Vancouver|Prince Rupert|Kelowna|Victoria is a tourist centre and navy headquarters.
+mc|regions|2|How much of Canada's land mass do the territories hold?|One-third|One-tenth|One-half|One-twentieth|The three territories hold a third of Canada's land with about 100,000 people.~
+mc|regions|2|Why is the North called the "Land of the Midnight Sun"?|Daylight can last up to 24 hours in summer|The sun never sets all year|It is near the equator|It has northern lights|At the height of summer there can be 24 hours of daylight.
+mc|regions|2|Which event brought thousands of miners to Yukon in the 1890s?|The Gold Rush|The Fur Trade|The Oil Boom|The railway|The Gold Rush was celebrated by poet Robert W. Service.
+mc|regions|3|Which railway runs between Skagway, Alaska, and Whitehorse?|White Pass and Yukon Railway|Canadian Pacific Railway|Hudson Bay Railway|Via Rail|It opened in 1900.
+mc|regions|3|What is the lowest temperature ever recorded in Canada?|-63°C in Yukon|-40°C in Nunavut|-50°C in Alberta|-70°C in the N.W.T.|Yukon holds the record at -63°C.
+mc|regions|2|When was Nunavut established?|1999|1949|1905|1982|Nunavut was created in 1999 from the Northwest Territories.
+mc|regions|3|How is the Nunavut Legislative Assembly different?|It chooses a premier and ministers by consensus|It has political parties like the House of Commons|It has an upper house|It is appointed by the Governor General|Its members choose leaders by consensus.
+mc|regions|3|After whom was Iqaluit, formerly Frobisher Bay, named?|Martin Frobisher|Henry Hudson|John Cabot|Jacques Cartier|Frobisher explored the Arctic for Queen Elizabeth I in 1576.
+mc|regions|3|About how much of Nunavut's population is Inuit?|About 85%|About 10%|About 50%|About 25%|About 85% are Inuit.~
+mc|regions|2|Which city is called the "diamond capital of North America"?|Yellowknife|Whitehorse|Iqaluit|Edmonton|Yellowknife holds that name.
+mc|regions|3|Which river is the second-longest river system in North America after the Mississippi?|The Mackenzie River|The St. Lawrence River|The Fraser River|The Yukon River|The Mackenzie is 4,200 km long.
+mc|regions|3|Who do the Canadian Rangers belong to?|The Canadian Forces Reserves|The RCMP|The Navy|The Coast Guard|They are part of the militia, drawing on indigenous knowledge.
+mc|regions|3|Who was Sir William Logan?|A geologist who founded the Geological Survey of Canada|A Prime Minister|An explorer of the Pacific|A hockey pioneer|He founded the Geological Survey of Canada in 1842.
+mc|regions|2|Which animal is a symbol of Canada's North?|The caribou|The beaver|The moose|The bison|The caribou (reindeer) is a symbol of the North.
+tf|regions|1|Canada has five distinct regions.|T|The guide lists five regions.
+tf|regions|1|Vancouver is the capital of British Columbia.|F|The capital is Victoria.
+tf|regions|2|Toronto is the capital of Canada.|F|Ottawa is the national capital. Toronto is the capital of Ontario.
+tf|regions|2|The three northern territories have the status of provinces.|F|The territories do not have provincial status.
+tf|regions|2|Saskatchewan is the most populous Prairie province.|F|Alberta is the most populous Prairie province.
+tf|regions|2|The Bay of Fundy has the highest tides in the world.|T|It is in Nova Scotia and New Brunswick.
+mc|history|2|Which Iceland-based seafarers reached Labrador and Newfoundland about 1,000 years ago?|The Vikings|The Basques|The Portuguese|The Dutch|The Vikings also colonized Greenland.
+mc|history|3|What is L'Anse aux Meadows?|A Viking settlement site and World Heritage site|A French fort in Québec|A Loyalist village in Nova Scotia|A battlefield from the War of 1812|It is the remains of a Viking settlement in Newfoundland.
+mc|history|2|Which king did Jacques Cartier claim the land for?|King Francis I of France|King Henry VIII|King Louis XIV|King George III|Cartier made three voyages between 1534 and 1542.
+mc|history|2|What did Jacques Cartier first explore?|The St. Lawrence River|The Fraser River|The Mackenzie River|Hudson Bay|He was the first European to explore the St. Lawrence.
+mc|history|3|When did the name Canada begin to appear on maps?|By the 1550s|By the 1750s|By the 1650s|By the 1850s|The name came from the word kanata.
+mc|history|3|When did English settlement in Canada begin?|1610|1497|1534|1759|The guide dates English settlement to 1610.
+mc|history|2|Who were the voyageurs and coureurs des bois?|Canoe travellers in the fur trade|French soldiers|Hudson's Bay Company officers|Loyalist farmers|They formed strong alliances with First Nations.
+mc|history|3|Which three leaders built a French empire in North America?|Jean Talon, Bishop Laval and Count Frontenac|Wolfe, Montcalm and Carleton|Cartier, Cabot and Champlain|Brock, Tecumseh and Salaberry|They built an empire from Hudson Bay to the Gulf of Mexico.
+mc|history|3|What did Count Frontenac say when told to surrender Quebec in 1690?|"My only reply will be from the mouths of my cannons!"|"We shall never surrender"|"Long live the King"|"Peace and good order"|He refused to give up Quebec to the English.
+mc|history|3|Which nations did Champlain ally with against the Iroquois?|The Algonquin, Montagnais and Huron|The Cree, Dene and Sioux|The Mohawk and Seneca|The Inuit and Haida|They were historic enemies of the Iroquois.
+mc|history|3|Which French hero won victories from James Bay to Nevis?|Pierre Le Moyne, Sieur d'Iberville|Count Frontenac|Jean Talon|Samuel de Champlain|Iberville was a great hero of New France.
+mc|history|2|Who commanded the armies at the Plains of Abraham?|Wolfe and Montcalm|Brock and Tecumseh|Carleton and Brant|Cartier and Macdonald|Both commanders were killed.
+mc|history|2|What did Great Britain rename the colony after the Conquest?|Province of Quebec|Upper Canada|New Britain|Acadia|The colony became the Province of Quebec.
+mc|history|2|What were French-speaking Catholic people of the colony called?|Habitants or Canadiens|Loyalists|Voyageurs|Acadians|They worked to keep their way of life under British rule.
+mc|history|3|Who defended Quebec against an American invasion in 1775?|Sir Guy Carleton|James Wolfe|Joseph Brant|Isaac Brock|Carleton also oversaw the Loyalist migration of 1782 to 1783.
+mc|history|2|About how many Loyalists fled the American Revolution to Nova Scotia and Quebec?|More than 40,000|About 1,000|About 5,000|About 400,000|The Loyalists were loyal to the Crown.
+mc|history|3|About how many black Loyalists came to Canada?|About 3,000|About 300|About 30,000|About 300,000|They came north seeking a better life.
+mc|history|3|Where did some black Nova Scotians establish a colony in 1792?|Freetown, Sierra Leone|Halifax, Nova Scotia|Port-Royal, Acadia|Kingston, Jamaica|It became a British colony for freed slaves.
+mc|history|2|In which year did the 13 colonies declare independence?|1776|1759|1812|1867|They formed the United States.
+mc|history|2|Which two provinces did the Constitutional Act of 1791 create?|Upper Canada and Lower Canada|Ontario and Manitoba|Quebec and Acadia|New Brunswick and Nova Scotia|It split the Province of Quebec.
+mc|history|3|Which year was Prince Edward Island's first elected assembly?|1773|1758|1785|1791|Nova Scotia was first in 1758. P.E.I. followed in 1773 and New Brunswick in 1785.
+mc|history|3|Which year was New Brunswick's first representative assembly?|1785|1758|1773|1791|New Brunswick's assembly was elected in 1785.
+mc|history|2|When did the United States launch its invasion of Canada in the War of 1812?|June 1812|July 1776|April 1917|May 1759|The Americans believed it would be easy to conquer Canada.
+mc|history|3|Who captured Detroit but died at Queenston Heights?|Major-General Sir Isaac Brock|Charles de Salaberry|Chief Tecumseh|James FitzGibbon|Brock was killed defending against an American attack.
+mc|history|3|Where did Charles de Salaberry's soldiers defeat American invaders?|Châteauguay|Queenston Heights|Plains of Abraham|Vimy Ridge|Mostly French Canadiens turned back 4,000 Americans.
+mc|history|3|What did the Americans burn in York in 1813?|Government House and the Parliament Buildings|The Citadel|Fort Henry|The Rideau Canal|York is now Toronto.
+mc|history|3|What did Major-General Robert Ross burn in 1814 in retaliation?|The White House and other public buildings in Washington, D.C.|Fort Detroit|New York harbour|The Capitol of Vermont|Ross led an expedition from Nova Scotia.
+mc|history|3|Which British duke helped found the national capital by choosing Bytown?|The Duke of Wellington|The Duke of Marlborough|The Duke of Kent|The Duke of York|Wellington chose Bytown as the end of the Rideau Canal.
+mc|history|2|Which Canadian site was part of the defence system after 1814?|Fort Henry at Kingston|Fort Garry|Louisbourg|Fort Langley|The British also built the Citadels at Halifax and Québec City.
+mc|history|2|When did the Montreal Stock Exchange open?|1832|1759|1867|1905|Early financial institutions opened in the late 1700s and early 1800s.
+mc|history|3|Which Hudson's Bay Company fort later became Winnipeg?|Fort Garry|Fort Edmonton|Fort Victoria|Fort Langley|Several trading posts later became cities.
+mc|history|2|Which rebellions took place in 1837 and 1838?|In Upper and Lower Canada|In Manitoba|In Nova Scotia|In British Columbia|Armed rebellions occurred outside Montreal and in Toronto.
+mc|history|2|What did the reformers of the 1830s want?|Faster progress toward full democracy|Annexation by Britain|Return to French rule|A new monarchy|They felt progress was too slow.
+mc|history|3|Who was sent to report on the rebellions?|Lord Durham|Lord Elgin|Lord Stanley|Lord Tweedsmuir|He recommended uniting the two Canadas with responsible government.
+mc|history|3|Which Governor of United Canada introduced responsible government in 1848 to 1849?|Lord Elgin|Lord Durham|Lord Dorchester|Lord Grey|He acted with encouragement from London.
+mc|history|3|Which reformer worked with La Fontaine toward responsible government in the Canadas?|Robert Baldwin|Sir John A. Macdonald|Joseph Brant|George Brown|Joseph Howe did the same in Nova Scotia.
+mc|history|3|Which reformer worked with British governors in Nova Scotia?|Joseph Howe|Robert Baldwin|Étienne-Paschal Taché|Sam Steele|Joseph Howe worked toward responsible government in Nova Scotia.
+mc|history|3|In which year were Upper and Lower Canada united as the Province of Canada?|1840|1791|1867|1849|They were united in 1840.
+mc|history|2|Who was Mary Ann Shadd Cary?|The first woman publisher in Canada|The first woman MP|A founder of the NWMP|A Loyalist leader|She founded and edited The Provincial Freeman in 1853.
+mc|history|2|Who was the first Lieutenant Governor of Upper Canada?|John Graves Simcoe|Isaac Brock|Guy Carleton|Lord Durham|Simcoe founded York, now Toronto.
+mc|history|2|In which year did the British Parliament abolish slavery throughout the Empire?|1833|1793|1807|1863|The buying and selling of slaves was banned in 1807.
+mc|history|3|When did the British Parliament prohibit buying and selling of slaves?|1807|1793|1833|1863|Slavery itself was abolished in 1833.
+mc|history|3|Which Fathers of Confederation came from Quebec?|Sir George-Étienne Cartier and Sir Étienne-Paschal Taché|Sir Leonard Tilley and Sir Charles Tupper|Louis Riel and Gabriel Dumont|Joseph Howe and Robert Baldwin|Cartier was the key architect from Quebec.
+mc|history|3|Which Father of Confederation suggested the term Dominion of Canada?|Sir Leonard Tilley|Sir John A. Macdonald|Sir George-Étienne Cartier|Sir Étienne-Paschal Taché|Tilley was inspired by Psalm 72.
+mc|history|3|Which book inspired the title Dominion of Canada?|The Bible, Psalm 72|The Magna Carta|The Charter of Rights|The Quebec Act|Psalm 72 speaks of "dominion from sea to sea".
+mc|history|2|When was the Dominion of Canada officially born?|July 1, 1867|June 6, 1944|April 17, 1982|November 11, 1918|The British North America Act created the Dominion.
+mc|history|2|Until what year was July 1 called Dominion Day?|1982|1867|1965|1999|It is now Canada Day.
+mc|history|3|Where was Sir John A. Macdonald born?|Scotland|England|Quebec|Ontario|He was born on January 11, 1815 and came to Upper Canada as a child.
+mc|history|3|Which bill carries a portrait of Sir John A. Macdonald?|The $10 bill|The $5 bill|The $20 bill|The $100 bill|His portrait is on the $10 bill.~
+mc|history|3|In which year did Yukon Territory join?|1898|1870|1905|1949|Yukon became a territory in 1898.
+mc|history|3|Which province joined Canada in 1873?|Prince Edward Island|British Columbia|Manitoba|Alberta|P.E.I. joined in 1873.
+mc|history|3|Which province joined Canada in 1871?|British Columbia|Prince Edward Island|Manitoba|Saskatchewan|B.C. joined in 1871.
+mc|history|3|Which province and territory joined in 1870?|Manitoba and the Northwest Territories|Ontario and Quebec|Alberta and Saskatchewan|New Brunswick and Yukon|Both joined in 1870.
+mc|history|2|How many Métis lived at Red River in 1869?|12,000|1,200|120,000|500|They were not consulted when Canada took over the northwest.
+mc|history|2|Where did Louis Riel seize control in 1869?|Fort Garry|Fort Calgary|Fort Edmonton|Regina|Fort Garry was the territorial capital.
+mc|history|3|Who was the Métis' greatest military leader in 1885?|Gabriel Dumont|Louis Riel|Sam Steele|Joseph Brant|Dumont led the Métis in the second resistance.
+mc|history|3|Who was a great frontier hero of the Mounties?|Sir Sam Steele|Gabriel Dumont|Laura Secord|Sir Leonard Tilley|He was a Mountie and a soldier of the Queen.
+mc|history|3|Which two forts did the NWMP found?|Fort Calgary and Fort MacLeod|Fort Garry and Fort Langley|Fort Henry and Fort Edmonton|Fort Victoria and Fort Whoop-Up|They are cities and towns today.
+mc|history|3|Where was the headquarters of the NWMP?|Regina|Calgary|Winnipeg|Edmonton|Regina became its headquarters.
+tf|history|2|The Vikings reached Newfoundland about 1,000 years ago.|T|Their settlement at L'Anse aux Meadows is a World Heritage site.
+tf|history|2|The War of 1812 ended with the United States taking over Canada.|F|The American attempt to conquer Canada failed.
+tf|history|2|Loyalists were people who supported the American Revolution.|F|They were loyal to the Crown and fled the American Revolution.
+tf|history|2|Lord Durham recommended responsible government.|T|He recommended merging the Canadas and giving them responsible government.
+tf|history|2|The Quebec Act of 1774 allowed Catholics to hold public office.|T|This was not then allowed in Britain.
+tf|history|2|The Dominion of Canada was created by a war.|F|It was created by agreement and the British North America Act.
+tf|history|2|John A. Macdonald was Canada's first Prime Minister.|T|He took office in 1867.
+tf|history|2|The Hudson's Bay Company flag flew over Western Canada for 200 years before Confederation.|T|The guide notes this under Fort Garry, 1863.
+mc|modern|2|Which war began in 1939 when Germany invaded Poland?|The Second World War|The First World War|The Korean War|The Cold War|Canada joined its democratic allies.
+mc|modern|2|How many Canadian troops stormed Juno Beach on D-Day?|15,000|1,500|150,000|500|Juno Beach was a great national achievement.
+mc|modern|3|About what share of Allied soldiers on D-Day were Canadian?|About one in ten|About one in two|About one in a hundred|About one in four|Canadians were roughly 10% of Allied soldiers.
+mc|modern|3|When did the German surrender end the war in Europe?|May 8, 1945|June 6, 1944|November 11, 1918|August 14, 1945|It ended six years of war in Europe.
+mc|modern|3|When did Japan surrender, ending the war in the Pacific?|August 14, 1945|May 8, 1945|December 7, 1941|June 6, 1944|It ended four years of war in the Pacific.
+mc|modern|3|Where did Canadians fail in a raid on the coast of France in 1942?|Dieppe|Juno Beach|Vimy Ridge|Ypres|The raid on Dieppe failed.
+mc|modern|3|Where did Canada suffer losses defending a British colony in 1941?|Hong Kong|Singapore|Dieppe|Malta|Canadians lost in the defence of Hong Kong against Japan.
+mc|modern|3|What was Canada's world rank for navy size at the end of the Second World War?|Third-largest|Largest|Smallest|Tenth-largest|Canada had the third-largest navy.
+mc|modern|3|How many Canadians served in the Second World War?|More than one million|About 100,000|About 10,000|About 5 million|The population then was 11.5 million.
+mc|modern|2|What was the Battle of the Atlantic?|Navy convoys protected from German submarines|A land battle in Normandy|A bombing raid on Berlin|A siege of Halifax|It was the Royal Canadian Navy's finest hour.
+mc|modern|3|What was Canada's Merchant Navy's role?|To feed, clothe and resupply Britain|To invade Italy|To defend the Arctic|To patrol the Pacific|It supplied Britain through the war.
+mc|modern|3|What happened to unemployment in 1933?|It reached 27%|It fell to zero|It reached 2%|It stayed at 10%|The stock market crash of 1929 led to the Great Depression.
+mc|modern|2|What were the "Roaring Twenties"?|Boom times with prosperity and low unemployment|A time of war|A time of famine|A time of strikes only|They preceded the 1929 crash.
+mc|modern|3|Who was hit hardest by low grain prices and drought in the Depression?|Farmers in Western Canada|Fishers in Nova Scotia|Miners in Yukon|Factory workers in Ontario|The Dirty Thirties hit the Prairies hardest.
+mc|modern|3|Which Canadian track champion won three Olympic bronze medals and became a doctor?|Phil Edwards|Donovan Bailey|Terry Fox|Rick Hansen|He was born in British Guiana.
+mc|modern|3|What did Canada do after the Depression to help citizens?|Created a social safety net|Left Britain|Closed its borders|Banned trade|There was growing demand for minimum wages, standard work weeks and unemployment insurance.
+mc|modern|3|What was the poet John McCrae by profession?|A medical officer|A soldier-cook|A lawyer|A teacher|He was a Lieutenant-Colonel and medical officer.
+mc|modern|3|In which year was "In Flanders Fields" written?|1915|1812|1945|1867|It is often recited on Remembrance Day.
+mc|modern|3|At what moment do Canadians observe silence on Remembrance Day?|11th hour of the 11th day of the 11th month|Noon on July 1|Dawn on April 9|Midnight on December 31|They honour those who served and died.
+mc|modern|3|About how many Canadians have given their lives in wars?|110,000|11,000|1,100,000|50|Over a million have served.
+mc|modern|3|What did the British Empire become after the First World War?|The British Commonwealth of Nations|The European Union|The United Nations|NATO|It became a free association of states.
+mc|modern|3|What does NORAD stand for?|North American Aerospace Defence Command|North Atlantic Treaty Organization|National Operations and Rescue Defence|Northern Air Defence Corps|Canada and the U.S.A. formed it during the Cold War.
+mc|modern|3|Who was the Soviet dictator when the Cold War began?|Josef Stalin|Adolf Hitler|Mikhail Gorbachev|Vladimir Putin|The Soviet Union controlled a Communist bloc.
+mc|modern|3|How many Canadians died in the Korean War?|500|50|5,000|50,000|About 1,000 were wounded.
+mc|modern|3|In which places has Canada taken part in UN peacekeeping?|Egypt, Cyprus and Haiti|Brazil, Chile and Peru|Norway, Finland and Iceland|India, China and Japan|Canada has also been in the former Yugoslavia and Afghanistan.
+mc|modern|3|When was the Royal Commission on Bilingualism and Biculturalism established?|1963|1867|1982|1999|It led to the Official Languages Act.
+mc|modern|3|In which year did Quebec voters first reject sovereignty in a referendum?|1980|1867|1995|1963|They rejected it again in 1995.
+mc|modern|3|Which Quebec film-maker has won international awards?|Denys Arcand|Norman Jewison|Atom Egoyan|Tom Thomson|His films are popular in Quebec and across the country.
+mc|modern|3|Which Canadian artist is known for the painting The Jack Pine?|Tom Thomson|Emily Carr|Kenojuak Ashevak|Jean-Paul Riopelle|Tom Thomson painted The Jack Pine.
+mc|modern|3|Which painter captured the forests and Aboriginal artifacts of the West Coast?|Emily Carr|Tom Thomson|Jean-Paul Riopelle|Louis-Philippe Hébert|Emily Carr is known for these paintings.
+mc|modern|3|Which Quebec group pioneered modern abstract art in the 1950s?|Les Automatistes|The Group of Seven|The Beaver Club|The Canadiens|Jean-Paul Riopelle was their best-known member.
+mc|modern|3|Who was a celebrated Quebec sculptor of historical figures?|Louis-Philippe Hébert|Emily Carr|Bill Reid|Tom Thomson|He sculpted historical figures.
+mc|modern|3|Which Haida artist is shown carving a totem pole?|Bill Reid|Kenojuak Ashevak|Tom Thomson|Oscar Peterson|Bill Reid carved totem poles.
+mc|modern|3|Who sent the first wireless voice message in the world?|Reginald Fessenden|Alexander Graham Bell|Frederick Banting|John Hopps|Fessenden contributed to the invention of radio.
+mc|modern|3|Which Canadian scientist discovered insulin with Charles Best?|Sir Frederick Banting|Wilder Penfield|John Hopps|Gerhard Herzberg|Insulin has saved 16 million lives.
+mc|modern|3|Who developed the BlackBerry?|Research in Motion|Canadarm|SPAR|Bombardier|Mike Lazaridis and Jim Balsillie were the founders.
+mc|modern|3|Which Canadian brain surgeon was called "the greatest living Canadian"?|Dr. Wilder Penfield|Dr. John Hopps|Dr. Frederick Banting|Dr. Charles Best|He worked at McGill University in Montreal.
+mc|modern|3|Who invented the first electric light bulb that was sold to Thomas Edison?|Matthew Evans and Henry Woodward|Alexander Graham Bell|Sandford Fleming|Reginald Fessenden|Edison commercialized it more famously.
+mc|modern|3|In what year did Canadian astronauts begin to take part in space exploration?|Since 1989|Since 1945|Since 1867|Since 2005|The Canadian Space Agency also uses the Canadarm.
+mc|modern|3|Which Nobel Prize winner was a refugee from Nazi Germany?|Gerhard Herzberg|John Polanyi|Michael Smith|Richard E. Taylor|He was a Nobel Prize-winning scientist.
+mc|modern|3|Who wrote poetry about the Yukon Gold Rush?|Robert W. Service|Pauline Johnson|Stephen Leacock|Émile Nelligan|Service celebrated the Gold Rush.
+mc|modern|3|Who was a famous Canadian humourist?|Stephen Leacock|Margaret Laurence|Mordecai Richler|Robertson Davies|He is on the guide's list of men and women of letters.
+mc|modern|3|Who won an Olympic double gold medal in 1996 and is a world record sprinter?|Donovan Bailey|Terry Fox|Rick Hansen|Chantal Petitclerc|Donovan Bailey won in Atlanta.
+mc|modern|3|Who became a world champion wheelchair racer and Paralympic gold medalist?|Chantal Petitclerc|Catriona Le May Doan|Rick Hansen|Mark Tewksbury|She is a celebrated wheelchair racer.
+mc|modern|3|Which Olympian won gold in speed skating in 2002?|Catriona Le May Doan|Chantal Petitclerc|Donovan Bailey|Marjorie Turner-Bailey|She carried the flag after winning.
+mc|modern|3|Which hockey great played for the Edmonton Oilers from 1979 to 1988?|Wayne Gretzky|Paul Henderson|Terry Fox|Mark Tewksbury|He is one of the greatest of all time.
+mc|modern|3|Which Olympic gold medallist is a prominent activist for gay and lesbian Canadians?|Mark Tewksbury|Donovan Bailey|Rick Hansen|Terry Fox|Mark Tewksbury is named in the guide.
+mc|modern|3|What was the Canada-Soviet Summit Series goal called?|The goal heard around the world|The Miracle goal|The golden goal|The Cup winner|Paul Henderson scored it in 1972.
+mc|modern|3|Who donated the Grey Cup?|Lord Grey, the Governor General|Lord Stanley|Lord Durham|Adrienne Clarkson|Lord Grey donated it in 1909.
+tf|modern|2|The Roaring Twenties were years of prosperity for businesses.|T|Unemployment was low before the 1929 crash.
+tf|modern|2|Unemployment insurance is now called employment insurance.|T|It was introduced in 1940.
+tf|modern|2|Most Canadians of Asian descent were granted the vote after 1948.|T|Japanese Canadians were the last group, in 1948.
+tf|modern|2|Canada has never taken part in UN peacekeeping missions.|F|It has taken part in numerous missions.
+mc|gov|2|What are the three key facts about Canada's system of government?|Federal state, parliamentary democracy and constitutional monarchy|Republic, dictatorship and federation|Empire, colony and union|Confederation, empire and republic|These are the three key facts.
+mc|gov|2|Who is the head of government in Canada?|The Prime Minister|The Sovereign|The Governor General|The Chief Justice|The Prime Minister directs the governing of the country.
+mc|gov|2|How long is the normal term of a Governor General?|About five years|One year|Two years|Ten years|The usual term is five years.
+mc|gov|2|Who represents the federal government in the territories?|The Commissioner|The Premier|The Lieutenant Governor|The Mayor|The Commissioner plays a ceremonial role.
+mc|gov|2|How long can a senator serve?|Until age 75|Four years|Ten years|Life|Senators serve until age 75.
+mc|gov|2|Who appoints senators?|The Governor General on the Prime Minister's advice|The voters|The provinces|The Supreme Court|They are appointed, not elected.
+mc|gov|3|Who grants royal assent?|The Governor General on behalf of the Sovereign|The Prime Minister|The Speaker of the House|The Chief Justice|It is the final step.
+mc|gov|3|How many steps are there for a bill to become law?|Seven|Three|Five|Ten|The guide shows seven steps.
+mc|gov|3|What is the first step in how a bill becomes law?|First Reading|Royal Assent|Committee Stage|Third Reading|The bill is read for the first time and printed.
+mc|gov|3|What happens at the Committee Stage?|Members study the bill clause by clause|Members debate and vote|The bill gets royal assent|The Senate reviews it|It follows the Second Reading.
+mc|gov|2|Which level of government is responsible for national defence?|The federal government|The provinces|The municipalities|The courts|Defence is a federal responsibility.
+mc|gov|2|Which is a provincial responsibility?|Education|Citizenship|Currency|Defence|Provinces handle education and health.
+mc|gov|2|Which responsibilities do the federal and provincial governments share?|Agriculture and immigration|Defence and foreign policy|Education and health|Highways and snow removal|These are shared.
+mc|gov|2|Who is responsible for municipal government?|The provinces|The federal government|The Sovereign|The Senate|Provinces handle municipal government.
+mc|gov|2|Which services are usually municipal?|Snow removal, garbage collection and public transit|Defence and currency|Criminal law and citizenship|Foreign policy|Municipalities handle local services.
+mc|gov|2|Who leads a province's government?|The Premier|The Mayor|The Lieutenant Governor|The Commissioner|The Premier is like the Prime Minister.
+mc|gov|3|Who leads a municipality?|The mayor or reeve|The Premier|The Governor General|The Commissioner|The council includes councillors or aldermen.
+mc|gov|3|What do you call members of the National Assembly in Quebec?|MNAs|MPPs|MLAs|MHAs|Members of the National Assembly.
+mc|gov|3|What do you call members of the Provincial Parliament in Ontario?|MPPs|MNAs|MLAs|MHAs|Ontario uses MPPs.
+mc|gov|3|What do you call members of the House of Assembly?|MHAs|MPPs|MLAs|MNAs|Newfoundland and Labrador and Nova Scotia use MHAs.
+mc|gov|3|Which three branches work together in creative tension?|Executive, Legislative and Judicial|Federal, Provincial and Municipal|Senate, Commons and Crown|Police, Courts and Prisons|They help secure rights and freedoms.
+mc|gov|2|What does "confidence of the House" mean?|Ministers must keep the support of a majority of MPs|MPs must like the Prime Minister|The Senate approves the budget|Voters support Parliament|If defeated on a non-confidence vote, the government must resign.
+mc|elect|2|Which neutral agency of Parliament produces the federal voters' lists?|Elections Canada|The RCMP|The Senate|Statistics Canada|It keeps the National Register of Electors.
+mc|gov|2|How many Commonwealth nations does the Sovereign link Canada to besides Canada itself?|53|10|100|20|As Head of the Commonwealth, the Sovereign links Canada to 53 other nations.~
+mc|gov|3|Which of these is a constitutional monarchy besides Canada?|Sweden|The United States|France|Brazil|Others include Denmark, Norway, Spain, Japan and Australia.
+tf|gov|1|Canada's head of state is the Prime Minister.|F|The head of state is the Sovereign.
+tf|gov|2|Senators are elected by voters.|F|Senators are appointed.
+tf|gov|2|The Governor General is appointed by the Prime Minister alone.|F|The Sovereign appoints on the Prime Minister's advice.
+mc|elect|1|How old must you be to vote in a federal election?|18|16|21|25|You must be at least 18 on voting day.
+mc|elect|2|What are the three requirements to vote federally?|Citizen, at least 18, on the voters' list|Resident, taxpayer, 21|Born in Canada, 25, employed|Citizen, 21, property owner|The voters' list is produced by Elections Canada.
+mc|elect|2|What day are federal elections scheduled?|The third Monday in October every four years|The first Monday of May|July 1|Any day the Prime Minister picks|Under law, every four years.~
+mc|elect|2|What are members of the House of Commons also called?|Members of Parliament or MPs|Senators|Premiers|Governors|They are elected by voters.
+mc|elect|2|How many electoral districts does Canada have?|308|100|500|308,000|Each elects one MP.~
+mc|elect|2|What is another word for an electoral district?|Riding|Province|Region|Division|Ridings or constituencies.
+mc|elect|2|Who becomes the MP for an electoral district?|The candidate with the most votes|The party leader|The oldest candidate|Anyone with a majority of voters|The winner takes the seat.
+mc|elect|2|Who may run as a candidate in a federal election?|Canadian citizens 18 or older|Anyone who lives in Canada|Only lawyers|Only MPs|Citizens may run if they are 18 or older.
+mc|elect|2|What does a secret ballot mean?|No one can watch or insist on knowing how you vote|Only your family can see|Your boss must see|The police see it|The law secures this right.
+mc|elect|2|Who invites the leader of the party with the most seats to form the government?|The Governor General|The Chief Justice|The Senate|The Speaker|The leader then becomes the Prime Minister.
+mc|elect|2|What is a majority government?|The party holds at least half of the seats|The party has under half of the seats|Two parties govern together|Senate controls it|It is the opposite of minority.
+mc|elect|2|What is the role of opposition parties?|To peacefully oppose or try to improve government proposals|To run the government|To appoint judges|To write the budget|It is a peaceful role.
+mc|elect|2|Which are the major federal parties listed in the guide?|Conservative, New Democratic and Liberal|Green, Reform and Bloc|Republican, Democratic and Liberal|Labour, Tory and Whig|The guide lists these three.~
+mc|elect|3|What happens if the House votes against a budget?|It is a matter of confidence and the government may be defeated|Nothing happens|The Senate takes over|The Governor General rejects the vote|An election is usually called.
+mc|elect|2|Who chooses the ministers of the Crown?|The Prime Minister|The Governor General|The Premier|The Senate|Most are chosen from among MPs.
+mc|elect|2|Which role do Cabinet ministers hold?|They run federal departments|They appoint judges|They preside over the Senate|They represent the Sovereign|They prepare the budget and propose most new laws.
+mc|elect|2|What is sent to voters once an election is called?|A voter information card|A passport|A ballot by mail|A tax form|It lists when and where you vote.
+mc|elect|2|What should you do if you do not receive a voter information card?|Call your local elections office|Skip voting|Wait for the next election|Call the RCMP|You can also be added to the voters' list on election day.
+mc|elect|2|What can you do if you cannot vote on election day?|Vote at advance polls or by special ballot|Vote by phone|Vote at a bank|Skip voting|Dates are on the voter information card.
+mc|elect|2|What should you bring to the polling station?|Your card and proof of identity and address|Your passport only|Your birth certificate only|Nothing|These show you are eligible.
+mc|elect|2|How do you mark the ballot?|An X in the circle next to your candidate|A tick in a box|A signature|A circle around the candidate|Mark the X in the circle.
+mc|elect|3|What happens after you mark the ballot?|You fold it and give it to the poll officials|You mail it|You keep it|You post it online|The poll official tears off the ballot number.
+mc|elect|2|Where can you see federal election results?|Television or the Elections Canada website|Only newspapers|Only radio|Only in person|They are made public after the ballots are counted.
+mc|elect|3|Which other leaders do First Nations have?|Band chiefs and councillors|Lieutenant governors|Premiers|Commissioners|They run services on reserves.
+tf|elect|1|Canadians must be 21 to vote.|F|The voting age is 18.
+tf|elect|2|The voting rules for provincial elections are exactly the same as federal.|F|The rules are not the same.
+tf|elect|2|The party with the most seats forms the government.|T|Its leader becomes Prime Minister.
+tf|elect|1|Voters in Canada must tell their employer how they voted.|F|The secret ballot protects you.
+mc|justice|2|Which principle says everyone is innocent until proven guilty?|Presumption of innocence|Due process|Mobility rights|Habeas corpus|It founds Canadian criminal justice.
+mc|justice|2|Who is the law in Canada applicable to?|Everyone, including judges, politicians and police|Only citizens|Only residents|Only ordinary citizens|No one is above the law.
+mc|justice|2|Who makes laws in Canada?|Elected representatives|Judges|The police|The Governor General alone|Laws are made by elected representatives.
+mc|justice|2|What does the Federal Court of Canada deal with?|Matters concerning the federal government|Family disputes|Traffic offences|Small claims|It is a separate federal court.
+mc|justice|3|Which courts handle small sums in civil cases?|Small claims courts|Traffic courts|The Supreme Court|The Court of Queen's Bench|They deal with small amounts.
+mc|justice|2|Why do police exist in Canada?|To keep people safe and enforce the law|To make laws|To judge cases|To collect taxes|You can ask the police for help in many situations.
+mc|justice|2|Which police provide provincial policing in Ontario and Quebec?|The Ontario Provincial Police and the Sûreté du Québec|The RCMP|The Canadian Forces|The Coast Guard|Both provinces have their own forces.
+mc|justice|2|Where does the RCMP serve as provincial police?|In all provinces and territories except Ontario and Quebec|Only in the Prairies|Only in the territories|Only in Ottawa|It also serves some municipalities.
+mc|justice|2|What can you do if you cannot pay for a lawyer?|Use legal aid|Go without|Ask the police|Use the Charter|Legal aid is free or low cost in most communities.
+mc|justice|2|What do prisons do?|Punish criminals and deter crime|Make laws|Hear cases|Appoint judges|Prisons have an essential role.
+tf|justice|1|In Canada, people are considered guilty until proven innocent.|F|Everyone is innocent until proven guilty.
+tf|justice|2|Police in Canada may be questioned about their conduct.|T|Most forces have a process to hear concerns.
+tf|justice|2|The RCMP enforces federal laws throughout Canada.|T|It also acts as provincial police in most provinces.
+mc|rights|2|What did the 1982 amendment add to the Constitution?|The Charter of Rights and Freedoms|The Quebec Act|The Royal Proclamation|The Official Languages Act|The Constitution was amended in 1982.
+mc|rights|3|Which words begin the Charter?|Canada is founded upon principles that recognize the supremacy of God and the rule of law|We the people|All men are created equal|Peace, Order and Good Government|The preamble stresses the dignity of the person.
+mc|rights|2|Which Charter right allows Canadians to work anywhere in Canada?|Mobility rights|Language rights|Aboriginal rights|Habeas corpus|Canadians may live and work anywhere.
+mc|rights|2|Which Charter right applies to the equal status of French and English in Parliament?|Official language rights|Mobility rights|Multiculturalism|Freedom of assembly|French and English have equal status.
+mc|rights|2|Which is a fundamental characteristic of Canadian heritage and identity in the Charter?|Multiculturalism|Imperialism|Monarchy only|Isolation|Canadians respect pluralism.
+mc|rights|3|What does the Charter say about Aboriginal peoples?|Charter rights will not adversely affect their treaty or other rights|They are not covered|They must give up treaty rights|They have the same rights as visitors|Their rights are protected.
+mc|rights|2|Is military service compulsory in Canada?|No, there is no compulsory military service|Yes, for all adults|Yes, for men only|Yes, for two years|Serving in the Canadian Forces is voluntary.
+mc|rights|2|Which program lets young people learn discipline and responsibility?|The cadets|The scouts|The Rangers|The reserves|Cadets teach discipline and skills.
+mc|rights|2|Which of these is a way to serve in your community?|Part-time navy, militia, air reserves|Compulsory service|Political rallies|Border guard|You can also serve in the Coast Guard or emergency services.
+mc|rights|2|What is a responsibility connected with jury duty?|It is legally required when called|It is optional|It is paid well|It is for lawyers only|It is a privilege and a legal duty.
+mc|rights|2|Which Canadian values does the guide say work contributes to?|Personal dignity, self-respect and prosperity|Wealth only|Privacy|Fame|Work contributes to Canada's prosperity.
+mc|rights|2|What does Canada not tolerate?|Barbaric cultural practices such as honour killings|Differences in religion|Different languages|Festivals|Those guilty are severely punished.
+mc|rights|3|From which source does habeas corpus come?|English common law|The French civil code|The Charter|The Quebec Act|It is the right to challenge unlawful detention.
+mc|rights|2|What do freedoms of peaceful assembly and association protect?|Meeting and joining groups peacefully|Owning property|Voting|Travelling|These are fundamental freedoms.
+mc|who|2|About how much of the Aboriginal population is First Nations?|About 65%|About 4%|About 30%|About 90%|About 30% are Métis and 4% Inuit.~
+mc|who|2|About how much of the Aboriginal population is Métis?|About 30%|About 65%|About 4%|About 50%|About 30% are Métis.~
+mc|who|2|About how much of the Aboriginal population is Inuit?|About 4%|About 30%|About 65%|About 20%|The Inuit are about 4%.~
+mc|who|2|Where do the Inuit live?|In small scattered communities across the Arctic|On the Prairies|On the West Coast|In the Maritimes|They adapted to a harsh environment.
+mc|who|2|Where do most Métis live?|In the Prairie provinces|In the Arctic|In Atlantic Canada|In Ontario only|The majority live on the Prairies.
+mc|who|2|What does the term First Nations refer to?|Aboriginal people who are not Inuit or Métis|All immigrants|All Canadians|French Canadians|The term replaced Indian in the 1970s.
+mc|who|3|About how many First Nations communities are there on reserves?|About 600|About 60|About 6,000|About 6|About half live on reserves.~
+mc|who|2|How many Anglophones does the guide say there are?|18 million|7 million|34 million|1 million|The figure is from the guide.~
+mc|who|2|How many Francophones does the guide say there are?|7 million|18 million|1 million|34 million|The figure is from the guide.~
+mc|who|3|When did the Acadians begin settling the Maritimes?|1604|1497|1759|1867|They are descended from French colonists.
+mc|who|3|When were more than two-thirds of Acadians deported?|1755 to 1763|1604 to 1700|1812 to 1814|1867 to 1870|This was the Great Upheaval.
+mc|who|3|About how many French settlers are Quebecers mostly descended from?|8,500|850|85,000|850,000|They came in the 1600s and 1700s.
+mc|who|3|How long have Anglo-Quebecers had a heritage in Quebec?|250 years|50 years|1,000 years|10 years|One million Anglo-Quebecers form a vibrant part of the fabric.~
+mc|who|2|Where were many Aboriginal children placed from the 1800s to the 1980s?|Residential schools|Boarding hospitals|Farms|Military academies|The goal was to assimilate them.
+mc|who|2|In which year did Ottawa formally apologize to former students?|2008|1982|1960|1999|The apology followed the residential school era.
+mc|who|3|Which king guaranteed territorial rights through the 1763 Royal Proclamation?|King George III|King Charles II|King Francis I|King Louis XIV|It created the basis for treaties.
+tf|who|2|The Inuit live mainly in the Prairies.|F|They live in the Arctic.
+tf|who|2|French is a founding language of Canada.|T|English and French define the day-to-day reality for most people.
+tf|who|2|Most Canadians today were born in other countries.|F|The majority were born in Canada.
+mc|apply|2|How old do applicants need to be to write the knowledge test?|18 to 54|55 and over|Under 18|Any age|Those 55 and over are exempt.
+mc|apply|2|Who should you ask to help you practise answering questions?|A friend or family member|The police|The Prime Minister|A bank|The guide recommends this.
+mc|apply|2|What government service for newcomers is free?|English or French language classes|Passports|Driver's licences|Citizenship certificates|The government offers language classes free of charge.
+mc|apply|2|What can a citizenship test be besides a written test?|An interview|A driving test|A physical test|A tax audit|It could be an interview.
+mc|apply|2|What should you do if your address changes while your application is processed?|Make sure the Call Centre has your correct address|Nothing|Move to a new city|Cancel the application|It may take several months.
+mc|apply|2|If you do not pass the test, what do you receive?|A notification with the next steps|A fine|A ban|A refund|You are told what happens next.
+mc|apply|2|Who do the citizenship test questions come from?|Subject areas in the Citizenship Regulations|Anywhere on the internet|The police|Private schools|All the needed information is in the guide.

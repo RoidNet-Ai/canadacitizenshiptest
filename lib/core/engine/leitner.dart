@@ -5,19 +5,14 @@ const maxBox = 5;
 
 /// What the app remembers about one question.
 class QStat {
-  const QStat({
-    this.box = 0,
-    this.seen = 0,
-    this.right = 0,
-    this.dueDay = 0,
-  });
+  const QStat({this.box = 0, this.seen = 0, this.right = 0, this.dueDay = 0});
 
   factory QStat.fromList(List<dynamic> l) => QStat(
-        box: l[0] as int,
-        seen: l[1] as int,
-        right: l[2] as int,
-        dueDay: l[3] as int,
-      );
+    box: l[0] as int,
+    seen: l[1] as int,
+    right: l[2] as int,
+    dueDay: l[3] as int,
+  );
 
   final int box;
   final int seen;

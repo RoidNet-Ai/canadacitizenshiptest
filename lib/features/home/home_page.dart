@@ -14,6 +14,7 @@ import '../../widgets/common.dart';
 import '../../widgets/leaf_mark.dart';
 import '../../widgets/rings.dart';
 import '../quiz/quiz_page.dart';
+import '../../core/purchases/purchases.dart';
 import '../../core/i18n/tr.dart';
 
 class HomePage extends ConsumerWidget {
@@ -30,11 +31,13 @@ class HomePage extends ConsumerWidget {
     final text = Theme.of(context).textTheme;
     return Scaffold(
       appBar: AppBar(
-        title: Row(children: [
-          LeafMark(size: 22, color: AppColors.maple_(context)),
-          const SizedBox(width: 8),
-          Text(tr('Citizen Prep')),
-        ]),
+        title: Row(
+          children: [
+            LeafMark(size: 22, color: AppColors.maple_(context)),
+            const SizedBox(width: 8),
+            Text(tr('Citizen Prep')),
+          ],
+        ),
         actions: [
           IconButton(
             tooltip: tr('Settings'),
@@ -54,94 +57,153 @@ class HomePage extends ConsumerWidget {
           final answered = progress.totalAnswered;
           final ready = answered >= readinessMinAnswers;
           final chance = passChance(averageOdds(c.questions, progress.stats));
-          final daysLeft = settings.testDate?.difference(DateTime(now.year, now.month, now.day)).inDays;
+          final daysLeft = settings.testDate
+              ?.difference(DateTime(now.year, now.month, now.day))
+              .inDays;
           return ListView(
             padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
             children: [
               Card(
                 child: Padding(
                   padding: const EdgeInsets.all(20),
-                  child: Row(children: [
-                    ProgressRing(
-                      value: goal == 0 ? 0 : done / goal,
-                      size: 96,
-                      stroke: 10,
-                      color: AppColors.gold(context),
-                      child: Column(mainAxisSize: MainAxisSize.min, children: [
-                        Text('$done', style: text.headlineSmall),
-                        Text(tr('of {n}', {'n': goal}), style: text.labelSmall),
-                      ]),
-                    ),
-                    const SizedBox(width: 18),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(done >= goal ? tr('Goal reached') : tr('Today\'s goal'),
-                              style: text.titleLarge),
-                          const SizedBox(height: 4),
-                          Row(children: [
-                            Icon(Icons.local_fire_department_rounded,
-                                size: 18, color: AppColors.gold(context)),
-                            const SizedBox(width: 4),
-                            Text(tr('{n} day streak', {'n': progress.streak(today)}),
-                                style: text.labelLarge),
-                          ]),
-                          if (daysLeft != null && daysLeft >= 0) ...[
-                            const SizedBox(height: 4),
-                            Text(daysLeft == 0 ? tr('Test day is today') : tr('{n} days to your test', {'n': daysLeft}),
-                                style: text.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)),
+                  child: Row(
+                    children: [
+                      ProgressRing(
+                        value: goal == 0 ? 0 : done / goal,
+                        size: 96,
+                        stroke: 10,
+                        color: AppColors.gold(context),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text('$done', style: text.headlineSmall),
+                            Text(
+                              tr('of {n}', {'n': goal}),
+                              style: text.labelSmall,
+                            ),
                           ],
-                        ],
+                        ),
                       ),
-                    ),
-                  ]),
+                      const SizedBox(width: 18),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              done >= goal
+                                  ? tr('Goal reached')
+                                  : tr('Today\'s goal'),
+                              style: text.titleLarge,
+                            ),
+                            const SizedBox(height: 4),
+                            Row(
+                              children: [
+                                Icon(
+                                  Icons.local_fire_department_rounded,
+                                  size: 18,
+                                  color: AppColors.gold(context),
+                                ),
+                                const SizedBox(width: 4),
+                                Text(
+                                  tr('{n} day streak', {
+                                    'n': progress.streak(today),
+                                  }),
+                                  style: text.labelLarge,
+                                ),
+                              ],
+                            ),
+                            if (daysLeft != null && daysLeft >= 0) ...[
+                              const SizedBox(height: 4),
+                              Text(
+                                daysLeft == 0
+                                    ? tr('Test day is today')
+                                    : tr('{n} days to your test', {
+                                        'n': daysLeft,
+                                      }),
+                                style: text.bodyMedium?.copyWith(
+                                  color: scheme.onSurfaceVariant,
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
               const SizedBox(height: 14),
               FilledButton.icon(
                 icon: const Icon(Icons.play_arrow_rounded),
-                label: Text(dueCount > 0 ? tr('Start today\'s session ({n} to review)', {'n': dueCount}) : tr('Start today\'s session')),
-                onPressed: () => context.push('/quiz',
-                    extra: QuizConfig(
-                        title: tr('Today'),
-                        questions: builder.daily(Random(), count: 10))),
+                label: Text(
+                  dueCount > 0
+                      ? tr('Start today\'s session ({n} to review)', {
+                          'n': dueCount,
+                        })
+                      : tr('Start today\'s session'),
+                ),
+                onPressed: () => context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: tr('Today'),
+                    questions: builder.daily(Random(), count: 10),
+                  ),
+                ),
               ),
               SectionTitle(tr('Readiness')),
               Card(
                 child: Padding(
                   padding: const EdgeInsets.all(20),
                   child: ready
-                      ? Column(children: [
-                          Gauge(
-                            value: chance,
-                            width: 220,
-                            color: chance >= 0.8
-                                ? AppColors.success(context)
-                                : AppColors.gold(context),
-                            track: scheme.outlineVariant,
-                            child: Text('${(chance * 100).round()}%',
-                                style: text.headlineMedium),
-                          ),
-                          const SizedBox(height: 8),
-                          Text(tr('Estimated chance of passing a 20 question test today.'),
+                      ? Column(
+                          children: [
+                            Gauge(
+                              value: chance,
+                              width: 220,
+                              color: chance >= 0.8
+                                  ? AppColors.success(context)
+                                  : AppColors.gold(context),
+                              track: scheme.outlineVariant,
+                              child: Text(
+                                '${(chance * 100).round()}%',
+                                style: text.headlineMedium,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            Text(
+                              tr(
+                                'Estimated chance of passing a 20 question test today.',
+                              ),
                               textAlign: TextAlign.center,
-                              style: text.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)),
-                        ])
+                              style: text.bodyMedium?.copyWith(
+                                color: scheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ],
+                        )
                       : Text(
-                          tr('Answer {n} more questions to unlock your readiness estimate.', {'n': readinessMinAnswers - answered}),
-                          style: text.bodyLarge),
+                          tr(
+                            'Answer {n} more questions to unlock your readiness estimate.',
+                            {'n': readinessMinAnswers - answered},
+                          ),
+                          style: text.bodyLarge,
+                        ),
                 ),
               ),
               SectionTitle(tr('Study')),
               ActionTile(
                 icon: Icons.inventory_2_rounded,
                 title: tr('Memory box'),
-                subtitle: dueCount == 0 ? tr('Nothing due right now') : tr('{n} questions due', {'n': dueCount}),
-                onTap: () => context.push('/quiz',
-                    extra: QuizConfig(
-                        title: tr('Memory box'),
-                        questions: (builder.due()..shuffle()).take(15).toList())),
+                subtitle: dueCount == 0
+                    ? tr('Nothing due right now')
+                    : tr('{n} questions due', {'n': dueCount}),
+                onTap: () => context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: tr('Memory box'),
+                    questions: (builder.due()..shuffle()).take(15).toList(),
+                  ),
+                ),
               ),
               const SizedBox(height: 10),
               ActionTile(
@@ -154,11 +216,50 @@ class HomePage extends ConsumerWidget {
               ActionTile(
                 icon: Icons.priority_high_rounded,
                 title: tr('Weak spots'),
-                subtitle: tr('{n} questions to firm up', {'n': builder.weak().length}),
-                onTap: () => context.push('/quiz',
+                subtitle: tr('{n} questions to firm up', {
+                  'n': builder.weak().length,
+                }),
+                trailing: _proLock(ref),
+                onTap: () {
+                  if (!proAllowed(context, ref)) return;
+                  context.push(
+                    '/quiz',
                     extra: QuizConfig(
-                        title: tr('Weak spots'),
-                        questions: (builder.weak()..shuffle()).take(15).toList())),
+                      title: tr('Weak spots'),
+                      questions: (builder.weak()..shuffle()).take(15).toList(),
+                    ),
+                  );
+                },
+              ),
+              const SizedBox(height: 10),
+              ActionTile(
+                icon: Icons.local_fire_department_rounded,
+                title: tr('Challenge'),
+                subtitle: tr('The hardest questions, 20 at a time'),
+                trailing: _proLock(ref),
+                onTap: () {
+                  if (!proAllowed(context, ref)) return;
+                  context.push(
+                    '/quiz',
+                    extra: QuizConfig(
+                      title: tr('Challenge'),
+                      questions: builder.challenge(Random()),
+                    ),
+                  );
+                },
+              ),
+              const SizedBox(height: 10),
+              ActionTile(
+                icon: Icons.wb_twilight_rounded,
+                title: tr('Question of the day'),
+                subtitle: tr('One question, once a day'),
+                onTap: () => context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: tr('Question of the day'),
+                    questions: [builder.questionOfTheDay()],
+                  ),
+                ),
               ),
             ],
           );
@@ -167,3 +268,8 @@ class HomePage extends ConsumerWidget {
     );
   }
 }
+
+/// Small lock shown on Pro features while purchases are on and Pro is not active.
+Widget? _proLock(WidgetRef ref) => monetizationOn && !ref.watch(proProvider)
+    ? const Icon(Icons.lock_outline_rounded, size: 18)
+    : null;

@@ -2,13 +2,17 @@ import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+
 import '../../core/i18n/tr.dart';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/models.dart';
 import '../../core/store/stores.dart';
 import '../../widgets/quiz_parts.dart';
 import 'results_page.dart';
+import '../../core/purchases/purchases.dart';
+import '../../core/services/tts_service.dart';
 
 /// What a study round contains.
 class QuizConfig {
@@ -47,17 +51,21 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   void _pick(int option) {
     if (_picked != null) return;
     setState(() => _answers[_index] = option);
-    ref.read(progressProvider.notifier).record(
-          _current.question.id,
-          correct: option == _current.correctIndex,
-        );
+    ref
+        .read(progressProvider.notifier)
+        .record(_current.question.id, correct: option == _current.correctIndex);
   }
 
   void _next() {
     if (_index == _items.length - 1) {
-      context.pushReplacement('/results',
-          extra: SessionOutcome(
-              title: widget.config.title, items: _items, answers: _answers));
+      context.pushReplacement(
+        '/results',
+        extra: SessionOutcome(
+          title: widget.config.title,
+          items: _items,
+          answers: _answers,
+        ),
+      );
     } else {
       setState(() => _index++);
     }
@@ -83,11 +91,26 @@ class _QuizPageState extends ConsumerState<QuizPage> {
           onPressed: () => context.pop(),
         ),
         actions: [
+          IconButton(
+            tooltip: tr('Read aloud'),
+            icon: const Icon(Icons.volume_up_rounded),
+            onPressed: () {
+              if (!proAllowed(context, ref)) return;
+              final p = _current;
+              final spoken = [
+                tr(p.question.text),
+                for (var i = 0; i < p.options.length; i++) tr(p.options[i]),
+              ].join('. ');
+              ref.read(ttsProvider).speak(spoken, lang: Lang.code);
+            },
+          ),
           Padding(
             padding: const EdgeInsets.only(right: 16),
             child: Center(
-              child: Text('${_index + 1} / ${_items.length}',
-                  style: Theme.of(context).textTheme.labelLarge),
+              child: Text(
+                '${_index + 1} / ${_items.length}',
+                style: Theme.of(context).textTheme.labelLarge,
+              ),
             ),
           ),
         ],

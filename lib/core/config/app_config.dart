@@ -9,8 +9,9 @@ class AppConfig {
       packageName.replaceFirst('com.roidnet.', '');
 
   // Feature flags (hooks ready; no live third-party keys in this build).
-  static const bool adsEnabled = false; // AdConfig holds the hook points
-  static const bool iapEnabled = false; // IAPConfig holds the hook points
+  // Off unless a build opts in: --dart-define=ADS_ENABLED=true / IAP_ENABLED=true.
+  static const bool adsEnabled = bool.fromEnvironment('ADS_ENABLED');
+  static const bool iapEnabled = bool.fromEnvironment('IAP_ENABLED');
 
   static String get privacyPolicyUrl =>
       'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';

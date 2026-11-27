@@ -11,17 +11,16 @@ class SectionTitle extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.fromLTRB(4, 24, 4, 10),
-        child: Row(
-          children: [
-            Expanded(
-              child: Text(text,
-                  style: Theme.of(context).textTheme.titleLarge),
-            ),
-            ?action,
-          ],
+    padding: const EdgeInsets.fromLTRB(4, 24, 4, 10),
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(text, style: Theme.of(context).textTheme.titleLarge),
         ),
-      );
+        ?action,
+      ],
+    ),
+  );
 }
 
 /// A tappable card row with an icon, title and subtitle.
@@ -68,21 +67,25 @@ class ActionTile extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(title,
-                        style: Theme.of(context)
-                            .textTheme
-                            .titleMedium
-                            ?.copyWith(fontWeight: FontWeight.w700)),
+                    Text(
+                      title,
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(fontWeight: FontWeight.w700),
+                    ),
                     const SizedBox(height: 2),
-                    Text(subtitle,
-                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: scheme.onSurfaceVariant)),
+                    Text(
+                      subtitle,
+                      style: Theme.of(context).textTheme.bodyMedium
+                          ?.copyWith(color: scheme.onSurfaceVariant),
+                    ),
                   ],
                 ),
               ),
               trailing ??
-                  Icon(Icons.chevron_right_rounded,
-                      color: scheme.onSurfaceVariant),
+                  Icon(
+                    Icons.chevron_right_rounded,
+                    color: scheme.onSurfaceVariant,
+                  ),
             ],
           ),
         ),
@@ -111,13 +114,13 @@ class ChapterChip extends StatelessWidget {
           Icon(c.icon, size: 14, color: Theme.of(context).colorScheme.primary),
           const SizedBox(width: 6),
           Flexible(
-            child: Text(c.title,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: Theme.of(context)
-                    .textTheme
-                    .labelMedium
-                    ?.copyWith(fontWeight: FontWeight.w700)),
+            child: Text(
+              c.title,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: Theme.of(context).textTheme.labelMedium
+                  ?.copyWith(fontWeight: FontWeight.w700),
+            ),
           ),
         ],
       ),

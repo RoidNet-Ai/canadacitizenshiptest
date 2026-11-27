@@ -9,11 +9,11 @@ import 'package:canada_citizenship_test/core/engine/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Content load() => Content.parse(
-      questions: File('assets/data/questions.json').readAsStringSync(),
-      facts: File('assets/data/facts.json').readAsStringSync(),
-      timeline: File('assets/data/timeline.json').readAsStringSync(),
-      provinces: File('assets/data/provinces.json').readAsStringSync(),
-    );
+  questions: File('assets/data/questions.json').readAsStringSync(),
+  facts: File('assets/data/facts.json').readAsStringSync(),
+  timeline: File('assets/data/timeline.json').readAsStringSync(),
+  provinces: File('assets/data/provinces.json').readAsStringSync(),
+);
 
 void main() {
   final c = load();
@@ -27,7 +27,11 @@ void main() {
       expect(q.explanation.trim(), isNotEmpty);
       final all = [q.correct, ...q.distractors];
       expect(all.toSet().length, all.length, reason: q.id);
-      expect(q.isTrueFalse ? all.length == 2 : all.length >= 3, isTrue, reason: q.id);
+      expect(
+        q.isTrueFalse ? all.length == 2 : all.length >= 3,
+        isTrue,
+        reason: q.id,
+      );
     }
   });
 

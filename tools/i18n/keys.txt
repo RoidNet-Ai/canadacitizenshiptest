@@ -1,0 +1,194 @@
+True or false?
+Correct
+Not quite
+Answer: 
+This fact can change. It matches the study guide as published. Check the official site for updates.
+Perfect round
+Round complete
+You passed
+Not yet
+Every miss goes to your memory box so you see it again soon.
+of {n}
+Time {t}
+By chapter
+Review {n} to learn
+You chose: {a}
+Correct: {a}
+Back to home
+See results
+Next
+Progress
+Could not load content.
+day streak
+Mastery by chapter
+Test day history
+No simulated tests yet.
+Settings
+Language
+Auto
+Appearance
+System
+Light
+Dark
+Text size
+Study plan
+Daily goal
+{n} questions
+Test date
+Not set
+App
+Share this app
+Rate the app
+Privacy policy
+Terms of use
+Contact support
+About and sources
+Data
+Reset all progress?
+This clears answers, streaks and test history on this device.
+Cancel
+Reset
+Reset progress
+Citizen Prep
+Goal reached
+Today's goal
+{n} day streak
+Test day is today
+{n} days to your test
+Start today's session ({n} to review)
+Start today's session
+Today
+Readiness
+Answer {n} more questions to unlock your readiness estimate.
+Study
+Memory box
+Nothing due right now
+{n} questions due
+Test day
+Weak spots
+{n} questions to firm up
+Path
+Explore
+Timeline
+Browse
+Order game
+Correct order.
+Next round
+Leave the test?
+Keep going
+Leave
+Just like the real thing
+{n} minutes on the clock
+{n} right answers to pass
+Answers show only at the end
+Start test
+Could not load questions.
+Question {i} of {n}
+Back
+Finish
+Your path
+Practice 10 questions
+Province lab
+Oath practice
+Flashcards
+Flip through key facts by chapter
+Official links and non-affiliation
+Score {a} / {b}
+What is the capital of {name}?
+Tap {name}
+It is {c}.
+Tap to flip
+Previous
+I swear (or affirm) that I will be faithful and bear true allegiance to His Majesty King Charles the Third, King of Canada, His Heirs and Successors, and that I will faithfully observe the laws of Canada including the Constitution, which recognizes and affirms the Aboriginal and treaty rights of First Nations, Inuit and Métis peoples, and fulfil my duties as a Canadian citizen.
+Hide words
+Say it aloud, then slide to hide more words. At 100% you recite it from memory.
+Check the official wording
+This app is an independent study aid. It is not affiliated with, endorsed by or connected to the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). It does not provide legal or immigration advice.\n\nAll questions are original and written from facts in the public study guide, Discover Canada. The official guide and test rules are the final authority.
+Time-sensitive facts
+Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.
+Official sources
+Discover Canada study guide
+About the citizenship test
+Oath of Citizenship
+Elections Canada
+Version
+Your road to citizenship
+Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.
+Set your test date (optional)
+Start
+Independent study aid. Not affiliated with the Government of Canada or IRCC.
+answered
+accuracy
+Test and Oath
+Format, passing score, ceremony.
+Rights and Responsibilities
+Charter, freedoms, duties.
+Who We Are
+Peoples, languages, diversity.
+Canada's History
+From the Vikings to the world wars.
+Modern Canada
+How Canadians Govern Themselves
+Federal Elections
+Who votes and how.
+The Justice System
+Courts, police, due process.
+Canadian Symbols
+Canada's Economy
+Trade and industries.
+Canada's Regions
+Provinces, territories, capitals.
+Practise the real test
+Test Day gives you 20 questions and 45 minutes, the same format as the official test. You need 15 correct.
+It remembers what you miss
+Missed questions come back right before you would forget them, and your readiness estimate shows when you are ready.
+Make it yours
+A one-time welcome offer
+Keep your momentum going
+Study without limits
+Pro is active. Thank you.
+Purchases restored.
+No purchases to restore.
+1 week
+1 month
+1 year
+Lifetime
+Pro
+/month
+/week
+Pay once. Yours to keep.
+Remove ads, take unlimited mock tests and keep every study tool open.
+Remove ads
+Unlimited Test Day mock tests
+Welcome offer
+Best value
+Continue
+Restore purchases
+Subscriptions renew automatically until you cancel in your Google Play or App Store settings. Payment is charged to your store account.
+Close
+Try again
+Pro is active
+Ad privacy options
+Unlock this with Pro
+Read aloud
+Challenge
+Question of the day
+One question, once a day
+Reminder
+Daily study reminder
+Reminder time
+Time to study
+One-time purchase. Does not renew.
+Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.
+Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.
+Read questions aloud
+Questions stay in English and French. Menus and buttons use your language.
+Translations are new. Tell us if something reads wrong.
+Lessons
+Short reads for each chapter
+Glossary
+Key terms in plain words
+Search terms
+Listen to lesson
+{n} key points
+Practice this chapter

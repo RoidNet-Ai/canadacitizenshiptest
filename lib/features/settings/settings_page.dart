@@ -8,7 +8,10 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../core/config/app_config.dart';
 import '../../core/store/stores.dart';
 import '../../widgets/common.dart';
+import '../../core/ads/ads.dart';
 import '../../core/i18n/tr.dart';
+import '../../core/purchases/purchases.dart';
+import '../../core/services/reminder_service.dart';
 
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
@@ -26,15 +29,26 @@ class SettingsPage extends ConsumerWidget {
         padding: EdgeInsets.fromLTRB(20, 0, 20, 32),
         children: [
           SectionTitle(tr('Language')),
-          SegmentedButton<String>(
-            segments: [
-              ButtonSegment(value: 'system', label: Text(tr('Auto'))),
-              ButtonSegment(value: 'en', label: Text('English')),
-              ButtonSegment(value: 'fr', label: Text('Français')),
+          DropdownButtonFormField<String>(
+            initialValue: s.language,
+            items: [
+              DropdownMenuItem(value: 'system', child: Text(tr('Auto'))),
+              for (final l in Lang.ui)
+                DropdownMenuItem(value: l.$1, child: Text(l.$2)),
             ],
-            selected: {s.language},
-            onSelectionChanged: (v) => n.setLanguage(v.first),
+            onChanged: (v) => v == null ? null : n.setLanguage(v),
           ),
+          if (Lang.code != 'en' && Lang.code != 'fr') ...[
+            SizedBox(height: 8),
+            Text(
+              tr('Questions stay in English and French. Menus and buttons use your language.'),
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+            Text(
+              tr('Translations are new. Tell us if something reads wrong.'),
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ],
           SectionTitle(tr('Appearance')),
           SegmentedButton<String>(
             segments: [
@@ -74,14 +88,17 @@ class SettingsPage extends ConsumerWidget {
           ListTile(
             contentPadding: EdgeInsets.zero,
             title: Text(tr('Test date')),
-            subtitle: Text(s.testDate == null
-                ? tr('Not set')
-                : '${s.testDate!.year}-${s.testDate!.month.toString().padLeft(2, '0')}-${s.testDate!.day.toString().padLeft(2, '0')}'),
+            subtitle: Text(
+              s.testDate == null
+                  ? tr('Not set')
+                  : '${s.testDate!.year}-${s.testDate!.month.toString().padLeft(2, '0')}-${s.testDate!.day.toString().padLeft(2, '0')}',
+            ),
             trailing: s.testDate == null
                 ? null
                 : IconButton(
                     icon: const Icon(Icons.clear_rounded),
-                    onPressed: () => n.setTestDate(null)),
+                    onPressed: () => n.setTestDate(null),
+                  ),
             onTap: () async {
               final now = DateTime.now();
               final d = await showDatePicker(
@@ -98,8 +115,11 @@ class SettingsPage extends ConsumerWidget {
             contentPadding: EdgeInsets.zero,
             leading: const Icon(Icons.ios_share_rounded),
             title: Text(tr('Share this app')),
-            onTap: () => SharePlus.instance.share(ShareParams(
-                text: '${AppConfig.appName}: ${AppConfig.playStoreUrl}')),
+            onTap: () => SharePlus.instance.share(
+              ShareParams(
+                text: '${AppConfig.appName}: ${AppConfig.playStoreUrl}',
+              ),
+            ),
           ),
           ListTile(
             contentPadding: EdgeInsets.zero,
@@ -134,6 +154,98 @@ class SettingsPage extends ConsumerWidget {
             title: Text(tr('About and sources')),
             onTap: () => context.push('/about'),
           ),
+          SectionTitle(tr('Reminder')),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: Text(tr('Daily study reminder')),
+            subtitle: Text(
+              tr('Off until you turn it on. Stays on this device.'),
+            ),
+            value: s.reminderOn,
+            onChanged: (on) async {
+              final svc = ref.read(reminderServiceProvider);
+              if (!on) {
+                await svc.cancel();
+                n.setReminder(on: false);
+                return;
+              }
+              if (!await svc.requestPermission()) return;
+              await svc.scheduleDaily(s.reminderMinutes, s.dailyGoal);
+              n.setReminder(on: true);
+            },
+          ),
+          if (s.reminderOn)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.schedule_rounded),
+              title: Text(tr('Reminder time')),
+              trailing: Text(
+                TimeOfDay(
+                  hour: s.reminderMinutes ~/ 60,
+                  minute: s.reminderMinutes % 60,
+                ).format(context),
+              ),
+              onTap: () async {
+                final t = await showTimePicker(
+                  context: context,
+                  initialTime: TimeOfDay(
+                    hour: s.reminderMinutes ~/ 60,
+                    minute: s.reminderMinutes % 60,
+                  ),
+                );
+                if (t == null) return;
+                final m = t.hour * 60 + t.minute;
+                await ref
+                    .read(reminderServiceProvider)
+                    .scheduleDaily(m, s.dailyGoal);
+                n.setReminder(on: true, minutes: m);
+              },
+            ),
+          if (monetizationOn) ...[
+            SectionTitle(tr('Pro')),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.workspace_premium_rounded),
+              title: Text(
+                ref.watch(proProvider)
+                    ? tr('Pro is active')
+                    : tr('Remove ads and unlock everything'),
+              ),
+              onTap: ref.watch(proProvider)
+                  ? null
+                  : () => context.push('/pro?from=settings'),
+            ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.restore_rounded),
+              title: Text(tr('Restore purchases')),
+              onTap: () async {
+                final ok = await ref.read(purchaseGatewayProvider).restore();
+                if (context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        ok
+                            ? tr('Purchases restored.')
+                            : tr('No purchases to restore.'),
+                      ),
+                    ),
+                  );
+                }
+              },
+            ),
+          ],
+          FutureBuilder<bool>(
+            future: AdService.privacyOptionsRequired(),
+            builder: (c, snap) => snap.data == true
+                ? ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    leading: const Icon(Icons.privacy_tip_outlined),
+                    title: Text(tr('Ad privacy options')),
+                    onTap: AdService.showPrivacyOptions,
+                  )
+                : const SizedBox.shrink(),
+          ),
           SectionTitle(tr('Data')),
           OutlinedButton(
             onPressed: () async {
@@ -141,10 +253,20 @@ class SettingsPage extends ConsumerWidget {
                 context: context,
                 builder: (c) => AlertDialog(
                   title: Text(tr('Reset all progress?')),
-                  content: Text(tr('This clears answers, streaks and test history on this device.')),
+                  content: Text(
+                    tr(
+                      'This clears answers, streaks and test history on this device.',
+                    ),
+                  ),
                   actions: [
-                    TextButton(onPressed: () => c.pop(false), child: Text(tr('Cancel'))),
-                    TextButton(onPressed: () => c.pop(true), child: Text(tr('Reset'))),
+                    TextButton(
+                      onPressed: () => c.pop(false),
+                      child: Text(tr('Cancel')),
+                    ),
+                    TextButton(
+                      onPressed: () => c.pop(true),
+                      child: Text(tr('Reset')),
+                    ),
                   ],
                 ),
               );

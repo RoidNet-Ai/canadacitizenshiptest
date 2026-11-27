@@ -30,6 +30,6 @@ AVIS : cette appli n'est ni affiliée à Immigration, Réfugiés et Citoyenneté
 ## Apple App Store (fr-CA)
 Nom (28/30): Test Citoyenneté Canadienne
 Sous-titre (27/30): Découvrir le Canada, examen
-Mots-clés (<=100): pratique,questions,réponses,quiz,serment,cartes,naturalisation,préparation,immigration
-Texte promotionnel: Préparez le test de citoyenneté canadienne avec des examens blancs de 20 questions, une minuterie de 45 minutes, une révision espacée et un indice de préparation. Fonctionne hors ligne.
+Mots-clés (91/100): pratique,questions,réponses,quiz,serment,cartes,naturalisation,préparation,immigration,2027
+Texte promotionnel (142/170): Préparez le test de citoyenneté canadienne : examens blancs de 20 questions, minuterie de 45 minutes, révision espacée. Fonctionne hors ligne.
 Description: reprendre la description Play, sans émoji. Non-affiliation incluse.

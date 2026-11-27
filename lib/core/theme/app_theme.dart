@@ -41,8 +41,9 @@ class AppTheme {
       outlineVariant: dark ? const Color(0xFF2B403D) : const Color(0xFFD5DDD8),
       error: dark ? const Color(0xFFFF8A97) : AppColors.maple,
     );
-    final text = (dark ? Typography.whiteMountainView : Typography.blackMountainView)
-        .apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface);
+    final text =
+        (dark ? Typography.whiteMountainView : Typography.blackMountainView)
+            .apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface);
     TextStyle serif(TextStyle? s, FontWeight w) =>
         (s ?? const TextStyle()).copyWith(fontFamily: _display, fontWeight: w);
     return ThemeData(
@@ -69,29 +70,45 @@ class AppTheme {
         centerTitle: false,
         backgroundColor: scheme.surface,
         scrolledUnderElevation: 0,
-        titleTextStyle: serif(text.titleLarge, FontWeight.w700)
-            .copyWith(color: scheme.onSurface),
+        titleTextStyle: serif(
+          text.titleLarge,
+          FontWeight.w700,
+        ).copyWith(color: scheme.onSurface),
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: scheme.surfaceContainerHigh,
-        indicatorColor: dark ? const Color(0xFF244744) : const Color(0xFFCFE6DF),
+        indicatorColor: dark
+            ? const Color(0xFF244744)
+            : const Color(0xFFCFE6DF),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           minimumSize: const Size.fromHeight(52),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-          textStyle: text.labelLarge?.copyWith(fontWeight: FontWeight.w700, fontSize: 16),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+          textStyle: text.labelLarge?.copyWith(
+            fontWeight: FontWeight.w700,
+            fontSize: 16,
+          ),
         ),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
           minimumSize: const Size.fromHeight(52),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
           side: BorderSide(color: scheme.outline),
-          textStyle: text.labelLarge?.copyWith(fontWeight: FontWeight.w600, fontSize: 16),
+          textStyle: text.labelLarge?.copyWith(
+            fontWeight: FontWeight.w600,
+            fontSize: 16,
+          ),
         ),
       ),
-      snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
+      snackBarTheme: const SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+      ),
     );
   }
 }

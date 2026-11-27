@@ -23,17 +23,16 @@ class SessionBuilder {
 
   /// Questions answered wrong more recently than right (box 0 or 1).
   List<Question> weak() => content.questions.where((q) {
-        final s = stats[q.id];
-        return s != null && !s.isNew && s.box <= 1;
-      }).toList();
+    final s = stats[q.id];
+    return s != null && !s.isNew && s.box <= 1;
+  }).toList();
 
   /// Mix for the daily session: due first, then new, then the rest.
   List<Question> daily(Random rnd, {int count = 10}) {
     final picked = <Question>[...due()..shuffle(rnd)];
-    final fresh = content.questions
-        .where((q) => stats[q.id]?.isNew ?? true)
-        .toList()
-      ..shuffle(rnd);
+    final fresh =
+        content.questions.where((q) => stats[q.id]?.isNew ?? true).toList()
+          ..shuffle(rnd);
     picked.addAll(fresh);
     if (picked.length < count) {
       final rest = content.questions.where((q) => !picked.contains(q)).toList()
@@ -42,6 +41,28 @@ class SessionBuilder {
     }
     return picked.take(count).toList();
   }
+
+  /// Harder tier: the level 3 questions first, then level 2, so it stays full
+  /// as the bank grows. Unseen and weak ones come first within each level.
+  List<Question> challenge(Random rnd, {int count = 20}) {
+    int rank(Question q) {
+      final s = stats[q.id];
+      return s == null || s.isNew ? 0 : (s.box <= 2 ? 1 : 2);
+    }
+
+    final out = <Question>[];
+    for (final level in [3, 2]) {
+      final pool = content.questions.where((q) => q.level == level).toList()
+        ..shuffle(rnd)
+        ..sort((a, b) => rank(a).compareTo(rank(b)));
+      out.addAll(pool);
+    }
+    return out.take(count).toList();
+  }
+
+  /// One question per day, the same for everyone on that day.
+  Question questionOfTheDay() =>
+      content.questions[(today * 7919) % content.questions.length];
 
   List<Question> chapter(String id, Random rnd) =>
       content.inChapter(id)..shuffle(rnd);

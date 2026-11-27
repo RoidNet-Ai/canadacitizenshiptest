@@ -1,0 +1,192 @@
+0|Tama o mali?
+1|Tama
+2|Hindi tama
+3|Sagot: 
+4|Maaaring magbago ang impormasyong ito. Tugma ito sa study guide ayon sa pagkakalathala. Tingnan ang opisyal na site para sa mga update.
+5|Perpektong round
+6|Tapos na ang round
+7|Pumasa ka
+8|Hindi pa
+9|Ang bawat maling sagot ay mapupunta sa memory box para makita mo ulit agad.
+10|sa {n}
+11|Oras {t}
+12|Ayon sa kabanata
+13|Balikan ang {n} para matutunan
+14|Pinili mo: {a}
+15|Tama: {a}
+16|Balik sa home
+17|Tingnan ang resulta
+18|Susunod
+19|Progreso
+20|Hindi ma-load ang nilalaman.
+21|araw na tuloy-tuloy
+22|Husay ayon sa kabanata
+23|Kasaysayan ng Test Day
+24|Wala pang mock test.
+25|Mga setting
+26|Wika
+27|Awtomatiko
+28|Itsura
+29|Sistema
+30|Maliwanag
+31|Madilim
+32|Laki ng teksto
+33|Plano sa pag-aaral
+34|Pang-araw-araw na target
+35|{n} tanong
+36|Petsa ng pagsusulit
+37|Hindi nakatakda
+38|App
+39|I-share ang app na ito
+40|I-rate ang app
+41|Patakaran sa privacy
+42|Mga tuntunin ng paggamit
+43|Kontakin ang support
+44|Tungkol at mga pinagkunan
+45|Data
+46|I-reset ang lahat ng progreso?
+47|Buburahin nito ang mga sagot, streak at kasaysayan ng test sa device na ito.
+48|Kanselahin
+49|I-reset
+50|I-reset ang progreso
+51|Citizen Prep
+52|Naabot ang target
+53|Target ngayong araw
+54|{n} araw na streak
+55|Test day na ngayon
+56|{n} araw bago ang pagsusulit
+57|Simulan ang session ngayon ({n} na babalikan)
+58|Simulan ang session ngayon
+59|Ngayon
+60|Kahandaan
+61|Sagutin ang {n} pang tanong para makita ang tantiya ng kahandaan.
+62|Pag-aralan
+63|Memory box
+64|Walang kailangang balikan ngayon
+65|{n} tanong ang dapat balikan
+66|Test day
+67|Mahihinang bahagi
+68|{n} tanong na dapat patatagin
+69|Daan
+70|Tuklasin
+71|Timeline
+72|Mag-browse
+73|Laro ng pagkakasunod-sunod
+74|Tama ang pagkakasunod-sunod.
+75|Susunod na round
+76|Aalis sa test?
+77|Ituloy
+78|Umalis
+79|Tulad mismo ng totoong pagsusulit
+80|{n} minuto sa orasan
+81|{n} tamang sagot para pumasa
+82|Lalabas lang ang mga sagot sa dulo
+83|Simulan ang test
+84|Hindi ma-load ang mga tanong.
+85|Tanong {i} sa {n}
+86|Bumalik
+87|Tapusin
+88|Ang iyong daan
+89|Magsanay ng 10 tanong
+90|Lab ng probinsya
+91|Pagsasanay sa panunumpa
+92|Flashcard
+93|I-flip ang mahahalagang katotohanan ayon sa kabanata
+94|Mga opisyal na link at pagiging hindi kaugnay
+95|Iskor {a} / {b}
+96|Ano ang kabisera ng {name}?
+97|I-tap ang {name}
+98|Ito ay {c}.
+99|I-tap para i-flip
+100|Nakaraan
+102|Itago ang mga salita
+103|Sabihin nang malakas, saka i-slide para magtago ng mas maraming salita. Sa 100% ay mula na sa memorya mo.
+104|Tingnan ang opisyal na teksto
+105|Ang app na ito ay malayang kagamitan sa pag-aaral. Hindi ito kaugnay, inendorso o konektado sa Pamahalaan ng Canada o sa Immigration, Refugees and Citizenship Canada (IRCC). Hindi ito nagbibigay ng legal o immigration na payo.\n\nLahat ng tanong ay orihinal at isinulat mula sa mga katotohanan sa pampublikong study guide na Discover Canada. Ang opisyal na gabay at mga patakaran ng pagsusulit ang huling batayan.
+106|Mga katotohanang nagbabago
+107|May mga katotohanang nagbabago, tulad ng bilang ng electoral district, mga opisyal at bayarin. Ang mga markadong nagbabago ay tugma sa gabay ayon sa pagkakalathala. Laging tingnan ang mga opisyal na pahina.
+108|Mga opisyal na pinagkunan
+109|Study guide na Discover Canada
+110|Tungkol sa pagsusulit sa citizenship
+111|Panunumpa ng Citizenship
+112|Elections Canada
+113|Bersyon
+114|Ang iyong daan tungo sa citizenship
+115|Pag-aralan ang gabay kabanata por kabanata, magsanay sa format ng totoong pagsusulit at panoorin ang paglago ng kahandaan mo. Gumagana offline. Walang account na kailangan.
+116|Itakda ang petsa ng pagsusulit (opsyonal)
+117|Simulan
+118|Malayang kagamitan sa pag-aaral. Hindi kaugnay sa Pamahalaan ng Canada o IRCC.
+119|nasagot
+120|katumpakan
+121|Pagsusulit at panunumpa
+122|Format, pasadong iskor, seremonya.
+123|Mga karapatan at pananagutan
+124|Charter, mga kalayaan, mga tungkulin.
+125|Sino Tayo
+126|Mga tao, wika, pagkakaiba-iba.
+127|Kasaysayan ng Canada
+128|Mula sa mga Viking hanggang sa mga digmaang pandaigdig.
+129|Makabagong Canada
+130|Paano namamahala ang mga Canadian sa sarili
+131|Mga pederal na halalan
+132|Sino ang bumoboto at paano.
+133|Sistema ng hustisya
+134|Mga korte, pulis, nararapat na proseso.
+135|Mga simbolo ng Canada
+136|Ekonomiya ng Canada
+137|Kalakalan at mga industriya.
+138|Mga rehiyon ng Canada
+139|Mga probinsya, teritoryo, kabisera.
+140|Magsanay sa totoong pagsusulit
+141|Ang Test Day ay may 20 tanong at 45 minuto, kapareho ng format ng opisyal na pagsusulit. Kailangan ng 15 tama.
+142|Naaalala nito ang mga namali mo
+143|Bumabalik ang mga namaling tanong bago mo makalimutan, at ipinapakita ng tantiya ng kahandaan kung kailan ka handa.
+144|Gawin itong iyo
+145|Isang beses na welcome offer
+146|Ituloy ang momentum mo
+147|Mag-aral nang walang limitasyon
+148|Aktibo ang Pro. Salamat.
+149|Naibalik ang mga pagbili.
+150|Walang pagbiling maibabalik.
+151|1 linggo
+152|1 buwan
+154|Panghabambuhay
+155|Pro
+156|/buwan
+157|/linggo
+158|Magbayad nang minsan. Sa iyo na habambuhay.
+159|Alisin ang ads, kumuha ng walang limitasyong mock test at panatilihing bukas ang lahat ng study tool.
+160|Alisin ang ads
+161|Walang limitasyong Test Day mock test
+162|Welcome offer
+163|Pinakamagandang halaga
+164|Magpatuloy
+165|Ibalik ang mga pagbili
+166|Awtomatikong nagre-renew ang mga subscription hanggang kanselahin mo sa settings ng Google Play o App Store. Sisingilin ang bayad sa store account mo.
+167|Isara
+168|Subukan ulit
+169|Aktibo ang Pro
+170|Mga opsyon sa privacy ng ads
+171|I-unlock gamit ang Pro
+172|Basahin nang malakas
+173|Hamon
+174|Tanong ng araw
+175|Isang tanong, minsan sa isang araw
+176|Paalala
+177|Pang-araw-araw na paalala sa pag-aaral
+178|Oras ng paalala
+179|Oras na para mag-aral
+180|Isang beses na pagbili. Hindi nagre-renew.
+181|Ang mga pass at panghabambuhay na access ay minsanang pagbili. Walang nagre-renew. Sisingilin ang bayad sa store account mo.
+182|Alisin ang ads at i-unlock ang walang limitasyong mock test, drill sa mahihinang bahagi, Challenge tier at pagbabasa nang malakas.
+183|Basahin nang malakas ang mga tanong
+184|Nananatiling English at French ang mga tanong. Nasa wika mo ang mga menu at button.
+185|Bago ang mga salin. Sabihin sa amin kung may mali.
+186|Mga aralin
+187|Maikling basahin para sa bawat kabanata
+188|Glossary
+189|Mahahalagang termino sa simpleng salita
+190|Maghanap ng termino
+191|Pakinggan ang aralin
+192|{n} pangunahing punto
+193|Magsanay sa kabanatang ito

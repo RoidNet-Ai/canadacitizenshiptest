@@ -136,6 +136,8 @@ def main():
                 'timeline': timeline()}
         if lang == 'en':
             data['provinces'] = provinces()
+        gl = ROOT / 'content' / ('fr' if lang == 'fr' else '.') / 'glossary.txt'
+        data['glossary'] = [{'t': r[0], 'd': r[1]} for _, r in _read(gl)]
         for key, value in data.items():
             (out / f'{key}.json').write_text(
                 json.dumps(value, ensure_ascii=False, separators=(',', ':')))

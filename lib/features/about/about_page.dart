@@ -12,11 +12,12 @@ class AboutPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Widget link(String label, String url) => ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: const Icon(Icons.open_in_new_rounded),
-          title: Text(label),
-          onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
-        );
+      contentPadding: EdgeInsets.zero,
+      leading: const Icon(Icons.open_in_new_rounded),
+      title: Text(label),
+      onTap: () =>
+          launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
+    );
     return Scaffold(
       appBar: AppBar(title: Text(tr('About and sources'))),
       body: ListView(
@@ -26,14 +27,18 @@ class AboutPage extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(18),
               child: Text(
-                tr('This app is an independent study aid. It is not affiliated with, endorsed by or connected to the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). It does not provide legal or immigration advice.\n\nAll questions are original and written from facts in the public study guide, Discover Canada. The official guide and test rules are the final authority.'),
+                tr(
+                  'This app is an independent study aid. It is not affiliated with, endorsed by or connected to the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). It does not provide legal or immigration advice.\n\nAll questions are original and written from facts in the public study guide, Discover Canada. The official guide and test rules are the final authority.',
+                ),
                 style: TextStyle(height: 1.45),
               ),
             ),
           ),
           SectionTitle(tr('Time-sensitive facts')),
           Text(
-            tr('Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.'),
+            tr(
+              'Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.',
+            ),
             style: TextStyle(height: 1.45),
           ),
           SectionTitle(tr('Official sources')),
@@ -44,9 +49,11 @@ class AboutPage extends StatelessWidget {
           SectionTitle(tr('Version')),
           FutureBuilder<PackageInfo>(
             future: PackageInfo.fromPlatform(),
-            builder: (c, s) => Text(s.hasData
-                ? '${AppConfig.appName} ${s.data!.version} (${s.data!.buildNumber})'
-                : AppConfig.appName),
+            builder: (c, s) => Text(
+              s.hasData
+                  ? '${AppConfig.appName} ${s.data!.version} (${s.data!.buildNumber})'
+                  : AppConfig.appName,
+            ),
           ),
         ],
       ),

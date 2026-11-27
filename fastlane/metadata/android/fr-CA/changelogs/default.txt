@@ -1,0 +1,7 @@
+Première version.
+
+- Pratique du test de citoyenneté canadienne en 11 chapitres
+- Mode Jour du test : 20 questions, 45 minutes
+- Boîte de mémoire à révision espacée
+- Labo des provinces et chronologie
+- Thème sombre, fonctionne hors ligne

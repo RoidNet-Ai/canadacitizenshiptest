@@ -124,23 +124,36 @@ class Content {
     return Content(
       questions: rows(questions).map(Question.fromJson).toList(),
       facts: rows(facts)
-          .map((j) => Fact(j['c'] as String, j['title'] as String,
-              j['body'] as String))
+          .map(
+            (j) => Fact(
+              j['c'] as String,
+              j['title'] as String,
+              j['body'] as String,
+            ),
+          )
           .toList(),
       timeline: rows(timeline)
-          .map((j) => TimelineEvent(j['year'] as int, j['title'] as String,
-              j['detail'] as String, j['c'] as String))
+          .map(
+            (j) => TimelineEvent(
+              j['year'] as int,
+              j['title'] as String,
+              j['detail'] as String,
+              j['c'] as String,
+            ),
+          )
           .toList(),
       provinces: rows(provinces)
-          .map((j) => Province(
-                name: j['name'] as String,
-                capital: j['capital'] as String,
-                region: j['region'] as String,
-                year: j['year'] as int,
-                col: j['col'] as int,
-                row: j['row'] as int,
-                code: j['code'] as String,
-              ))
+          .map(
+            (j) => Province(
+              name: j['name'] as String,
+              capital: j['capital'] as String,
+              region: j['region'] as String,
+              year: j['year'] as int,
+              col: j['col'] as int,
+              row: j['row'] as int,
+              code: j['code'] as String,
+            ),
+          )
           .toList(),
     );
   }

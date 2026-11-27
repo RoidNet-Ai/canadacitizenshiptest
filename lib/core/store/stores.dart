@@ -25,6 +25,8 @@ class Settings {
     this.testDate,
     this.dailyGoal = 20,
     this.language = 'system',
+    this.reminderOn = false,
+    this.reminderMinutes = 1200,
   });
 
   final bool onboarded;
@@ -36,6 +38,10 @@ class Settings {
   /// 'system', 'en' or 'fr'.
   final String language;
 
+  /// Opt-in daily reminder, minutes after midnight (default 20:00).
+  final bool reminderOn;
+  final int reminderMinutes;
+
   Settings copyWith({
     bool? onboarded,
     String? themeCode,
@@ -44,15 +50,18 @@ class Settings {
     bool clearTestDate = false,
     int? dailyGoal,
     String? language,
-  }) =>
-      Settings(
-        onboarded: onboarded ?? this.onboarded,
-        themeCode: themeCode ?? this.themeCode,
-        textScale: textScale ?? this.textScale,
-        testDate: clearTestDate ? null : (testDate ?? this.testDate),
-        dailyGoal: dailyGoal ?? this.dailyGoal,
-        language: language ?? this.language,
-      );
+    bool? reminderOn,
+    int? reminderMinutes,
+  }) => Settings(
+    onboarded: onboarded ?? this.onboarded,
+    themeCode: themeCode ?? this.themeCode,
+    textScale: textScale ?? this.textScale,
+    testDate: clearTestDate ? null : (testDate ?? this.testDate),
+    dailyGoal: dailyGoal ?? this.dailyGoal,
+    language: language ?? this.language,
+    reminderOn: reminderOn ?? this.reminderOn,
+    reminderMinutes: reminderMinutes ?? this.reminderMinutes,
+  );
 }
 
 class SettingsNotifier extends Notifier<Settings> {
@@ -61,6 +70,8 @@ class SettingsNotifier extends Notifier<Settings> {
   static const _kScale = 'text_scale';
   static const _kTestDate = 'test_date';
   static const _kGoal = 'daily_goal';
+  static const _kRemOn = 'reminder_on';
+  static const _kRemMin = 'reminder_minutes';
   static const _kLang = 'language';
 
   SharedPreferences get _prefs => ref.read(prefsProvider);
@@ -76,6 +87,8 @@ class SettingsNotifier extends Notifier<Settings> {
       testDate: date == null ? null : DateTime.tryParse(date),
       dailyGoal: p.getInt(_kGoal) ?? 20,
       language: p.getString(_kLang) ?? 'system',
+      reminderOn: p.getBool(_kRemOn) ?? false,
+      reminderMinutes: p.getInt(_kRemMin) ?? 1200,
     );
   }
 
@@ -109,14 +122,21 @@ class SettingsNotifier extends Notifier<Settings> {
     state = state.copyWith(language: code);
   }
 
+  void setReminder({required bool on, int? minutes}) {
+    _prefs.setBool(_kRemOn, on);
+    if (minutes != null) _prefs.setInt(_kRemMin, minutes);
+    state = state.copyWith(reminderOn: on, reminderMinutes: minutes);
+  }
+
   void setDailyGoal(int goal) {
     _prefs.setInt(_kGoal, goal);
     state = state.copyWith(dailyGoal: goal);
   }
 }
 
-final settingsProvider =
-    NotifierProvider<SettingsNotifier, Settings>(SettingsNotifier.new);
+final settingsProvider = NotifierProvider<SettingsNotifier, Settings>(
+  SettingsNotifier.new,
+);
 
 /// The language actually in use: the saved choice, or the device language.
 final languageProvider = Provider<String>((ref) {
@@ -138,12 +158,12 @@ class ExamResult {
   });
 
   factory ExamResult.fromJson(Map<String, dynamic> j) => ExamResult(
-        at: DateTime.parse(j['at'] as String),
-        score: j['score'] as int,
-        total: j['total'] as int,
-        seconds: j['sec'] as int,
-        wrongIds: List<String>.from(j['wrong'] as List),
-      );
+    at: DateTime.parse(j['at'] as String),
+    score: j['score'] as int,
+    total: j['total'] as int,
+    seconds: j['sec'] as int,
+    wrongIds: List<String>.from(j['wrong'] as List),
+  );
 
   final DateTime at;
   final int score;
@@ -154,12 +174,12 @@ class ExamResult {
   bool get passed => score >= 15;
 
   Map<String, dynamic> toJson() => {
-        'at': at.toIso8601String(),
-        'score': score,
-        'total': total,
-        'sec': seconds,
-        'wrong': wrongIds,
-      };
+    'at': at.toIso8601String(),
+    'score': score,
+    'total': total,
+    'sec': seconds,
+    'wrong': wrongIds,
+  };
 }
 
 class Progress {
@@ -203,14 +223,17 @@ class ProgressNotifier extends Notifier<Progress> {
   Progress build() {
     final p = ref.read(prefsProvider);
     try {
-      final stats = (jsonDecode(p.getString(_kStats) ?? '{}') as Map)
-          .map((k, v) => MapEntry(k as String, QStat.fromList(v as List)));
+      final stats = (jsonDecode(p.getString(_kStats) ?? '{}') as Map).map(
+        (k, v) => MapEntry(k as String, QStat.fromList(v as List)),
+      );
       final exams = (p.getStringList(_kExams) ?? [])
-          .map((s) =>
-              ExamResult.fromJson(jsonDecode(s) as Map<String, dynamic>))
+          .map(
+            (s) => ExamResult.fromJson(jsonDecode(s) as Map<String, dynamic>),
+          )
           .toList();
-      final days = (jsonDecode(p.getString(_kDays) ?? '{}') as Map)
-          .map((k, v) => MapEntry(int.parse(k as String), v as int));
+      final days = (jsonDecode(p.getString(_kDays) ?? '{}') as Map).map(
+        (k, v) => MapEntry(int.parse(k as String), v as int),
+      );
       return Progress(stats: stats, exams: exams, answersByDay: days);
     } on Object {
       // Corrupt saved data should never block the app from starting.
@@ -223,8 +246,10 @@ class ProgressNotifier extends Notifier<Progress> {
   /// Records one answer and updates its spaced-repetition box.
   void record(String id, {required bool correct}) {
     final stats = {...state.stats};
-    stats[id] = (stats[id] ?? const QStat())
-        .answered(correct: correct, today: _today);
+    stats[id] = (stats[id] ?? const QStat()).answered(
+      correct: correct,
+      today: _today,
+    );
     final days = {...state.answersByDay};
     days[_today] = (days[_today] ?? 0) + 1;
     state = Progress(stats: stats, exams: state.exams, answersByDay: days);
@@ -250,13 +275,20 @@ class ProgressNotifier extends Notifier<Progress> {
 
   void _save() {
     _prefs.setString(
-        _kStats, jsonEncode(state.stats.map((k, v) => MapEntry(k, v.toList()))));
+      _kStats,
+      jsonEncode(state.stats.map((k, v) => MapEntry(k, v.toList()))),
+    );
     _prefs.setStringList(
-        _kExams, state.exams.map((e) => jsonEncode(e.toJson())).toList());
-    _prefs.setString(_kDays,
-        jsonEncode(state.answersByDay.map((k, v) => MapEntry('$k', v))));
+      _kExams,
+      state.exams.map((e) => jsonEncode(e.toJson())).toList(),
+    );
+    _prefs.setString(
+      _kDays,
+      jsonEncode(state.answersByDay.map((k, v) => MapEntry('$k', v))),
+    );
   }
 }
 
-final progressProvider =
-    NotifierProvider<ProgressNotifier, Progress>(ProgressNotifier.new);
+final progressProvider = NotifierProvider<ProgressNotifier, Progress>(
+  ProgressNotifier.new,
+);

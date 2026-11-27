@@ -14,13 +14,17 @@ void main() {
   for (final b in Brightness.values) {
     testWidgets('text and accent colours pass WCAG AA in $b', (t) async {
       late BuildContext ctx;
-      await t.pumpWidget(MaterialApp(
-        theme: AppTheme.build(b),
-        home: Builder(builder: (c) {
-          ctx = c;
-          return const SizedBox();
-        }),
-      ));
+      await t.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.build(b),
+          home: Builder(
+            builder: (c) {
+              ctx = c;
+              return const SizedBox();
+            },
+          ),
+        ),
+      );
       final s = Theme.of(ctx).colorScheme;
       final pairs = <String, (Color, Color)>{
         'body on surface': (s.onSurface, s.surface),
@@ -34,7 +38,11 @@ void main() {
         'primary on tint': (s.primary, AppColors.tint(ctx)),
       };
       pairs.forEach((name, p) {
-        expect(_ratio(p.$1, p.$2), greaterThanOrEqualTo(4.5), reason: '$name in $b');
+        expect(
+          _ratio(p.$1, p.$2),
+          greaterThanOrEqualTo(4.5),
+          reason: '$name in $b',
+        );
       });
     });
   }

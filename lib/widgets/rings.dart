@@ -86,13 +86,13 @@ class Gauge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => SizedBox(
-        width: width,
-        height: width / 2 + 12,
-        child: CustomPaint(
-          painter: _GaugePainter(value.clamp(0, 1), color, track),
-          child: Align(alignment: Alignment.bottomCenter, child: child),
-        ),
-      );
+    width: width,
+    height: width / 2 + 12,
+    child: CustomPaint(
+      painter: _GaugePainter(value.clamp(0, 1), color, track),
+      child: Align(alignment: Alignment.bottomCenter, child: child),
+    ),
+  );
 }
 
 class _GaugePainter extends CustomPainter {
@@ -105,14 +105,20 @@ class _GaugePainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     const stroke = 16.0;
-    final rect = Rect.fromLTWH(stroke / 2, stroke / 2, size.width - stroke,
-        size.width - stroke);
+    final rect = Rect.fromLTWH(
+      stroke / 2,
+      stroke / 2,
+      size.width - stroke,
+      size.width - stroke,
+    );
     final p = Paint()
       ..style = PaintingStyle.stroke
       ..strokeWidth = stroke
       ..strokeCap = StrokeCap.round;
     canvas.drawArc(rect, pi, pi, false, p..color = track);
-    if (value > 0) canvas.drawArc(rect, pi, pi * value, false, p..color = color);
+    if (value > 0) {
+      canvas.drawArc(rect, pi, pi * value, false, p..color = color);
+    }
   }
 
   @override

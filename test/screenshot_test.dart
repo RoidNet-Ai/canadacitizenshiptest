@@ -9,6 +9,7 @@ import 'dart:ui' as ui;
 import 'package:canada_citizenship_test/app.dart';
 import 'package:canada_citizenship_test/core/data/models.dart';
 import 'package:canada_citizenship_test/core/engine/leitner.dart';
+import 'package:canada_citizenship_test/core/i18n/tr.dart';
 import 'package:canada_citizenship_test/core/store/stores.dart';
 import 'package:canada_citizenship_test/features/quiz/quiz_page.dart';
 import 'package:canada_citizenship_test/features/quiz/results_page.dart';
@@ -22,27 +23,48 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 final _now = DateTime(2026, 11, 26, 9);
 
+/// Language of the capture: --dart-define=SHOT_LANG=fr writes /tmp/storeshots_fr.
+const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
+final _dir = _lang == 'en' ? '/tmp/storeshots' : '/tmp/storeshots_$_lang';
+
 Future<void> _loadFonts() async {
   final f = FontLoader('Roboto')
-    ..addFont(Future.value(ByteData.sublistView(
-        File('test/fonts/InterVariable.ttf').readAsBytesSync())));
+    ..addFont(
+      Future.value(
+        ByteData.sublistView(
+          File('test/fonts/InterVariable.ttf').readAsBytesSync(),
+        ),
+      ),
+    );
   await f.load();
   final fr = FontLoader('Fraunces')
-    ..addFont(Future.value(ByteData.sublistView(
-        File('assets/fonts/Fraunces.ttf').readAsBytesSync())));
+    ..addFont(
+      Future.value(
+        ByteData.sublistView(
+          File('assets/fonts/Fraunces.ttf').readAsBytesSync(),
+        ),
+      ),
+    );
   await fr.load();
   final i = FontLoader('MaterialIcons')
-    ..addFont(Future.value(ByteData.sublistView(
-        File('test/fonts/MaterialIcons-Regular.otf').readAsBytesSync())));
+    ..addFont(
+      Future.value(
+        ByteData.sublistView(
+          File('test/fonts/MaterialIcons-Regular.otf').readAsBytesSync(),
+        ),
+      ),
+    );
   await i.load();
 }
 
+String get _data => _lang == 'fr' ? 'assets/data/fr' : 'assets/data';
+
 Content _content() => Content.parse(
-      questions: File('assets/data/questions.json').readAsStringSync(),
-      facts: File('assets/data/facts.json').readAsStringSync(),
-      timeline: File('assets/data/timeline.json').readAsStringSync(),
-      provinces: File('assets/data/provinces.json').readAsStringSync(),
-    );
+  questions: File('$_data/questions.json').readAsStringSync(),
+  facts: File('$_data/facts.json').readAsStringSync(),
+  timeline: File('$_data/timeline.json').readAsStringSync(),
+  provinces: File('assets/data/provinces.json').readAsStringSync(),
+);
 
 Map<String, Object> _seed(Content c) {
   final today = dayNumber(_now);
@@ -64,7 +86,15 @@ Map<String, Object> _seed(Content c) {
     'stats': jsonEncode(stats),
     'answers_by_day': jsonEncode(days),
     'exams': [
-      jsonEncode(ExamResult(at: _now.subtract(const Duration(days: 2)), score: 16, total: 20, seconds: 1260, wrongIds: const []).toJson()),
+      jsonEncode(
+        ExamResult(
+          at: _now.subtract(const Duration(days: 2)),
+          score: 16,
+          total: 20,
+          seconds: 1260,
+          wrongIds: const [],
+        ).toJson(),
+      ),
     ],
   };
 }
@@ -76,7 +106,7 @@ Future<void> _settle(WidgetTester t) async {
 }
 
 Future<void> _save(WidgetTester t, String name) async {
-  Directory('/tmp/storeshots').createSync(recursive: true);
+  Directory(_dir).createSync(recursive: true);
   var ro = t.element(find.byType(RepaintBoundary).first).renderObject!;
   while (!ro.isRepaintBoundary) {
     ro = ro.parent!;
@@ -86,7 +116,7 @@ Future<void> _save(WidgetTester t, String name) async {
   await t.runAsync(() async {
     final img = await fut;
     final bytes = await img.toByteData(format: ui.ImageByteFormat.png);
-    File('/tmp/storeshots/$name.png').writeAsBytesSync(bytes!.buffer.asUint8List());
+    File('$_dir/$name.png').writeAsBytesSync(bytes!.buffer.asUint8List());
     img.dispose();
   });
 }
@@ -102,23 +132,37 @@ void main() {
       t.view.devicePixelRatio = 3.0;
       addTearDown(t.view.reset);
       SharedPreferences.setMockInitialValues(
-          _seed(c)..['theme'] = dark ? 'dark' : 'light');
+        _seed(c)
+          ..['theme'] = dark ? 'dark' : 'light'
+          ..['language'] = _lang,
+      );
       final prefs = await SharedPreferences.getInstance();
-      await t.pumpWidget(ProviderScope(
-        overrides: [
-          prefsProvider.overrideWithValue(prefs),
-          clockProvider.overrideWithValue(() => _now),
-        ],
-        child: const App(),
-      ));
+      await t.pumpWidget(
+        ProviderScope(
+          overrides: [
+            prefsProvider.overrideWithValue(prefs),
+            clockProvider.overrideWithValue(() => _now),
+          ],
+          child: const App(),
+        ),
+      );
       await t.pump();
-      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
-      for (var k = 0; k < 4 && find.byType(CircularProgressIndicator).evaluate().isNotEmpty; k++) {
-        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+      await t.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 400)),
+      );
+      for (
+        var k = 0;
+        k < 4 && find.byType(CircularProgressIndicator).evaluate().isNotEmpty;
+        k++
+      ) {
+        await t.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 500)),
+        );
         await _settle(t);
       }
       final sfx = dark ? '_dark' : '';
-      GoRouter r() => GoRouter.of(t.element(find.byType(RepaintBoundary).first));
+      GoRouter r() =>
+          GoRouter.of(t.element(find.byType(RepaintBoundary).first));
 
       await _save(t, 'home$sfx');
       r().go('/path');
@@ -133,7 +177,10 @@ void main() {
       if (dark) return;
 
       final qs = c.inChapter('gov').take(5).toList();
-      r().push('/quiz', extra: QuizConfig(title: 'Government', questions: qs));
+      r().push(
+        '/quiz',
+        extra: QuizConfig(title: _lang == 'fr' ? 'Gouvernement' : 'Government', questions: qs),
+      );
       await _settle(t);
       final opts = find.byType(InkWell);
       // Tap the first option tile after the close button.
@@ -144,9 +191,25 @@ void main() {
       await _settle(t);
 
       final rnd = Random(7);
-      final items = [for (final q in c.questions.take(20)) Presented.of(q, rnd)];
-      final answers = [for (var i = 0; i < 20; i++) i % 5 == 0 ? (items[i].correctIndex + 1) % items[i].options.length : items[i].correctIndex];
-      r().push('/results', extra: SessionOutcome(title: 'Test day', items: items, answers: answers, seconds: 1260, isExam: true));
+      final items = [
+        for (final q in c.questions.take(20)) Presented.of(q, rnd),
+      ];
+      final answers = [
+        for (var i = 0; i < 20; i++)
+          i % 5 == 0
+              ? (items[i].correctIndex + 1) % items[i].options.length
+              : items[i].correctIndex,
+      ];
+      r().push(
+        '/results',
+        extra: SessionOutcome(
+          title: tr('Test day'),
+          items: items,
+          answers: answers,
+          seconds: 1260,
+          isExam: true,
+        ),
+      );
       await _settle(t);
       await _save(t, 'results');
       r().go('/');
@@ -154,8 +217,15 @@ void main() {
 
       r().push('/maplab');
       await _settle(t);
-      final title = t.widgetList<Text>(find.textContaining('Tap ')).first.data!;
-      final target = c.provinces.firstWhere((p) => title == 'Tap ${p.name}');
+      final title = t
+          .widgetList<Text>(
+            find.textContaining(tr('Tap {name}').split('{').first),
+          )
+          .first
+          .data!;
+      final target = c.provinces.firstWhere(
+        (p) => title == tr('Tap {name}', {'name': provinceName(p)}),
+      );
       await t.tap(find.text(target.code));
       await _settle(t);
       await _save(t, 'maplab');
@@ -175,7 +245,7 @@ void main() {
       await _settle(t);
       r().push('/cards');
       await _settle(t);
-      await t.tap(find.text('Tap to flip'));
+      await t.tap(find.text(tr('Tap to flip')));
       await _settle(t);
       await _save(t, 'cards');
       expect(opts, findsWidgets);
