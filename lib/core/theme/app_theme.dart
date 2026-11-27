@@ -25,6 +25,10 @@ class AppColors {
 class AppTheme {
   static const _display = 'Fraunces';
 
+  /// Extra font families tried for glyphs the main fonts lack. Empty in
+  /// production (devices fall back to system fonts); set by screenshot tests.
+  static List<String> fallback = const [];
+
   static ThemeData build(Brightness brightness) {
     final dark = brightness == Brightness.dark;
     final base = ColorScheme.fromSeed(
@@ -43,9 +47,17 @@ class AppTheme {
     );
     final text =
         (dark ? Typography.whiteMountainView : Typography.blackMountainView)
-            .apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface);
+            .apply(
+              bodyColor: scheme.onSurface,
+              displayColor: scheme.onSurface,
+              fontFamilyFallback: fallback,
+            );
     TextStyle serif(TextStyle? s, FontWeight w) =>
-        (s ?? const TextStyle()).copyWith(fontFamily: _display, fontWeight: w);
+        (s ?? const TextStyle()).copyWith(
+          fontFamily: _display,
+          fontFamilyFallback: fallback,
+          fontWeight: w,
+        );
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,

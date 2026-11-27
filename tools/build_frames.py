@@ -45,15 +45,42 @@ FRAMES_FR = [
 ]
 if LANG == 'fr':
     FRAMES = FRAMES_FR
+WAVE2 = LANG not in ('en', 'fr')
+if WAVE2:
+    sys.path.insert(0, os.path.dirname(__file__))
+    import frames_i18n as F2
+    FRAMES = F2.frames(LANG)
+
+
+def script_font(size, weight=700):
+    name = F2.FONTS.get(LANG)
+    if not name:
+        return None
+    f = ImageFont.truetype(f'/tmp/nf/{name}.ttf', size)
+    try:
+        axes = f.get_variation_axes()
+        vals = []
+        for a in axes:
+            n = a['name']
+            n = n.decode() if isinstance(n, bytes) else n
+            vals.append(min(a['maximum'], max(a['minimum'], weight)) if 'eight' in n else a['default'])
+        f.set_variation_by_axes(vals)
+    except Exception:
+        pass
+    return f
 
 
 def fraunces(size, weight=700):
+    if WAVE2 and F2.FONTS.get(LANG):
+        return script_font(int(size * 0.92), min(weight, 800))
     f = ImageFont.truetype(FRAUNCES, size)
     f.set_variation_by_axes([min(144, max(9, size // 3)), weight, 0, 0])
     return f
 
 
 def inter(size, weight=600):
+    if WAVE2 and F2.FONTS.get(LANG):
+        return script_font(size, min(weight, 700))
     f = ImageFont.truetype(INTER, size)
     try:
         f.set_variation_by_axes([weight])
@@ -113,6 +140,18 @@ def feature_graphic(path):
     w, h = 1024, 500
     img = bg(w, h).convert('RGBA')
     d = ImageDraw.Draw(img)
+    if WAVE2:
+        eb, ls, sub = F2.FG[LANG]
+        x, anc = (w - 60, 'rm') if LANG in F2.RTL else (60, 'lm')
+        d.text((x, 120), eb, font=inter(30, 700), fill=MAPLE, anchor=anc)
+        d.text((x, 205), ls[0], font=fraunces(62, 800), fill=CREAM, anchor=anc)
+        d.text((x, 285), ls[1], font=fraunces(62, 800), fill=CREAM, anchor=anc)
+        d.text((x, 370), sub, font=inter(22, 500), fill=SUB, anchor=anc)
+        px = (60, 240) if LANG in F2.RTL else (610, 790)
+        img.alpha_composite(phone('home', 210), (px[0] if LANG in F2.RTL else 610, 60))
+        img.alpha_composite(phone('quiz', 210), (px[1] if LANG in F2.RTL else 790, 130))
+        img.convert('RGB').save(path)
+        return
     d.text((60, 120), 'PRÉPARATION AU TEST' if fr else 'CANADIAN 2027', font=inter(30, 700), fill=MAPLE, anchor='lm')
     d.text((60, 205), 'Citoyenneté' if fr else 'Citizenship Test', font=fraunces(66, 800), fill=CREAM, anchor='lm')
     d.text((60, 285), 'canadienne 2027' if fr else 'Prep', font=fraunces(58 if fr else 66, 800), fill=CREAM, anchor='lm')
@@ -131,6 +170,8 @@ if __name__ == '__main__':
     for i, spec in enumerate(play[:8], 1):
         frame(1080, 1920, spec, f'{OUT}/play/{i:02d}_{spec[0]}.png')
     for i, spec in enumerate(FRAMES, 1):
+        if WAVE2 and LANG not in ('zh', 'hi', 'ar'):
+            break
         frame(1290, 2796, spec, f'{OUT}/apple/{i:02d}_{spec[0]}.png')
     feature_graphic(f'{OUT}/play/feature_graphic.png')
     print('ok')

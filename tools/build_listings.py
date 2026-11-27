@@ -67,3 +67,21 @@ for code, d in L.items():
         w(i / 'support_url.txt', 'https://roidnet.com')
         w(i / 'privacy_url.txt', 'https://roidnet.com/links/app-privacy.html')
 print('ok')
+# images from store/<code>/ (built by tools/build_frames.py <code>)
+import shutil
+S = R / 'store'
+APPLE = {'zh': 'zh-Hans', 'hi': 'hi', 'ar': 'ar-SA'}
+for code, d in L.items():
+    base = S / code
+    if not (base / 'play').exists():
+        continue
+    img = M / 'android' / d['play'] / 'images'
+    (img / 'phoneScreenshots').mkdir(parents=True, exist_ok=True)
+    for i, f in enumerate(sorted((base / 'play').glob('0*.png')), 1):
+        shutil.copy(f, img / 'phoneScreenshots' / f'{i}.png')
+    shutil.copy(base / 'play' / 'feature_graphic.png', img / 'featureGraphic.png')
+    if code in APPLE:
+        sd = R / 'fastlane' / 'screenshots' / APPLE[code]
+        sd.mkdir(parents=True, exist_ok=True)
+        for f in sorted((base / 'apple').glob('*.png')):
+            shutil.copy(f, sd / f.name)

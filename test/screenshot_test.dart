@@ -17,6 +17,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:canada_citizenship_test/core/theme/app_theme.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -55,6 +56,18 @@ Future<void> _loadFonts() async {
       ),
     );
   await i.load();
+  // Non-Latin captures: load Noto fonts fetched to /tmp/nf (not committed).
+  const noto = ['NotoSansSC', 'NotoSansDevanagari', 'NotoSansGurmukhi', 'NotoSansArabic', 'NotoNastaliqUrdu'];
+  final used = <String>[];
+  for (final n in noto) {
+    final file = File('/tmp/nf/$n.ttf');
+    if (!file.existsSync()) continue;
+    final l = FontLoader(n)
+      ..addFont(Future.value(ByteData.sublistView(file.readAsBytesSync())));
+    await l.load();
+    used.add(n);
+  }
+  AppTheme.fallback = used;
 }
 
 String get _data => _lang == 'fr' ? 'assets/data/fr' : 'assets/data';
