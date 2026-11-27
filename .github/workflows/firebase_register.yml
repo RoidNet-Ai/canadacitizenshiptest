@@ -1,0 +1,21 @@
+name: Register app in Firebase (roidnet-ai)
+
+# Manual only. Registers the Android and iOS apps in the shared Firebase
+# project if missing. No Firestore writes, no release, no store action.
+on:
+  workflow_dispatch:
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Register apps
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: bash .github/scripts/register_firebase_app.sh
+      - name: Verify config can be fetched
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: bash .github/scripts/fetch_google_services.sh
