@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/data/content_repository.dart';
 import '../../core/data/models.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/i18n/tr.dart';
 
 /// A tile map of Canada. Find the named province or territory; each round
 /// then asks for its capital.
@@ -32,9 +33,9 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
     _found = false;
     _wrongTap = null;
     _capitalPick = null;
-    final others = all.where((p) => p != _target).map((p) => p.capital).toList()
+    final others = all.where((p) => p != _target).map(capitalName).toList()
       ..shuffle(_rnd);
-    _capitalOptions = [_target.capital, ...others.take(3)]..shuffle(_rnd);
+    _capitalOptions = [capitalName(_target), ...others.take(3)]..shuffle(_rnd);
   }
 
   @override
@@ -43,17 +44,17 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Province lab'),
+        title: Text(tr('Province lab')),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 16),
-            child: Center(child: Text('Score $_score / $_rounds')),
+            child: Center(child: Text(tr('Score {a} / {b}', {'a': _score, 'b': _rounds}))),
           ),
         ],
       ),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) {
           if (!_ready) {
             _next(c.provinces);
@@ -64,7 +65,7 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
-              Text(_found ? 'What is the capital of ${_target.name}?' : 'Tap ${_target.name}',
+              Text(_found ? tr('What is the capital of {name}?', {'name': provinceName(_target)}) : tr('Tap {name}', {'name': provinceName(_target)}),
                   style: Theme.of(context).textTheme.headlineSmall),
               const SizedBox(height: 16),
               AspectRatio(
@@ -134,12 +135,12 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
                           ? null
                           : () {
                               setState(() => _capitalPick = o);
-                              final ok = o == _target.capital;
+                              final ok = o == capitalName(_target);
                               if (ok) _score++;
                               ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                                   content: Text(ok
-                                      ? 'Correct. Joined in ${_target.year}.'
-                                      : 'It is ${_target.capital}.')));
+                                      ? tr('Correct. Joined in {y}.', {'y': _target.year})
+                                      : tr('It is {c}.', {'c': capitalName(_target)}))));
                               Future.delayed(const Duration(milliseconds: 900), () {
                                 if (mounted) setState(() => _next(c.provinces));
                               });
@@ -148,7 +149,7 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
                     ),
                   ),
               if (_wrongTap != null && !_found)
-                Text('That was ${_wrongTap!.name}. New target above.',
+                Text(tr('That was {name}. New target above.', {'name': provinceName(_wrongTap!)}),
                     style: TextStyle(color: AppColors.maple_(context))),
             ],
           );

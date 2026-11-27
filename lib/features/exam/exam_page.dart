@@ -13,6 +13,7 @@ import '../../core/store/stores.dart';
 import '../../widgets/common.dart';
 import '../../widgets/quiz_parts.dart';
 import '../quiz/results_page.dart';
+import '../../core/i18n/tr.dart';
 
 /// Test-day simulator: 20 questions, 45 minutes, no feedback until the end.
 class ExamPage extends ConsumerStatefulWidget {
@@ -73,7 +74,7 @@ class _ExamPageState extends ConsumerState<ExamPage> {
     ));
     context.pushReplacement('/results',
         extra: SessionOutcome(
-          title: 'Test day',
+          title: tr('Test day'),
           items: items,
           answers: _answers,
           seconds: used,
@@ -85,11 +86,11 @@ class _ExamPageState extends ConsumerState<ExamPage> {
     final leave = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
-        title: const Text('Leave the test?'),
-        content: const Text('Your answers in this attempt will be lost.'),
+        title: Text(tr('Leave the test?')),
+        content: Text(tr('Your answers in this attempt will be lost.')),
         actions: [
-          TextButton(onPressed: () => c.pop(false), child: const Text('Keep going')),
-          TextButton(onPressed: () => c.pop(true), child: const Text('Leave')),
+          TextButton(onPressed: () => c.pop(false), child: Text(tr('Keep going'))),
+          TextButton(onPressed: () => c.pop(true), child: Text(tr('Leave'))),
         ],
       ),
     );
@@ -102,20 +103,20 @@ class _ExamPageState extends ConsumerState<ExamPage> {
     if (items == null) {
       final content = ref.watch(contentProvider);
       return Scaffold(
-        appBar: AppBar(title: const Text('Test day')),
+        appBar: AppBar(title: Text(tr('Test day'))),
         body: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Just like the real thing',
+              Text(tr('Just like the real thing'),
                   style: Theme.of(context).textTheme.headlineMedium),
               const SizedBox(height: 16),
-              for (final line in const [
-                '$examQuestions questions, multiple choice and true or false',
-                '$examMinutes minutes on the clock',
-                '$examPassMark right answers to pass',
-                'Answers show only at the end',
+              for (final line in [
+                tr('{n} questions, multiple choice and true or false', {'n': examQuestions}),
+                tr('{n} minutes on the clock', {'n': examMinutes}),
+                tr('{n} right answers to pass', {'n': examPassMark}),
+                tr('Answers show only at the end'),
               ])
                 Padding(
                   padding: const EdgeInsets.only(bottom: 10),
@@ -129,9 +130,9 @@ class _ExamPageState extends ConsumerState<ExamPage> {
               const Spacer(),
               content.when(
                 data: (c) => FilledButton(
-                    onPressed: () => _start(c), child: const Text('Start test')),
+                    onPressed: () => _start(c), child: Text(tr('Start test'))),
                 loading: () => const Center(child: CircularProgressIndicator()),
-                error: (e, _) => const Text('Could not load questions.'),
+                error: (e, _) => Text(tr('Could not load questions.')),
               ),
             ],
           ),
@@ -148,7 +149,7 @@ class _ExamPageState extends ConsumerState<ExamPage> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text('Question ${_index + 1} of ${items.length}'),
+          title: Text(tr('Question {i} of {n}', {'i': _index + 1, 'n': items.length})),
           leading: IconButton(
               icon: const Icon(Icons.close_rounded), onPressed: _confirmExit),
           actions: [
@@ -190,7 +191,7 @@ class _ExamPageState extends ConsumerState<ExamPage> {
                   Expanded(
                     child: OutlinedButton(
                         onPressed: () => setState(() => _index--),
-                        child: const Text('Back')),
+                        child: Text(tr('Back'))),
                   ),
                 if (_index > 0) const SizedBox(width: 12),
                 Expanded(
@@ -201,7 +202,7 @@ class _ExamPageState extends ConsumerState<ExamPage> {
                         : last
                             ? _finish
                             : () => setState(() => _index++),
-                    child: Text(last ? 'Finish' : 'Next'),
+                    child: Text(last ? tr('Finish') : tr('Next')),
                   ),
                 ),
               ]),

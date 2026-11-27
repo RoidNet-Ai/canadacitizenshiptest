@@ -1,7 +1,10 @@
 import 'dart:convert';
+import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import '../i18n/tr.dart';
 
 import '../engine/leitner.dart';
 
@@ -21,6 +24,7 @@ class Settings {
     this.textScale = 1.0,
     this.testDate,
     this.dailyGoal = 20,
+    this.language = 'system',
   });
 
   final bool onboarded;
@@ -29,6 +33,9 @@ class Settings {
   final DateTime? testDate;
   final int dailyGoal;
 
+  /// 'system', 'en' or 'fr'.
+  final String language;
+
   Settings copyWith({
     bool? onboarded,
     String? themeCode,
@@ -36,6 +43,7 @@ class Settings {
     DateTime? testDate,
     bool clearTestDate = false,
     int? dailyGoal,
+    String? language,
   }) =>
       Settings(
         onboarded: onboarded ?? this.onboarded,
@@ -43,6 +51,7 @@ class Settings {
         textScale: textScale ?? this.textScale,
         testDate: clearTestDate ? null : (testDate ?? this.testDate),
         dailyGoal: dailyGoal ?? this.dailyGoal,
+        language: language ?? this.language,
       );
 }
 
@@ -52,6 +61,7 @@ class SettingsNotifier extends Notifier<Settings> {
   static const _kScale = 'text_scale';
   static const _kTestDate = 'test_date';
   static const _kGoal = 'daily_goal';
+  static const _kLang = 'language';
 
   SharedPreferences get _prefs => ref.read(prefsProvider);
 
@@ -65,6 +75,7 @@ class SettingsNotifier extends Notifier<Settings> {
       textScale: p.getDouble(_kScale) ?? 1.0,
       testDate: date == null ? null : DateTime.tryParse(date),
       dailyGoal: p.getInt(_kGoal) ?? 20,
+      language: p.getString(_kLang) ?? 'system',
     );
   }
 
@@ -93,6 +104,11 @@ class SettingsNotifier extends Notifier<Settings> {
     }
   }
 
+  void setLanguage(String code) {
+    _prefs.setString(_kLang, code);
+    state = state.copyWith(language: code);
+  }
+
   void setDailyGoal(int goal) {
     _prefs.setInt(_kGoal, goal);
     state = state.copyWith(dailyGoal: goal);
@@ -101,6 +117,13 @@ class SettingsNotifier extends Notifier<Settings> {
 
 final settingsProvider =
     NotifierProvider<SettingsNotifier, Settings>(SettingsNotifier.new);
+
+/// The language actually in use: the saved choice, or the device language.
+final languageProvider = Provider<String>((ref) {
+  final saved = ref.watch(settingsProvider.select((s) => s.language));
+  final device = PlatformDispatcher.instance.locale.languageCode;
+  return Lang.resolve(saved, device);
+});
 
 // ---------------------------------------------------------------- progress
 

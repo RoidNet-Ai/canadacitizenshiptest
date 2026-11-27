@@ -1,9 +1,10 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import '../../core/i18n/tr.dart';
 
 /// Bottom navigation shell: Today, Path, Learn, Progress.
 class AppShell extends StatelessWidget {
-  const AppShell({super.key, required this.shell});
+  AppShell({super.key, required this.shell});
 
   final StatefulNavigationShell shell;
 
@@ -14,23 +15,23 @@ class AppShell extends StatelessWidget {
           selectedIndex: shell.currentIndex,
           onDestinationSelected: (i) =>
               shell.goBranch(i, initialLocation: i == shell.currentIndex),
-          destinations: const [
+          destinations: [
             NavigationDestination(
                 icon: Icon(Icons.wb_sunny_outlined),
                 selectedIcon: Icon(Icons.wb_sunny_rounded),
-                label: 'Today'),
+                label: tr('Today')),
             NavigationDestination(
                 icon: Icon(Icons.route_outlined),
                 selectedIcon: Icon(Icons.route_rounded),
-                label: 'Path'),
+                label: tr('Path')),
             NavigationDestination(
                 icon: Icon(Icons.explore_outlined),
                 selectedIcon: Icon(Icons.explore_rounded),
-                label: 'Explore'),
+                label: tr('Explore')),
             NavigationDestination(
                 icon: Icon(Icons.insights_outlined),
                 selectedIcon: Icon(Icons.insights_rounded),
-                label: 'Progress'),
+                label: tr('Progress')),
           ],
         ),
       );

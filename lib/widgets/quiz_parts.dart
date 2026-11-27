@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/data/models.dart';
 import '../core/theme/app_theme.dart';
 import 'common.dart';
+import '../core/i18n/tr.dart';
 
 enum OptionState { idle, selected, correct, wrong, dimmed }
 
@@ -27,7 +28,7 @@ class QuestionHeader extends StatelessWidget {
           if (question.isTrueFalse)
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text('True or false?',
+              child: Text(tr('True or false?'),
                   style: Theme.of(context).textTheme.labelLarge?.copyWith(
                       color: Theme.of(context).colorScheme.onSurfaceVariant)),
             ),
@@ -140,14 +141,14 @@ class ExplanationCard extends StatelessWidget {
               Icon(correct ? Icons.check_circle_rounded : Icons.info_rounded,
                   color: color, size: 20),
               const SizedBox(width: 8),
-              Text(correct ? 'Correct' : 'Not quite',
+              Text(correct ? tr('Correct') : tr('Not quite'),
                   style: text.titleMedium
                       ?.copyWith(color: color, fontWeight: FontWeight.w800)),
             ]),
             if (!correct) ...[
               const SizedBox(height: 8),
               Text.rich(TextSpan(children: [
-                const TextSpan(text: 'Answer: '),
+                TextSpan(text: tr('Answer: ')),
                 TextSpan(
                     text: question.correct,
                     style: const TextStyle(fontWeight: FontWeight.w800)),
@@ -164,8 +165,7 @@ class ExplanationCard extends StatelessWidget {
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
-                      'This fact can change. It matches the study guide as '
-                      'published. Check the official site for updates.',
+                      tr('This fact can change. It matches the study guide as published. Check the official site for updates.'),
                       style: text.bodySmall?.copyWith(
                           color: Theme.of(context).colorScheme.onSurfaceVariant),
                     ),

@@ -7,6 +7,7 @@ import '../../core/engine/session.dart';
 import '../../core/theme/app_theme.dart';
 import '../../widgets/common.dart';
 import '../../widgets/rings.dart';
+import '../../core/i18n/tr.dart';
 
 /// What a finished session hands to the results screen.
 class SessionOutcome {
@@ -49,15 +50,15 @@ class ResultsPage extends StatelessWidget {
       if (o.isRight(i)) c[0]++;
     }
     final headline = !o.isExam
-        ? (o.score == total ? 'Perfect round' : 'Round complete')
+        ? (o.score == total ? tr('Perfect round') : tr('Round complete'))
         : passed
-            ? 'You passed'
-            : 'Not yet';
+            ? tr('You passed')
+            : tr('Not yet');
     final subline = !o.isExam
-        ? 'Every miss goes to your memory box so you see it again soon.'
+        ? tr('Every miss goes to your memory box so you see it again soon.')
         : passed
-            ? 'You scored $examPassMark or more. The real test allows three attempts.'
-            : 'You need $examPassMark of $examQuestions. Review the misses below and try again.';
+            ? tr('You scored {n} or more. The real test allows three attempts.', {'n': examPassMark})
+            : tr('You need {n} of {t}. Review the misses below and try again.', {'n': examPassMark, 't': examQuestions});
     return Scaffold(
       appBar: AppBar(
         title: Text(o.title),
@@ -84,7 +85,7 @@ class ResultsPage extends StatelessWidget {
                       children: [
                         Text('${o.score}',
                             style: Theme.of(context).textTheme.headlineMedium),
-                        Text('of $total',
+                        Text(tr('of {n}', {'n': total}),
                             style: Theme.of(context).textTheme.labelMedium),
                       ],
                     ),
@@ -102,7 +103,7 @@ class ResultsPage extends StatelessWidget {
                                 color: scheme.onSurfaceVariant, height: 1.35)),
                         if (o.seconds != null) ...[
                           const SizedBox(height: 8),
-                          Text('Time ${formatDuration(o.seconds!)}',
+                          Text(tr('Time {t}', {'t': formatDuration(o.seconds!)}),
                               style: Theme.of(context).textTheme.labelLarge),
                         ],
                       ],
@@ -112,7 +113,7 @@ class ResultsPage extends StatelessWidget {
               ),
             ),
           ),
-          const SectionTitle('By chapter'),
+          SectionTitle(tr('By chapter')),
           for (final e in byChapter.entries)
             Padding(
               padding: const EdgeInsets.only(bottom: 10),
@@ -146,7 +147,7 @@ class ResultsPage extends StatelessWidget {
               ),
             ),
           if (wrong.isNotEmpty) ...[
-            SectionTitle('Review ${wrong.length} to learn'),
+            SectionTitle(tr('Review {n} to learn', {'n': wrong.length})),
             for (final i in wrong)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
@@ -163,9 +164,9 @@ class ResultsPage extends StatelessWidget {
                                 ?.copyWith(fontWeight: FontWeight.w700)),
                         const SizedBox(height: 8),
                         if (o.answers[i] != null)
-                          Text('You chose: ${o.items[i].options[o.answers[i]!]}',
+                          Text(tr('You chose: {a}', {'a': o.items[i].options[o.answers[i]!]}),
                               style: TextStyle(color: AppColors.maple_(context))),
-                        Text('Correct: ${o.items[i].question.correct}',
+                        Text(tr('Correct: {a}', {'a': o.items[i].question.correct}),
                             style: TextStyle(
                                 color: AppColors.success(context),
                                 fontWeight: FontWeight.w700)),
@@ -179,7 +180,7 @@ class ResultsPage extends StatelessWidget {
           ],
           const SizedBox(height: 16),
           FilledButton(
-              onPressed: () => context.go('/'), child: const Text('Back to home')),
+              onPressed: () => context.go('/'), child: Text(tr('Back to home'))),
         ],
       ),
     );

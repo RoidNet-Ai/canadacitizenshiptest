@@ -1,12 +1,17 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../i18n/tr.dart';
+
 /// One chapter of the official study guide, in guide order.
 class Chapter {
-  const Chapter(this.id, this.title, this.blurb, this.icon, this.examWeight);
+  const Chapter(this.id, this._title, this._blurb, this.icon, this.examWeight);
 
   final String id;
-  final String title;
-  final String blurb;
+  final String _title;
+  final String _blurb;
+
+  String get title => tr(_title);
+  String get blurb => tr(_blurb);
   final IconData icon;
 
   /// Relative share of questions drawn for a simulated test.

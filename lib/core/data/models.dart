@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:math';
 
+import '../i18n/tr.dart';
+
 /// A practice question written for this app from facts in the public guide.
 class Question {
   const Question({
@@ -156,3 +158,26 @@ class Content {
   List<Fact> factsIn(String chapter) =>
       facts.where((f) => f.chapter == chapter).toList();
 }
+
+/// Display names in the active language. The English name stays the id.
+const _frProvinces = {
+  'Yukon': 'Yukon',
+  'Northwest Territories': 'Territoires du Nord-Ouest',
+  'Nunavut': 'Nunavut',
+  'British Columbia': 'Colombie-Britannique',
+  'Alberta': 'Alberta',
+  'Saskatchewan': 'Saskatchewan',
+  'Manitoba': 'Manitoba',
+  'Ontario': 'Ontario',
+  'Quebec': 'Québec',
+  'Newfoundland and Labrador': 'Terre-Neuve-et-Labrador',
+  'New Brunswick': 'Nouveau-Brunswick',
+  'Prince Edward Island': 'Île-du-Prince-Édouard',
+  'Nova Scotia': 'Nouvelle-Écosse',
+};
+
+String provinceName(Province p) =>
+    Lang.isFr ? (_frProvinces[p.name] ?? p.name) : p.name;
+
+String capitalName(Province p) =>
+    Lang.isFr && p.capital == 'Québec City' ? 'Québec' : p.capital;

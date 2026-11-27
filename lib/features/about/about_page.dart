@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/config/app_config.dart';
 import '../../widgets/common.dart';
+import '../../core/i18n/tr.dart';
 
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
@@ -17,7 +18,7 @@ class AboutPage extends StatelessWidget {
           onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
         );
     return Scaffold(
-      appBar: AppBar(title: const Text('About and sources')),
+      appBar: AppBar(title: Text(tr('About and sources'))),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
         children: [
@@ -25,30 +26,22 @@ class AboutPage extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(18),
               child: Text(
-                'This app is an independent study aid. It is not affiliated '
-                'with, endorsed by or connected to the Government of Canada or '
-                'Immigration, Refugees and Citizenship Canada (IRCC). It does '
-                'not provide legal or immigration advice.\n\n'
-                'All questions are original and written from facts in the '
-                'public study guide, Discover Canada. The official guide and '
-                'test rules are the final authority.',
+                tr('This app is an independent study aid. It is not affiliated with, endorsed by or connected to the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). It does not provide legal or immigration advice.\n\nAll questions are original and written from facts in the public study guide, Discover Canada. The official guide and test rules are the final authority.'),
                 style: TextStyle(height: 1.45),
               ),
             ),
           ),
-          const SectionTitle('Time-sensitive facts'),
-          const Text(
-            'Some facts change, such as the number of electoral districts, '
-            'office holders and fees. Items marked as time-sensitive match '
-            'the guide as published. Always check the official pages.',
+          SectionTitle(tr('Time-sensitive facts')),
+          Text(
+            tr('Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.'),
             style: TextStyle(height: 1.45),
           ),
-          const SectionTitle('Official sources'),
-          link('Discover Canada study guide', AppConfig.studyGuideUrl),
-          link('About the citizenship test', AppConfig.testInfoUrl),
-          link('Oath of Citizenship', AppConfig.oathUrl),
-          link('Elections Canada', AppConfig.electionsUrl),
-          const SectionTitle('Version'),
+          SectionTitle(tr('Official sources')),
+          link(tr('Discover Canada study guide'), AppConfig.studyGuideUrl),
+          link(tr('About the citizenship test'), AppConfig.testInfoUrl),
+          link(tr('Oath of Citizenship'), AppConfig.oathUrl),
+          link(tr('Elections Canada'), AppConfig.electionsUrl),
+          SectionTitle(tr('Version')),
           FutureBuilder<PackageInfo>(
             future: PackageInfo.fromPlatform(),
             builder: (c, s) => Text(s.hasData

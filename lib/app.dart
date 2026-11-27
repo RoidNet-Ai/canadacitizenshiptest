@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'core/config/app_config.dart';
+import 'core/i18n/tr.dart';
 import 'core/store/stores.dart';
 import 'core/theme/app_theme.dart';
 import 'features/about/about_page.dart';
@@ -43,7 +44,7 @@ GoRouter buildRouter(bool Function() onboarded) => GoRouter(
               GoRoute(path: '/explore', builder: (c, s) => const ExplorePage()),
             ]),
             StatefulShellBranch(routes: [
-              GoRoute(path: '/progress', builder: (c, s) => const StatsPage()),
+              GoRoute(path: '/progress', builder: (c, s) => StatsPage()),
             ]),
           ],
         ),
@@ -56,13 +57,13 @@ GoRouter buildRouter(bool Function() onboarded) => GoRouter(
         GoRoute(
             path: '/results',
             builder: (c, s) => ResultsPage(outcome: s.extra! as SessionOutcome)),
-        GoRoute(path: '/exam', builder: (c, s) => const ExamPage()),
-        GoRoute(path: '/maplab', builder: (c, s) => const MapLabPage()),
-        GoRoute(path: '/timeline', builder: (c, s) => const TimelinePage()),
-        GoRoute(path: '/oath', builder: (c, s) => const OathPage()),
-        GoRoute(path: '/cards', builder: (c, s) => const CardsPage()),
-        GoRoute(path: '/settings', builder: (c, s) => const SettingsPage()),
-        GoRoute(path: '/about', builder: (c, s) => const AboutPage()),
+        GoRoute(path: '/exam', builder: (c, s) => ExamPage()),
+        GoRoute(path: '/maplab', builder: (c, s) => MapLabPage()),
+        GoRoute(path: '/timeline', builder: (c, s) => TimelinePage()),
+        GoRoute(path: '/oath', builder: (c, s) => OathPage()),
+        GoRoute(path: '/cards', builder: (c, s) => CardsPage()),
+        GoRoute(path: '/settings', builder: (c, s) => SettingsPage()),
+        GoRoute(path: '/about', builder: (c, s) => AboutPage()),
       ],
     );
 
@@ -80,10 +81,14 @@ class _AppState extends ConsumerState<App> {
   @override
   Widget build(BuildContext context) {
     final s = ref.watch(settingsProvider);
+    // Set before any child builds so every tr() call sees the right language.
+    Lang.code = ref.watch(languageProvider);
     ref.listen(settingsProvider.select((x) => x.onboarded),
         (_, _) => _router.refresh());
     return MaterialApp.router(
       title: AppConfig.appName,
+      locale: Locale(Lang.code),
+      supportedLocales: const [Locale('en'), Locale('fr')],
       debugShowCheckedModeBanner: false,
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),

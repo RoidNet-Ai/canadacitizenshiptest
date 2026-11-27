@@ -9,6 +9,7 @@ import '../../core/engine/readiness.dart';
 import '../../core/store/stores.dart';
 import '../../core/theme/app_theme.dart';
 import '../../widgets/common.dart';
+import '../../core/i18n/tr.dart';
 
 class StatsPage extends ConsumerWidget {
   const StatsPage({super.key});
@@ -33,25 +34,25 @@ class StatsPage extends ConsumerWidget {
           ),
         );
     return Scaffold(
-      appBar: AppBar(title: const Text('Progress'), actions: [
+      appBar: AppBar(title: Text(tr('Progress')), actions: [
         IconButton(
             icon: const Icon(Icons.settings_outlined),
             onPressed: () => context.push('/settings')),
       ]),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) => ListView(
           padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
           children: [
             Row(children: [
-              stat('${p.totalAnswered}', 'answered'),
+              stat('${p.totalAnswered}', tr('answered')),
               const SizedBox(width: 10),
-              stat(p.totalAnswered == 0 ? '-' : '${(right * 100 / p.stats.values.fold(0, (a, s) => a + s.seen)).round()}%', 'accuracy'),
+              stat(p.totalAnswered == 0 ? '-' : '${(right * 100 / p.stats.values.fold(0, (a, s) => a + s.seen)).round()}%', tr('accuracy')),
               const SizedBox(width: 10),
-              stat('${p.streak(today)}', 'day streak'),
+              stat('${p.streak(today)}', tr('day streak')),
             ]),
-            const SectionTitle('Mastery by chapter'),
+            SectionTitle(tr('Mastery by chapter')),
             for (final ch in chapters)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
@@ -74,9 +75,9 @@ class StatsPage extends ConsumerWidget {
                   ),
                 ]),
               ),
-            const SectionTitle('Test day history'),
+            SectionTitle(tr('Test day history')),
             if (p.exams.isEmpty)
-              const Text('No simulated tests yet.')
+              Text(tr('No simulated tests yet.'))
             else
               for (final e in p.exams.reversed.take(10))
                 ListTile(

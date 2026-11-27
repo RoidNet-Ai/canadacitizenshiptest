@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/data/content_repository.dart';
 import '../../core/data/models.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/i18n/tr.dart';
 
 class TimelinePage extends ConsumerStatefulWidget {
   const TimelinePage({super.key});
@@ -33,19 +34,19 @@ class _TimelinePageState extends ConsumerState<TimelinePage> {
     final content = ref.watch(contentProvider);
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Timeline')),
+      appBar: AppBar(title: Text(tr('Timeline'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) {
           final events = [...c.timeline]..sort((a, b) => a.year.compareTo(b.year));
           return Column(children: [
             Padding(
-              padding: const EdgeInsets.all(16),
+              padding: EdgeInsets.all(16),
               child: SegmentedButton<bool>(
-                segments: const [
-                  ButtonSegment(value: false, label: Text('Browse')),
-                  ButtonSegment(value: true, label: Text('Order game')),
+                segments: [
+                  ButtonSegment(value: false, label: Text(tr('Browse'))),
+                  ButtonSegment(value: true, label: Text(tr('Order game'))),
                 ],
                 selected: {_game},
                 onSelectionChanged: (s) => setState(() {
@@ -59,7 +60,7 @@ class _TimelinePageState extends ConsumerState<TimelinePage> {
                   ? ListView(
                       padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
                       children: [
-                        Text('Tap the events from earliest to latest.',
+                        Text(tr('Tap the events from earliest to latest.'),
                             style: Theme.of(context).textTheme.titleMedium),
                         const SizedBox(height: 12),
                         for (final e in _round)
@@ -89,7 +90,7 @@ class _TimelinePageState extends ConsumerState<TimelinePage> {
                           Builder(builder: (_) {
                             final ok = [for (var i = 1; i < _picked.length; i++) _picked[i].year >= _picked[i - 1].year]
                                 .every((x) => x);
-                            return Text(ok ? 'Correct order.' : 'Not quite. Years are shown above.',
+                            return Text(ok ? tr('Correct order.') : tr('Not quite. Years are shown above.'),
                                 style: TextStyle(
                                     fontWeight: FontWeight.w800,
                                     color: ok ? AppColors.success(context) : AppColors.maple_(context)));
@@ -97,7 +98,7 @@ class _TimelinePageState extends ConsumerState<TimelinePage> {
                           const SizedBox(height: 12),
                           FilledButton(
                               onPressed: () => setState(() => _newRound(c.timeline)),
-                              child: const Text('Next round')),
+                              child: Text(tr('Next round'))),
                         ],
                       ],
                     )

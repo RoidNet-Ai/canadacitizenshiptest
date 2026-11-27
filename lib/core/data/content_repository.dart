@@ -1,14 +1,17 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../store/stores.dart';
 import 'models.dart';
 
 /// Loads the bundled study content once.
 final contentProvider = FutureProvider<Content>((ref) async {
+  final lang = ref.watch(languageProvider);
+  final dir = lang == 'fr' ? 'assets/data/fr' : 'assets/data';
   final texts = await Future.wait([
-    rootBundle.loadString('assets/data/questions.json'),
-    rootBundle.loadString('assets/data/facts.json'),
-    rootBundle.loadString('assets/data/timeline.json'),
+    rootBundle.loadString('$dir/questions.json'),
+    rootBundle.loadString('$dir/facts.json'),
+    rootBundle.loadString('$dir/timeline.json'),
     rootBundle.loadString('assets/data/provinces.json'),
   ]);
   return Content.parse(

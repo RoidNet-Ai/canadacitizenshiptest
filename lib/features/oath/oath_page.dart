@@ -3,15 +3,10 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/config/app_config.dart';
 import '../../widgets/common.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../../core/i18n/tr.dart';
 
 /// Wording of the Oath of Citizenship as published by IRCC.
-const oathText =
-    'I swear (or affirm) that I will be faithful and bear true allegiance to '
-    'His Majesty King Charles the Third, King of Canada, His Heirs and '
-    'Successors, and that I will faithfully observe the laws of Canada '
-    'including the Constitution, which recognizes and affirms the Aboriginal '
-    'and treaty rights of First Nations, Inuit and Métis peoples, and fulfil '
-    'my duties as a Canadian citizen.';
+String oathText() => tr('I swear (or affirm) that I will be faithful and bear true allegiance to His Majesty King Charles the Third, King of Canada, His Heirs and Successors, and that I will faithfully observe the laws of Canada including the Constitution, which recognizes and affirms the Aboriginal and treaty rights of First Nations, Inuit and Métis peoples, and fulfil my duties as a Canadian citizen.');
 
 class OathPage extends StatefulWidget {
   const OathPage({super.key});
@@ -25,7 +20,7 @@ class _OathPageState extends State<OathPage> {
 
   @override
   Widget build(BuildContext context) {
-    final words = oathText.split(' ');
+    final words = oathText().split(' ');
     final scheme = Theme.of(context).colorScheme;
     final spans = <InlineSpan>[];
     for (var i = 0; i < words.length; i++) {
@@ -37,18 +32,18 @@ class _OathPageState extends State<OathPage> {
       ));
     }
     return Scaffold(
-      appBar: AppBar(title: const Text('Oath practice')),
+      appBar: AppBar(title: Text(tr('Oath practice'))),
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          const SectionTitle('Hide words'),
+          SectionTitle(tr('Hide words')),
           Slider(
             value: _hide,
             divisions: 10,
             label: '${(_hide * 100).round()}%',
             onChanged: (v) => setState(() => _hide = v),
           ),
-          Text('Say it aloud, then slide to hide more words. At 100% you recite it from memory.',
+          Text(tr('Say it aloud, then slide to hide more words. At 100% you recite it from memory.'),
               style: Theme.of(context).textTheme.bodyMedium),
           Card(
             child: Padding(
@@ -64,7 +59,7 @@ class _OathPageState extends State<OathPage> {
           OutlinedButton(
             onPressed: () => launchUrl(Uri.parse(AppConfig.oathUrl),
                 mode: LaunchMode.externalApplication),
-            child: const Text('Check the official wording'),
+            child: Text(tr('Check the official wording')),
           ),
         ],
       ),

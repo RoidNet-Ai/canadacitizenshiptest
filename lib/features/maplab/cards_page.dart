@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/data/chapters.dart';
 import '../../core/data/content_repository.dart';
 import '../../widgets/common.dart';
+import '../../core/i18n/tr.dart';
 
 class CardsPage extends ConsumerStatefulWidget {
   const CardsPage({super.key});
@@ -20,10 +21,10 @@ class _CardsPageState extends ConsumerState<CardsPage> {
   Widget build(BuildContext context) {
     final content = ref.watch(contentProvider);
     return Scaffold(
-      appBar: AppBar(title: const Text('Flashcards')),
+      appBar: AppBar(title: Text(tr('Flashcards'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) {
           final f = c.facts[_i % c.facts.length];
           return Padding(
@@ -47,7 +48,7 @@ class _CardsPageState extends ConsumerState<CardsPage> {
                                     ? Theme.of(context).textTheme.titleMedium?.copyWith(height: 1.4)
                                     : Theme.of(context).textTheme.headlineSmall),
                             const SizedBox(height: 20),
-                            Text(_flipped ? '' : 'Tap to flip',
+                            Text(_flipped ? '' : tr('Tap to flip'),
                                 style: Theme.of(context).textTheme.labelMedium),
                           ],
                         ),
@@ -64,7 +65,7 @@ class _CardsPageState extends ConsumerState<CardsPage> {
                             _i = (_i - 1) % c.facts.length;
                             _flipped = false;
                           }),
-                      child: const Text('Previous')),
+                      child: Text(tr('Previous'))),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -73,7 +74,7 @@ class _CardsPageState extends ConsumerState<CardsPage> {
                             _i = (_i + 1) % c.facts.length;
                             _flipped = false;
                           }),
-                      child: const Text('Next')),
+                      child: Text(tr('Next'))),
                 ),
               ]),
               const SizedBox(height: 8),

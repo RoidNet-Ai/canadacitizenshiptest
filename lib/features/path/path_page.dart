@@ -11,6 +11,7 @@ import '../../core/store/stores.dart';
 import '../../core/theme/app_theme.dart';
 import '../../widgets/rings.dart';
 import '../quiz/quiz_page.dart';
+import '../../core/i18n/tr.dart';
 
 /// The journey: eleven chapter stops along a winding trail.
 class PathPage extends ConsumerWidget {
@@ -22,10 +23,10 @@ class PathPage extends ConsumerWidget {
     final stats = ref.watch(progressProvider).stats;
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Your path')),
+      appBar: AppBar(title: Text(tr('Your path'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) => ListView.builder(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
           itemCount: chapters.length,
@@ -96,7 +97,7 @@ class ChapterPage extends ConsumerWidget {
       appBar: AppBar(title: Text(ch.title)),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) {
           final facts = c.factsIn(chapterId);
           return ListView(
@@ -111,7 +112,7 @@ class ChapterPage extends ConsumerWidget {
                         questions: (c.inChapter(chapterId)..shuffle(Random()))
                             .take(10)
                             .toList())),
-                child: const Text('Practice 10 questions'),
+                child: Text(tr('Practice 10 questions')),
               ),
               const SizedBox(height: 16),
               for (final f in facts)

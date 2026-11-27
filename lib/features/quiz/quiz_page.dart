@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import '../../core/i18n/tr.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/models.dart';
@@ -131,7 +132,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
               padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
               child: FilledButton(
                 onPressed: picked == null ? null : _next,
-                child: Text(last ? 'See results' : 'Next'),
+                child: Text(last ? tr('See results') : tr('Next')),
               ),
             ),
           ],

@@ -14,6 +14,7 @@ import '../../widgets/common.dart';
 import '../../widgets/leaf_mark.dart';
 import '../../widgets/rings.dart';
 import '../quiz/quiz_page.dart';
+import '../../core/i18n/tr.dart';
 
 class HomePage extends ConsumerWidget {
   const HomePage({super.key});
@@ -32,11 +33,11 @@ class HomePage extends ConsumerWidget {
         title: Row(children: [
           LeafMark(size: 22, color: AppColors.maple_(context)),
           const SizedBox(width: 8),
-          const Text('Citizen Prep'),
+          Text(tr('Citizen Prep')),
         ]),
         actions: [
           IconButton(
-            tooltip: 'Settings',
+            tooltip: tr('Settings'),
             icon: const Icon(Icons.settings_outlined),
             onPressed: () => context.push('/settings'),
           ),
@@ -44,7 +45,7 @@ class HomePage extends ConsumerWidget {
       ),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => const Center(child: Text('Could not load content.')),
+        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
         data: (c) {
           final builder = SessionBuilder(c, progress.stats, today);
           final dueCount = builder.due().length;
@@ -68,7 +69,7 @@ class HomePage extends ConsumerWidget {
                       color: AppColors.gold(context),
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
                         Text('$done', style: text.headlineSmall),
-                        Text('of $goal', style: text.labelSmall),
+                        Text(tr('of {n}', {'n': goal}), style: text.labelSmall),
                       ]),
                     ),
                     const SizedBox(width: 18),
@@ -76,19 +77,19 @@ class HomePage extends ConsumerWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(done >= goal ? 'Goal reached' : 'Today\'s goal',
+                          Text(done >= goal ? tr('Goal reached') : tr('Today\'s goal'),
                               style: text.titleLarge),
                           const SizedBox(height: 4),
                           Row(children: [
                             Icon(Icons.local_fire_department_rounded,
                                 size: 18, color: AppColors.gold(context)),
                             const SizedBox(width: 4),
-                            Text('${progress.streak(today)} day streak',
+                            Text(tr('{n} day streak', {'n': progress.streak(today)}),
                                 style: text.labelLarge),
                           ]),
                           if (daysLeft != null && daysLeft >= 0) ...[
                             const SizedBox(height: 4),
-                            Text(daysLeft == 0 ? 'Test day is today' : '$daysLeft days to your test',
+                            Text(daysLeft == 0 ? tr('Test day is today') : tr('{n} days to your test', {'n': daysLeft}),
                                 style: text.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)),
                           ],
                         ],
@@ -100,13 +101,13 @@ class HomePage extends ConsumerWidget {
               const SizedBox(height: 14),
               FilledButton.icon(
                 icon: const Icon(Icons.play_arrow_rounded),
-                label: Text(dueCount > 0 ? 'Start today\'s session ($dueCount to review)' : 'Start today\'s session'),
+                label: Text(dueCount > 0 ? tr('Start today\'s session ({n} to review)', {'n': dueCount}) : tr('Start today\'s session')),
                 onPressed: () => context.push('/quiz',
                     extra: QuizConfig(
-                        title: 'Today',
+                        title: tr('Today'),
                         questions: builder.daily(Random(), count: 10))),
               ),
-              const SectionTitle('Readiness'),
+              SectionTitle(tr('Readiness')),
               Card(
                 child: Padding(
                   padding: const EdgeInsets.all(20),
@@ -123,40 +124,40 @@ class HomePage extends ConsumerWidget {
                                 style: text.headlineMedium),
                           ),
                           const SizedBox(height: 8),
-                          Text('Estimated chance of passing a 20 question test today.',
+                          Text(tr('Estimated chance of passing a 20 question test today.'),
                               textAlign: TextAlign.center,
                               style: text.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)),
                         ])
                       : Text(
-                          'Answer ${readinessMinAnswers - answered} more questions to unlock your readiness estimate.',
+                          tr('Answer {n} more questions to unlock your readiness estimate.', {'n': readinessMinAnswers - answered}),
                           style: text.bodyLarge),
                 ),
               ),
-              const SectionTitle('Study'),
+              SectionTitle(tr('Study')),
               ActionTile(
                 icon: Icons.inventory_2_rounded,
-                title: 'Memory box',
-                subtitle: dueCount == 0 ? 'Nothing due right now' : '$dueCount questions due',
+                title: tr('Memory box'),
+                subtitle: dueCount == 0 ? tr('Nothing due right now') : tr('{n} questions due', {'n': dueCount}),
                 onTap: () => context.push('/quiz',
                     extra: QuizConfig(
-                        title: 'Memory box',
+                        title: tr('Memory box'),
                         questions: (builder.due()..shuffle()).take(15).toList())),
               ),
               const SizedBox(height: 10),
               ActionTile(
                 icon: Icons.timer_rounded,
-                title: 'Test day',
-                subtitle: '20 questions, 45 minutes, pass at 15',
+                title: tr('Test day'),
+                subtitle: tr('20 questions, 45 minutes, pass at 15'),
                 onTap: () => context.push('/exam'),
               ),
               const SizedBox(height: 10),
               ActionTile(
                 icon: Icons.priority_high_rounded,
-                title: 'Weak spots',
-                subtitle: '${builder.weak().length} questions to firm up',
+                title: tr('Weak spots'),
+                subtitle: tr('{n} questions to firm up', {'n': builder.weak().length}),
                 onTap: () => context.push('/quiz',
                     extra: QuizConfig(
-                        title: 'Weak spots',
+                        title: tr('Weak spots'),
                         questions: (builder.weak()..shuffle()).take(15).toList())),
               ),
             ],
