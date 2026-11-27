@@ -89,6 +89,7 @@ class _AppState extends ConsumerState<App> {
       title: AppConfig.appName,
       locale: Locale(Lang.code),
       supportedLocales: const [Locale('en'), Locale('fr')],
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),

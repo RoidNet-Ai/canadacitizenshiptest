@@ -4,7 +4,7 @@ import '../../core/i18n/tr.dart';
 
 /// Bottom navigation shell: Today, Path, Learn, Progress.
 class AppShell extends StatelessWidget {
-  AppShell({super.key, required this.shell});
+  const AppShell({super.key, required this.shell});
 
   final StatefulNavigationShell shell;
 

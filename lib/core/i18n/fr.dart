@@ -1,3 +1,4 @@
+// ignore_for_file: prefer_single_quotes
 /// French UI strings, keyed by the English source text.
 const Map<String, String> frStrings = {
   "True or false?": "Vrai ou faux?",

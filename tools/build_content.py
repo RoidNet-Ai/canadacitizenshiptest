@@ -31,10 +31,49 @@ PROVINCES = [
 ]
 
 
-def rows(name):
-    for n, line in enumerate((ROOT / 'content' / name).read_text().splitlines(), 1):
+LANG = ['en']  # set by main(); 'fr' reads tools/content/fr/ with the same row layout
+
+
+def _read(path):
+    for n, line in enumerate(path.read_text().splitlines(), 1):
         if line.strip() and not line.startswith('#'):
-            yield n, name, [p.strip() for p in line.split('|')]
+            yield n, [p.strip() for p in line.split('|')]
+
+
+def rows(name):
+    en = list(_read(ROOT / 'content' / name))
+    if LANG[0] == 'en':
+        for n, f in en:
+            yield n, name, f
+        return
+    path = ROOT / 'content' / 'fr' / name
+    if not path.exists():
+        COVERAGE['missing'].append(name)
+        for n, f in en:
+            yield n, name, f
+        return
+    fr = list(_read(path))
+    if len(fr) != len(en):
+        fail(name, 0, f'French has {len(fr)} rows, English has {len(en)}')
+    for (n, e), (_, f) in zip(en, fr):
+        if len(e) != len(f):
+            fail(name, n, f'field count differs ({len(f)} vs {len(e)})')
+        if name.startswith('questions_'):
+            if e[:3] != f[:3]:
+                fail(name, n, 'type/chapter/level must match English')
+            if e[0] == 'tf' and e[4] != f[4]:
+                fail(name, n, 'T/F key must match English')
+            if e[0] == 'mc' and e[-1].endswith('~') != f[-1].endswith('~'):
+                fail(name, n, 'time-sensitive ~ marker must match English')
+        elif name == 'timeline.txt' and (e[0] != f[0] or e[3] != f[3]):
+            fail(name, n, 'year/chapter must match English')
+        elif name == 'facts.txt' and e[0] != f[0]:
+            fail(name, n, 'chapter must match English')
+        COVERAGE['translated'] += 1
+        yield n, name, f
+
+
+COVERAGE = {'missing': [], 'translated': 0}
 
 
 def fail(name, n, msg):
@@ -89,14 +128,22 @@ def provinces():
 
 
 def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    data = {'questions': questions(), 'facts': facts(),
-            'timeline': timeline(), 'provinces': provinces()}
-    for key, value in data.items():
-        (OUT / f'{key}.json').write_text(
-            json.dumps(value, ensure_ascii=False, separators=(',', ':')))
-    per = {c: sum(q['c'] == c for q in data['questions']) for c in CHAPTERS}
-    print(len(data['questions']), 'questions', per)
+    for lang, out in (('en', OUT), ('fr', OUT / 'fr')):
+        LANG[0] = lang
+        COVERAGE.update(missing=[], translated=0)
+        out.mkdir(parents=True, exist_ok=True)
+        data = {'questions': questions(), 'facts': facts(),
+                'timeline': timeline()}
+        if lang == 'en':
+            data['provinces'] = provinces()
+        for key, value in data.items():
+            (out / f'{key}.json').write_text(
+                json.dumps(value, ensure_ascii=False, separators=(',', ':')))
+        per = {c: sum(q['c'] == c for q in data['questions']) for c in CHAPTERS}
+        print(lang, len(data['questions']), 'questions', per)
+        if lang == 'fr':
+            print('fr rows translated:', COVERAGE['translated'],
+                  'English fallback files:', COVERAGE['missing'])
 
 
 if __name__ == '__main__':

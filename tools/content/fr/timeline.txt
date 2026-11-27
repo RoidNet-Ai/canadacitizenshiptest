@@ -1,0 +1,28 @@
+# year | label | detail | chapter
+1000|Les Vikings arrivent à Terre-Neuve|Les vestiges de l'Anse aux Meadows sont inscrits au patrimoine mondial.|history
+1497|John Cabot cartographie la côte atlantique|Le premier Européen à dresser une carte de la côte est du Canada.|history
+1534|Premier voyage de Jacques Cartier|Il prend possession du territoire au nom de la France et note le mot kanata, « village ».|history
+1604|Première colonie au nord de la Floride|De Monts et Champlain s'installent à l'île Sainte-Croix, puis à Port-Royal.|history
+1608|Champlain fonde Québec|Une habitation fortifiée est bâtie là où se trouve aujourd'hui la ville de Québec.|history
+1670|Charte de la Compagnie de la Baie d'Hudson|Le roi Charles II accorde des droits exclusifs de traite.|history
+1759|Plaines d'Abraham|La Grande-Bretagne bat la France à Québec.|history
+1774|Acte de Québec|La liberté de religion est accordée aux catholiques et le droit civil français est rétabli.|history
+1791|Acte constitutionnel|La province de Québec est divisée en Haut-Canada et Bas-Canada.|history
+1812|Début de la guerre de 1812|Le Canada se défend contre l'invasion américaine.|history
+1837|Rébellions dans les Canadas|Les rébellions armées près de Montréal et de Toronto sont écrasées.|history
+1849|Gouvernement responsable|La Fontaine dirige le premier gouvernement responsable des Canadas.|history
+1867|Confédération|L'Ontario, le Québec, la Nouvelle-Écosse et le Nouveau-Brunswick forment le Dominion le 1er juillet.|history
+1870|Le Manitoba se joint au Canada|Créé après la résistance de la rivière Rouge.|history
+1873|Fondation de la PCN-O|La Police à cheval du Nord-Ouest, ancêtre de la GRC.|history
+1885|Achèvement du chemin de fer Canadien Pacifique|Le dernier crampon est enfoncé le 7 novembre.|history
+1905|L'Alberta et la Saskatchewan se joignent au Canada|Les deux provinces sont créées à partir des Territoires du Nord-Ouest.|history
+1917|Crête de Vimy|Les Canadiens remportent la bataille le 9 avril.|history
+1918|Fin de la Première Guerre mondiale|L'armistice est signé le 11 novembre.|history
+1921|Élection d'Agnes Macphail|La première femme députée au Parlement.|history
+1944|Jour J|Les Canadiens prennent la plage Juno le 6 juin.|history
+1949|Terre-Neuve se joint au Canada|Elle devient la dixième province.|history
+1965|Le nouveau drapeau est hissé|Le drapeau à la feuille d'érable remplace le Red Ensign.|symbols
+1969|Loi sur les langues officielles|Services en anglais et en français dans les institutions fédérales.|modern
+1980|Le Ô Canada devient l'hymne national|C'est aussi l'année du Marathon de l'espoir de Terry Fox.|symbols
+1982|Charte canadienne des droits et libertés|La Constitution est modifiée et la Charte y est enchâssée.|rights
+1999|Création du Nunavut|Détaché des Territoires du Nord-Ouest.|history

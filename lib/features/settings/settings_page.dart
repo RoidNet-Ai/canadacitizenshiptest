@@ -11,7 +11,7 @@ import '../../widgets/common.dart';
 import '../../core/i18n/tr.dart';
 
 class SettingsPage extends ConsumerWidget {
-  SettingsPage({super.key});
+  const SettingsPage({super.key});
 
   Future<void> _open(String url) =>
       launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);

@@ -1,0 +1,44 @@
+# chapter | title | body (original summary of facts)
+apply|Le test en un coup d'œil|20 questions à choix multiples ou vrai ou faux. 45 minutes. Il faut 15 bonnes réponses pour réussir. Jusqu'à trois tentatives. En anglais ou en français.
+apply|Après la réussite|Vous recevez un avis de convocation indiquant la date, l'heure et le lieu de votre cérémonie. À la cérémonie, vous prêtez le serment, signez le formulaire de serment et recevez votre certificat.
+apply|Qui passe le test|Les demandeurs de 18 à 54 ans doivent démontrer une connaissance suffisante de l'anglais ou du français. Les demandeurs de 55 ans et plus ne passent pas le test.
+apply|Le serment en bref|Vous promettez d'être fidèle au souverain, d'observer les lois du Canada, y compris la Constitution, et de remplir vos obligations de citoyen.
+rights|D'où viennent les droits|Du Parlement et des législatures, de la common law anglaise, du droit civil français et de la constitution non écrite héritée de la Grande-Bretagne. La Charte a été enchâssée en 1982.
+rights|Libertés fondamentales|Conscience et religion. Pensée, croyance, opinion et expression, y compris la liberté de la presse. Réunion pacifique. Association.
+rights|Responsabilités|Respecter la loi. Assumer la responsabilité de soi-même et de sa famille. Faire partie d'un jury quand on est appelé. Voter. Aider les autres. Protéger le patrimoine et l'environnement.
+rights|Défendre le Canada|Aucun service militaire obligatoire. On peut servir dans les forces régulières, la réserve, la Garde côtière, la police ou les services d'incendie et d'urgence. Les jeunes peuvent se joindre aux cadets.
+who|Peuples fondateurs|Autochtones, Français et Britanniques. Les peuples autochtones comprennent les Premières Nations, les Inuits et les Métis.
+who|Inuits et Métis|Inuit signifie « le peuple »; les Inuits vivent dans tout l'Arctique. Les Métis sont un peuple distinct d'ascendance mixte autochtone et européenne et parlent le michif.
+who|Anglais et français|Les deux langues sont officielles. Le Nouveau-Brunswick est la seule province officiellement bilingue. Les Acadiens ont été déportés lors du Grand Dérangement, de 1755 à 1763.
+who|Diversité|La plupart des Canadiens sont nés au Canada. Depuis les années 1970, la plupart des immigrants viennent d'Asie. On s'attend à ce que les nouveaux arrivants adhèrent aux principes démocratiques et à la primauté du droit.
+history|Nouvelle-France|Les trois voyages de Cartier (1534 à 1542). Champlain fonde Québec en 1608. La traite des fourrures repose sur les peaux de castor. Les Britanniques l'emportent aux plaines d'Abraham en 1759.
+history|Amérique du Nord britannique|Acte de Québec en 1774. Loyalistes après 1776. L'Acte constitutionnel de 1791 crée le Haut-Canada et le Bas-Canada. La guerre de 1812 préserve l'indépendance du Canada.
+history|Gouvernement responsable|Si le gouvernement perd un vote de confiance, il doit démissionner. La Nouvelle-Écosse est la première (1847-1848). La Fontaine dirige le premier gouvernement responsable des Canadas en 1849.
+history|Confédération|Le 1er juillet 1867 : Ontario, Québec, Nouvelle-Écosse et Nouveau-Brunswick. Macdonald est le premier premier ministre. Provinces ajoutées : MB 1870, C.-B. 1871, Î.-P.-É. 1873, AB et SK 1905, T.-N.-L. 1949. Nunavut 1999.
+history|L'Ouest et le chemin de fer|Riel et la résistance de la rivière Rouge, 1869-1870. PCN-O en 1873. Le chemin de fer Canadien Pacifique est achevé le 7 novembre 1885. Excuses pour la taxe d'entrée imposée aux Chinois en 2006.
+history|Guerres mondiales|Première Guerre mondiale : crête de Vimy le 9 avril 1917, armistice le 11 novembre 1918. Seconde Guerre mondiale : Jour J le 6 juin 1944 à la plage Juno, libération des Pays-Bas, bataille de l'Atlantique.
+history|Les femmes et le droit de vote|Le Manitoba est la première province en 1916. Droit de vote fédéral en 1917 et 1918. Agnes Macphail, première députée, en 1921. Québec en 1940. Emily Stowe a fondé le mouvement.
+modern|Le Canada d'après-guerre|Pétrole en Alberta en 1947. GATT, aujourd'hui l'OMC. Loi sur la santé, assurance-emploi, pensions. Les Canadiens d'origine japonaise votent en 1948. Les Autochtones votent en 1960.
+modern|Le Québec|Révolution tranquille dans les années 1960. Loi sur les langues officielles en 1969. Référendums en 1980 et en 1995. Constitution modifiée en 1982.
+modern|Inventeurs|Téléphone de Bell. Fuseaux horaires de Fleming. Motoneige de Bombardier. Insuline de Banting et Best. Stimulateur cardiaque de Hopps. Canadarm. Basketball de Naismith.
+modern|Héros et sport|Terry Fox, Marathon de l'espoir en 1980. Rick Hansen en 1985. Gretzky. Coupe Grey (football, 1909). Peintres du Groupe des Sept, 1920.
+gov|Trois descriptions|Monarchie constitutionnelle, démocratie parlementaire, État fédéral. Trois pouvoirs : exécutif, législatif, judiciaire. Trois ordres de gouvernement : fédéral, provincial ou territorial, municipal.
+gov|Qui est qui|Le souverain est le chef d'État. Le premier ministre est le chef du gouvernement. Le gouverneur général représente le souverain. Lieutenants-gouverneurs dans les provinces. Commissaires dans les territoires.
+gov|Parlement|Souverain, Sénat, Chambre des communes. Les sénateurs sont nommés et siègent jusqu'à 75 ans. Un projet de loi doit être adopté par les deux chambres et recevoir la sanction royale.
+gov|Qui fait quoi|Fédéral : défense, politique étrangère, monnaie, droit criminel, citoyenneté, commerce interprovincial. Provincial : éducation, santé, ressources naturelles, routes. Partagé : agriculture, immigration.
+elect|Qui peut voter|Un citoyen d'au moins 18 ans inscrit sur la liste électorale. Élections Canada s'en occupe. On peut s'inscrire le jour du scrutin.
+elect|Le jour du vote|Apportez votre carte d'information de l'électeur et une preuve d'identité et d'adresse. Faites un X dans le cercle. Pliez le bulletin. Votre vote est secret.
+elect|Après l'élection|Le candidat qui obtient le plus de votes remporte la circonscription. Le chef du parti qui compte le plus de sièges est invité à former le gouvernement. Majorité signifie la moitié des sièges ou plus.
+elect|Opposition|Le parti qui compte le deuxième plus grand nombre de sièges forme l'opposition officielle. Une défaite lors d'un vote de confiance entraîne habituellement des élections.
+justice|Principes|Présomption d'innocence, procédure équitable, primauté du droit pour tous, y compris les juges, les politiciens et les policiers.
+justice|Tribunaux et police|La Cour suprême du Canada est le plus haut tribunal. Les tribunaux règlent les différends et la police fait respecter les lois. La GRC applique les lois fédérales. L'Ontario et le Québec ont des forces policières provinciales.
+justice|Obtenir de l'aide|La police est là pour aider. Vous pouvez signaler des préoccupations sur la conduite des policiers. L'aide juridique est offerte si vous ne pouvez pas payer un avocat.
+symbols|Drapeau et couleurs|Drapeau hissé en 1965. Le rouge et le blanc sont les couleurs nationales (1921). L'Union Jack est le drapeau royal. La feuille d'érable est le symbole le plus connu.
+symbols|Devise et armoiries|A mari usque ad mare : d'un océan à l'autre. Les armoiries comprennent des symboles de l'Angleterre, de la France, de l'Écosse, de l'Irlande et des feuilles d'érable.
+symbols|Sports|Le hockey est le sport national d'hiver. La crosse est le sport national d'été. Coupe Stanley 1892, Coupe Grey 1909, Coupe Clarkson 2005.
+symbols|Distinctions et jours commémoratifs|La Croix de Victoria est la plus haute distinction. Ordre du Canada depuis 1967. Ô Canada proclamé en 1980. Le jour du Souvenir est le 11 novembre.
+economy|Commerce|Le Canada est une nation commerçante. Libre-échange avec les États-Unis en 1988. Les États-Unis sont le plus grand partenaire et reçoivent plus des trois quarts des exportations.
+economy|Trois secteurs|Fabrication, ressources naturelles et services. Plus de 75 % des Canadiens qui travaillent occupent un emploi dans les services.
+regions|Provinces de l'Atlantique|Terre-Neuve-et-Labrador (St. John's), Île-du-Prince-Édouard (Charlottetown), Nouvelle-Écosse (Halifax), Nouveau-Brunswick (Fredericton).
+regions|Centre et Prairies|Québec (Québec), Ontario (Toronto), Manitoba (Winnipeg), Saskatchewan (Regina), Alberta (Edmonton).
+regions|Côte ouest et Nord|Colombie-Britannique (Victoria). Nunavut (Iqaluit), Territoires du Nord-Ouest (Yellowknife), Yukon (Whitehorse). Ottawa est la capitale nationale.
