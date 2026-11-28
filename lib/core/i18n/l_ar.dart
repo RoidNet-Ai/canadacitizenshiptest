@@ -219,4 +219,5 @@ const Map<String, String> stringsAr = {
   "{i} of {n}": "{i} من {n}",
   "Later": "لاحقًا",
   "Update now": "حدّث الآن",
+  "Press back again to exit": "اضغط \"رجوع\" مرة أخرى للخروج",
 };

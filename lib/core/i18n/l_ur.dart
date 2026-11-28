@@ -219,4 +219,5 @@ const Map<String, String> stringsUr = {
   "{i} of {n}": "{n} میں سے {i}",
   "Later": "بعد میں",
   "Update now": "ابھی اپ ڈیٹ کریں",
+  "Press back again to exit": "باہر نکلنے کے لیے دوبارہ واپس دبائیں",
 };

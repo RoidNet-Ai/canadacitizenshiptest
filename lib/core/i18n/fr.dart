@@ -247,4 +247,5 @@ const Map<String, String> frStrings = {
   "{i} of {n}": "{i} sur {n}",
   "Later": "Plus tard",
   "Update now": "Mettre à jour",
+  "Press back again to exit": "Appuyez à nouveau sur Retour pour quitter",
 };

@@ -218,3 +218,4 @@ Your {n} questions are ready. A short session keeps your streak going.
 {i} of {n}
 Later
 Update now
+Press back again to exit

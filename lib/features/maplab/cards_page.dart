@@ -24,7 +24,12 @@ class _CardsPageState extends ConsumerState<CardsPage> {
       appBar: AppBar(title: Text(tr('Flashcards'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) {
           final f = c.facts[_i % c.facts.length];
           return Padding(

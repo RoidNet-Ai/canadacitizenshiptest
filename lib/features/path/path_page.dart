@@ -12,6 +12,7 @@ import '../../core/theme/app_theme.dart';
 import '../../widgets/rings.dart';
 import '../quiz/quiz_page.dart';
 import '../../core/i18n/tr.dart';
+import '../../widgets/common.dart';
 
 /// The journey: eleven chapter stops along a winding trail.
 class PathPage extends ConsumerWidget {
@@ -26,7 +27,12 @@ class PathPage extends ConsumerWidget {
       appBar: AppBar(title: Text(tr('Your path'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) => ListView.builder(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
           itemCount: chapters.length,
@@ -61,7 +67,10 @@ class PathPage extends ConsumerWidget {
                           ?.copyWith(fontWeight: FontWeight.w700),
                     ),
                     Text(
-                      tr('{n} questions, {p}% mastered', {'n': qs.length, 'p': (m * 100).round()}),
+                      tr('{n} questions, {p}% mastered', {
+                        'n': qs.length,
+                        'p': (m * 100).round(),
+                      }),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ],
@@ -101,7 +110,12 @@ class ChapterPage extends ConsumerWidget {
       appBar: AppBar(title: Text(ch.title)),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) {
           final facts = c.factsIn(chapterId);
           return ListView(

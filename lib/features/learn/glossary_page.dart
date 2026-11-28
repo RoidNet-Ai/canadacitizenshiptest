@@ -8,6 +8,8 @@ import '../../core/i18n/tr.dart';
 import '../../core/purchases/purchases.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/store/stores.dart';
+import '../../widgets/common.dart';
+import '../../core/data/content_repository.dart';
 
 class GlossaryTerm {
   const GlossaryTerm(this.term, this.definition);
@@ -42,7 +44,12 @@ class _GlossaryPageState extends ConsumerState<GlossaryPage> {
       appBar: AppBar(title: Text(tr('Glossary'))),
       body: terms.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (all) {
           final q = _q.trim().toLowerCase();
           final shown = q.isEmpty

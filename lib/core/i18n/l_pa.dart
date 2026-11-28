@@ -219,4 +219,5 @@ const Map<String, String> stringsPa = {
   "{i} of {n}": "{n} ਵਿੱਚੋਂ {i}",
   "Later": "ਬਾਅਦ ਵਿੱਚ",
   "Update now": "ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ",
+  "Press back again to exit": "ਬਾਹਰ ਨਿਕਲਣ ਲਈ ਦੁਬਾਰਾ ਵਾਪਸੀ ਦਬਾਓ",
 };

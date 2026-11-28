@@ -219,4 +219,5 @@ const Map<String, String> stringsHi = {
   "{i} of {n}": "{n} में से {i}",
   "Later": "बाद में",
   "Update now": "अभी अपडेट करें",
+  "Press back again to exit": "बाहर निकलने के लिए फिर से वापस दबाएँ",
 };

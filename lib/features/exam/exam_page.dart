@@ -168,7 +168,15 @@ class _ExamPageState extends ConsumerState<ExamPage> {
                   child: Text(tr('Start test')),
                 ),
                 loading: () => const Center(child: CircularProgressIndicator()),
-                error: (e, _) => Text(tr('Could not load questions.')),
+                error: (e, _) => Column(
+                  children: [
+                    Text(tr('Could not load questions.')),
+                    TextButton(
+                      onPressed: () => ref.invalidate(contentProvider),
+                      child: Text(tr('Try again')),
+                    ),
+                  ],
+                ),
               ),
             ],
           ),
@@ -194,10 +202,11 @@ class _ExamPageState extends ConsumerState<ExamPage> {
           ),
           actions: [
             Padding(
-              padding: const EdgeInsets.only(right: 16),
+              padding: const EdgeInsetsDirectional.only(end: 16),
               child: Center(
                 child: Text(
                   formatDuration(_left),
+                  textDirection: TextDirection.ltr,
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
                     fontFeatures: const [FontFeature.tabularFigures()],
                   ),

@@ -219,4 +219,5 @@ const Map<String, String> stringsZh = {
   "{i} of {n}": "第 {i} 张，共 {n} 张",
   "Later": "以后再说",
   "Update now": "立即更新",
+  "Press back again to exit": "再按一次返回键退出",
 };

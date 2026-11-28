@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'package:in_app_review/in_app_review.dart';
+
 import 'core/ads/ads.dart';
 import 'core/config/app_config.dart';
 import 'core/purchases/purchases.dart';
@@ -11,6 +13,7 @@ import 'core/theme/app_theme.dart';
 import 'features/about/about_page.dart';
 import 'features/exam/exam_page.dart';
 import 'features/home/home_page.dart';
+import 'widgets/common.dart';
 import 'features/home/shell.dart';
 import 'features/maplab/cards_page.dart';
 import 'core/services/app_update_service.dart';
@@ -42,10 +45,13 @@ GoRouter buildRouter(bool Function() onboarded) => GoRouter(
       builder: (c, s, shell) => AppShell(shell: shell),
       branches: [
         StatefulShellBranch(
-          routes: [GoRoute(
+          routes: [
+            GoRoute(
               path: '/',
-              builder: (c, s) => const UpdateOnLaunch(child: HomePage()),
-            )],
+              builder: (c, s) =>
+                  const UpdateOnLaunch(child: DoubleTapExit(child: HomePage())),
+            ),
+          ],
         ),
         StatefulShellBranch(
           routes: [GoRoute(path: '/path', builder: (c, s) => const PathPage())],
@@ -107,7 +113,24 @@ class _AppState extends ConsumerState<App> {
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       await ref.read(proProvider.notifier).start();
       AdService.start(pro: ref.read(proProvider));
+      _maybeAskReview();
     });
+  }
+
+  /// Smart review prompt: once, on the second app open, three seconds after
+  /// the home screen mounts.
+  Future<void> _maybeAskReview() async {
+    try {
+      final prefs = ref.read(prefsProvider);
+      final n = (prefs.getInt('open_count') ?? 0) + 1;
+      await prefs.setInt('open_count', n);
+      if (n != 2) return;
+      await Future<void>.delayed(const Duration(seconds: 3));
+      final r = InAppReview.instance;
+      if (await r.isAvailable()) await r.requestReview();
+    } catch (_) {
+      // Review prompts are best-effort.
+    }
   }
 
   late final GoRouter _router = buildRouter(

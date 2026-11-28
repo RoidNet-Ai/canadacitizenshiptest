@@ -105,10 +105,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
             },
           ),
           Padding(
-            padding: const EdgeInsets.only(right: 16),
+            padding: const EdgeInsetsDirectional.only(end: 16),
             child: Center(
               child: Text(
-                '${_index + 1} / ${_items.length}',
+                tr('{i} of {n}', {'i': _index + 1, 'n': _items.length}),
                 style: Theme.of(context).textTheme.labelLarge,
               ),
             ),

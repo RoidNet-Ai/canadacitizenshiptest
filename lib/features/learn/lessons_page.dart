@@ -20,7 +20,12 @@ class LessonsPage extends ConsumerWidget {
       appBar: AppBar(title: Text(tr('Lessons'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) => ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
@@ -72,7 +77,12 @@ class LessonPage extends ConsumerWidget {
       ),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) {
           final facts = c.factsIn(chapterId);
           return ListView(
@@ -93,9 +103,8 @@ class LessonPage extends ConsumerWidget {
                         const SizedBox(height: 6),
                         Text(
                           f.body,
-                          style: Theme.of(
-                            context,
-                          ).textTheme.bodyMedium?.copyWith(height: 1.45),
+                          style: Theme.of(context).textTheme.bodyMedium
+                              ?.copyWith(height: 1.45),
                         ),
                       ],
                     ),

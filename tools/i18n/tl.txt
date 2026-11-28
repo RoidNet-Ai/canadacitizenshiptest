@@ -216,3 +216,4 @@
 217|{i} sa {n}
 218|Mamaya na
 219|I-update ngayon
+220|Pindutin muli ang back para lumabas

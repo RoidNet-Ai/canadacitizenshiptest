@@ -7,6 +7,7 @@ import '../../core/data/content_repository.dart';
 import '../../core/data/models.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/i18n/tr.dart';
+import '../../widgets/common.dart';
 
 /// A tile map of Canada. Find the named province or territory; each round
 /// then asks for its capital.
@@ -47,7 +48,7 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
         title: Text(tr('Province lab')),
         actions: [
           Padding(
-            padding: const EdgeInsets.only(right: 16),
+            padding: const EdgeInsetsDirectional.only(end: 16),
             child: Center(
               child: Text(tr('Score {a} / {b}', {'a': _score, 'b': _rounds})),
             ),
@@ -56,7 +57,12 @@ class _MapLabPageState extends ConsumerState<MapLabPage> {
       ),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) {
           if (!_ready) {
             _next(c.provinces);

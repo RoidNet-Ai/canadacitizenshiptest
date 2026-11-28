@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 
 import '../core/data/chapters.dart';
+import '../core/i18n/tr.dart';
 import '../core/theme/app_theme.dart';
 
 class SectionTitle extends StatelessWidget {
@@ -132,4 +134,105 @@ String formatDuration(int seconds) {
   final m = seconds ~/ 60;
   final s = seconds % 60;
   return '${m.toString().padLeft(2, '0')}:${s.toString().padLeft(2, '0')}';
+}
+
+/// Full-area placeholder for empty and error states: a tonal icon, a title,
+/// an optional body line and an optional action button.
+class StateView extends StatelessWidget {
+  const StateView({
+    super.key,
+    required this.icon,
+    required this.title,
+    this.body,
+    this.actionLabel,
+    this.onAction,
+  });
+
+  final IconData icon;
+  final String title;
+  final String? body;
+  final String? actionLabel;
+  final VoidCallback? onAction;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final text = Theme.of(context).textTheme;
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(32),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              width: 64,
+              height: 64,
+              decoration: BoxDecoration(
+                color: AppColors.tint(context),
+                shape: BoxShape.circle,
+              ),
+              child: Icon(icon, size: 30, color: scheme.primary),
+            ),
+            const SizedBox(height: 16),
+            Text(
+              title,
+              textAlign: TextAlign.center,
+              style: text.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+            ),
+            if (body != null) ...[
+              const SizedBox(height: 6),
+              Text(
+                body!,
+                textAlign: TextAlign.center,
+                style: text.bodyMedium?.copyWith(
+                  color: scheme.onSurfaceVariant,
+                  height: 1.4,
+                ),
+              ),
+            ],
+            if (actionLabel != null && onAction != null) ...[
+              const SizedBox(height: 16),
+              OutlinedButton(onPressed: onAction, child: Text(actionLabel!)),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Home-root back handling: first back press shows a hint, a second press
+/// within two seconds leaves the app.
+class DoubleTapExit extends StatefulWidget {
+  const DoubleTapExit({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<DoubleTapExit> createState() => _DoubleTapExitState();
+}
+
+class _DoubleTapExitState extends State<DoubleTapExit> {
+  DateTime? _last;
+
+  @override
+  Widget build(BuildContext context) => PopScope(
+    canPop: false,
+    onPopInvokedWithResult: (didPop, _) {
+      if (didPop) return;
+      final now = DateTime.now();
+      if (_last != null && now.difference(_last!).inSeconds < 2) {
+        SystemNavigator.pop();
+        return;
+      }
+      _last = now;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(tr('Press back again to exit')),
+          duration: const Duration(seconds: 2),
+        ),
+      );
+    },
+    child: widget.child,
+  );
 }

@@ -7,6 +7,7 @@ import '../../core/data/content_repository.dart';
 import '../../core/data/models.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/i18n/tr.dart';
+import '../../widgets/common.dart';
 
 class TimelinePage extends ConsumerStatefulWidget {
   const TimelinePage({super.key});
@@ -40,7 +41,12 @@ class _TimelinePageState extends ConsumerState<TimelinePage> {
       appBar: AppBar(title: Text(tr('Timeline'))),
       body: content.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text(tr('Could not load content.'))),
+        error: (e, _) => StateView(
+          icon: Icons.cloud_off_rounded,
+          title: tr('Could not load content.'),
+          actionLabel: tr('Try again'),
+          onAction: () => ref.invalidate(contentProvider),
+        ),
         data: (c) {
           final events = [...c.timeline]
             ..sort((a, b) => a.year.compareTo(b.year));

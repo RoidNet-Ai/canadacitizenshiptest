@@ -396,7 +396,7 @@ class _PlanTile extends StatelessWidget {
                               ),
                               child: Text(
                                 badge!,
-                                style: text.labelSmall?.copyWith(
+                                style: text.labelMedium?.copyWith(
                                   color: scheme.onPrimaryContainer,
                                 ),
                               ),

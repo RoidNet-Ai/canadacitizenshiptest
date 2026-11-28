@@ -219,4 +219,5 @@ const Map<String, String> stringsTl = {
   "{i} of {n}": "{i} sa {n}",
   "Later": "Mamaya na",
   "Update now": "I-update ngayon",
+  "Press back again to exit": "Pindutin muli ang back para lumabas",
 };
