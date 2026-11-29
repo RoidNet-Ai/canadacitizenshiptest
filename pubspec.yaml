@@ -28,6 +28,7 @@ dependencies:
   firebase_crashlytics: ^6.1.0
   cloud_firestore: ^7.2.0
   in_app_update: ^5.0.0
+  app_tracking_transparency: ^2.0.6+1
 
 dev_dependencies:
   flutter_test:
@@ -37,6 +38,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  config:
+    enable-swift-package-manager: false
   assets:
     - assets/data/questions.json
     - assets/data/facts.json

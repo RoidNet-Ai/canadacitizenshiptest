@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:in_app_review/in_app_review.dart';
 
 import 'core/ads/ads.dart';
+import 'core/ads/att.dart';
 import 'core/config/app_config.dart';
 import 'core/purchases/purchases.dart';
 import 'core/i18n/tr.dart';
@@ -112,6 +113,8 @@ class _AppState extends ConsumerState<App> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       await ref.read(proProvider.notifier).start();
+      // ATT prompt must land before any ads SDK work on iOS.
+      await requestTrackingPermissionIfNeeded();
       AdService.start(pro: ref.read(proProvider));
       _maybeAskReview();
     });
