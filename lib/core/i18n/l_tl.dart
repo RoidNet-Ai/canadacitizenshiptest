@@ -58,11 +58,13 @@ const Map<String, String> stringsTl = {
   "{n} day streak": "{n} araw na streak",
   "Test day is today": "Test day na ngayon",
   "{n} days to your test": "{n} araw bago ang pagsusulit",
-  "Start today's session ({n} to review)": "Simulan ang session ngayon ({n} na babalikan)",
+  "Start today's session ({n} to review)":
+      "Simulan ang session ngayon ({n} na babalikan)",
   "Start today's session": "Simulan ang session ngayon",
   "Today": "Ngayon",
   "Readiness": "Kahandaan",
-  "Answer {n} more questions to unlock your readiness estimate.": "Sagutin ang {n} pang tanong para makita ang tantiya ng kahandaan.",
+  "Answer {n} more questions to unlock your readiness estimate.":
+      "Sagutin ang {n} pang tanong para makita ang tantiya ng kahandaan.",
   "Study": "Pag-aralan",
   "Memory box": "Memory box",
   "Nothing due right now": "Walang kailangang balikan ngayon",
@@ -94,8 +96,10 @@ const Map<String, String> stringsTl = {
   "Province lab": "Lab ng probinsya",
   "Oath practice": "Pagsasanay sa panunumpa",
   "Flashcards": "Flashcard",
-  "Flip through key facts by chapter": "I-flip ang mahahalagang katotohanan ayon sa kabanata",
-  "Official links and non-affiliation": "Mga opisyal na link at pagiging hindi kaugnay",
+  "Flip through key facts by chapter":
+      "I-flip ang mahahalagang katotohanan ayon sa kabanata",
+  "Official links and non-affiliation":
+      "Mga opisyal na link at pagiging hindi kaugnay",
   "Score {a} / {b}": "Iskor {a} / {b}",
   "What is the capital of {name}?": "Ano ang kabisera ng {name}?",
   "Tap {name}": "I-tap ang {name}",
@@ -128,9 +132,11 @@ const Map<String, String> stringsTl = {
   "Who We Are": "Sino Tayo",
   "Peoples, languages, diversity.": "Mga tao, wika, pagkakaiba-iba.",
   "Canada's History": "Kasaysayan ng Canada",
-  "From the Vikings to the world wars.": "Mula sa mga Viking hanggang sa mga digmaang pandaigdig.",
+  "From the Vikings to the world wars.":
+      "Mula sa mga Viking hanggang sa mga digmaang pandaigdig.",
   "Modern Canada": "Makabagong Canada",
-  "How Canadians Govern Themselves": "Paano namamahala ang mga Canadian sa sarili",
+  "How Canadians Govern Themselves":
+      "Paano namamahala ang mga Canadian sa sarili",
   "Federal Elections": "Mga pederal na halalan",
   "Who votes and how.": "Sino ang bumoboto at paano.",
   "The Justice System": "Sistema ng hustisya",
@@ -158,8 +164,8 @@ const Map<String, String> stringsTl = {
   "/month": "/buwan",
   "/week": "/linggo",
   "Pay once. Yours to keep.": "Magbayad nang minsan. Sa iyo na habambuhay.",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "Alisin ang ads, kumuha ng walang limitasyong mock test at panatilihing bukas ang lahat ng study tool.",
-  "Remove ads": "Alisin ang ads",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.": "Suportahan ang tuloy-tuloy na pagpapaunlad, kumuha ng walang limitasyong mock test at panatilihing bukas ang bawat study tool.",
+  "Support ongoing development": "Suportahan ang tuloy-tuloy na pagpapaunlad",
   "Unlimited Test Day mock tests": "Walang limitasyong Test Day mock test",
   "Welcome offer": "Welcome offer",
   "Best value": "Pinakamagandang halaga",
@@ -179,12 +185,14 @@ const Map<String, String> stringsTl = {
   "Daily study reminder": "Pang-araw-araw na paalala sa pag-aaral",
   "Reminder time": "Oras ng paalala",
   "Time to study": "Oras na para mag-aral",
-  "One-time purchase. Does not renew.": "Isang beses na pagbili. Hindi nagre-renew.",
+  "One-time purchase. Does not renew.":
+      "Isang beses na pagbili. Hindi nagre-renew.",
   "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "Ang mga pass at panghabambuhay na access ay minsanang pagbili. Walang nagre-renew. Sisingilin ang bayad sa store account mo.",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "Alisin ang ads at i-unlock ang walang limitasyong mock test, drill sa mahihinang bahagi, Challenge tier at pagbabasa nang malakas.",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "Suportahan ang tuloy-tuloy na pagpapaunlad at i-unlock ang walang limitasyong mock test, weak-spot drills, Challenge tier at read-aloud.",
   "Read questions aloud": "Basahin nang malakas ang mga tanong",
   "Questions stay in English and French. Menus and buttons use your language.": "Nananatiling English at French ang mga tanong. Nasa wika mo ang mga menu at button.",
-  "Translations are new. Tell us if something reads wrong.": "Bago ang mga salin. Sabihin sa amin kung may mali.",
+  "Translations are new. Tell us if something reads wrong.":
+      "Bago ang mga salin. Sabihin sa amin kung may mali.",
   "Lessons": "Mga aralin",
   "Short reads for each chapter": "Maikling basahin para sa bawat kabanata",
   "Glossary": "Glossary",
@@ -193,27 +201,43 @@ const Map<String, String> stringsTl = {
   "Listen to lesson": "Pakinggan ang aralin",
   "{n} key points": "{n} pangunahing punto",
   "Practice this chapter": "Magsanay sa kabanatang ito",
-  "You have used today's free mock test": "Nagamit mo na ang libreng mock test ngayong araw",
-  "The purchase did not go through. You were not charged.": "Hindi natuloy ang pagbili. Hindi ka siningil.",
-  "Weak-spot drills and the Challenge tier": "Drill sa mahihinang bahagi at Challenge tier",
+  "You have used today's free mock test":
+      "Nagamit mo na ang libreng mock test ngayong araw",
+  "The purchase did not go through. You were not charged.":
+      "Hindi natuloy ang pagbili. Hindi ka siningil.",
+  "Weak-spot drills and the Challenge tier":
+      "Drill sa mahihinang bahagi at Challenge tier",
   "Works offline, no account needed": "Gumagana offline, walang account",
-  "Purchases are not available right now.": "Hindi available ang pagbili ngayon.",
+  "Purchases are not available right now.":
+      "Hindi available ang pagbili ngayon.",
   "You scored {n} or more. The real test allows three attempts.": "Nakakuha ka ng {n} o higit pa. Tatlong subok ang pinapayagan sa totoong pagsusulit.",
   "You need {n} of {t}. Review the misses below and try again.": "Kailangan mo ng {n} sa {t}. Tingnan ang mga mali sa ibaba at subukan ulit.",
-  "Off until you turn it on. Stays on this device.": "Naka-off hangga't hindi mo ino-on. Nasa device na ito lang.",
-  "Remove ads and unlock everything": "Alisin ang ads at i-unlock ang lahat",
-  "Estimated chance of passing a 20 question test today.": "Tantiyang tsansang pumasa sa 20-tanong na test ngayon.",
-  "20 questions, 45 minutes, pass at 15": "20 tanong, 45 minuto, 15 tama para pumasa",
-  "The hardest questions, 20 at a time": "Ang pinakamahihirap na tanong, 20 bawat beses",
-  "Tap the events from earliest to latest.": "I-tap ang mga pangyayari mula pinakauna hanggang pinakahuli.",
+  "Off until you turn it on. Stays on this device.":
+      "Naka-off hangga't hindi mo ino-on. Nasa device na ito lang.",
+  "Support ongoing development and unlock everything":
+      "Suportahan ang tuloy-tuloy na pagpapaunlad at i-unlock ang lahat",
+  "Estimated chance of passing a 20 question test today.":
+      "Tantiyang tsansang pumasa sa 20-tanong na test ngayon.",
+  "20 questions, 45 minutes, pass at 15":
+      "20 tanong, 45 minuto, 15 tama para pumasa",
+  "The hardest questions, 20 at a time":
+      "Ang pinakamahihirap na tanong, 20 bawat beses",
+  "Tap the events from earliest to latest.":
+      "I-tap ang mga pangyayari mula pinakauna hanggang pinakahuli.",
   "Not quite. Years are shown above.": "Hindi tama. Nasa itaas ang mga taon.",
-  "Your answers in this attempt will be lost.": "Mawawala ang mga sagot mo sa pagsubok na ito.",
-  "{n} questions, multiple choice and true or false": "{n} tanong, multiple choice at tama o mali",
-  "Tap the province, match the capital": "I-tap ang probinsya, itugma ang kabisera",
-  "Browse key dates, then put them in order": "I-browse ang mahahalagang petsa, saka ayusin ang pagkakasunod-sunod",
-  "Read it, then recite it with words hidden": "Basahin muna, saka bigkasin nang nakatago ang mga salita",
+  "Your answers in this attempt will be lost.":
+      "Mawawala ang mga sagot mo sa pagsubok na ito.",
+  "{n} questions, multiple choice and true or false":
+      "{n} tanong, multiple choice at tama o mali",
+  "Tap the province, match the capital":
+      "I-tap ang probinsya, itugma ang kabisera",
+  "Browse key dates, then put them in order":
+      "I-browse ang mahahalagang petsa, saka ayusin ang pagkakasunod-sunod",
+  "Read it, then recite it with words hidden":
+      "Basahin muna, saka bigkasin nang nakatago ang mga salita",
   "Correct. Joined in {y}.": "Tama. Sumali noong {y}.",
-  "That was {name}. New target above.": "Iyon ay {name}. May bagong target sa itaas.",
+  "That was {name}. New target above.":
+      "Iyon ay {name}. May bagong target sa itaas.",
   "Your {n} questions are ready. A short session keeps your streak going.": "Handa na ang {n} tanong mo. Ang maikling session ay nagpapanatili ng streak mo.",
   "{n} questions, {p}% mastered": "{n} tanong, {p}% na-master",
   "{i} of {n}": "{i} sa {n}",

@@ -10,7 +10,8 @@ const Map<String, String> stringsUr = {
   "Round complete": "راؤنڈ مکمل",
   "You passed": "آپ پاس ہو گئے",
   "Not yet": "ابھی نہیں",
-  "Every miss goes to your memory box so you see it again soon.": "ہر غلط جواب آپ کے میموری باکس میں جاتا ہے تاکہ جلد دوبارہ نظر آئے۔",
+  "Every miss goes to your memory box so you see it again soon.":
+      "ہر غلط جواب آپ کے میموری باکس میں جاتا ہے تاکہ جلد دوبارہ نظر آئے۔",
   "of {n}": "{n} میں سے",
   "Time {t}": "وقت {t}",
   "By chapter": "باب کے لحاظ سے",
@@ -48,7 +49,8 @@ const Map<String, String> stringsUr = {
   "About and sources": "تعارف اور ذرائع",
   "Data": "ڈیٹا",
   "Reset all progress?": "تمام پیش رفت ری سیٹ کریں؟",
-  "This clears answers, streaks and test history on this device.": "اس سے اس ڈیوائس پر جوابات، سلسلہ اور ٹیسٹ کی تاریخ مٹ جائے گی۔",
+  "This clears answers, streaks and test history on this device.":
+      "اس سے اس ڈیوائس پر جوابات، سلسلہ اور ٹیسٹ کی تاریخ مٹ جائے گی۔",
   "Cancel": "منسوخ کریں",
   "Reset": "ری سیٹ",
   "Reset progress": "پیش رفت ری سیٹ کریں",
@@ -58,11 +60,13 @@ const Map<String, String> stringsUr = {
   "{n} day streak": "{n} دن کا سلسلہ",
   "Test day is today": "آج ٹیسٹ ڈے ہے",
   "{n} days to your test": "امتحان میں {n} دن باقی",
-  "Start today's session ({n} to review)": "آج کا سیشن شروع کریں ({n} دہرانے ہیں)",
+  "Start today's session ({n} to review)":
+      "آج کا سیشن شروع کریں ({n} دہرانے ہیں)",
   "Start today's session": "آج کا سیشن شروع کریں",
   "Today": "آج",
   "Readiness": "تیاری",
-  "Answer {n} more questions to unlock your readiness estimate.": "تیاری کا اندازہ کھولنے کے لیے {n} مزید سوالات حل کریں۔",
+  "Answer {n} more questions to unlock your readiness estimate.":
+      "تیاری کا اندازہ کھولنے کے لیے {n} مزید سوالات حل کریں۔",
   "Study": "مطالعہ",
   "Memory box": "میموری باکس",
   "Nothing due right now": "ابھی کچھ باقی نہیں",
@@ -118,7 +122,8 @@ const Map<String, String> stringsUr = {
   "Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.": "گائیڈ کو باب بہ باب سیکھیں، اصل امتحان کی شکل میں مشق کریں اور اپنی تیاری بڑھتی دیکھیں۔ آف لائن چلتی ہے۔ اکاؤنٹ کی ضرورت نہیں۔",
   "Set your test date (optional)": "امتحان کی تاریخ مقرر کریں (اختیاری)",
   "Start": "شروع کریں",
-  "Independent study aid. Not affiliated with the Government of Canada or IRCC.": "آزاد مطالعہ معاون۔ حکومتِ کینیڈا یا IRCC سے وابستہ نہیں۔",
+  "Independent study aid. Not affiliated with the Government of Canada or IRCC.":
+      "آزاد مطالعہ معاون۔ حکومتِ کینیڈا یا IRCC سے وابستہ نہیں۔",
   "answered": "جواب دیے",
   "accuracy": "درستی",
   "Test and Oath": "امتحان اور حلف",
@@ -158,8 +163,8 @@ const Map<String, String> stringsUr = {
   "/month": "/ماہ",
   "/week": "/ہفتہ",
   "Pay once. Yours to keep.": "ایک بار ادائیگی کریں۔ ہمیشہ آپ کا۔",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "اشتہارات ہٹائیں، لامحدود مشقی ٹیسٹ دیں اور تمام مطالعہ ٹولز کھلے رکھیں۔",
-  "Remove ads": "اشتہارات ہٹائیں",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.": "مسلسل ترقی کی حمایت کریں، لامحدود مشقی ٹیسٹ دیں اور تمام مطالعہ ٹولز کھلے رکھیں۔",
+  "Support ongoing development": "مسلسل ترقی کی حمایت کریں",
   "Unlimited Test Day mock tests": "لامحدود ٹیسٹ ڈے مشقی ٹیسٹ",
   "Welcome offer": "خوش آمدیدی پیشکش",
   "Best value": "بہترین قدر",
@@ -181,10 +186,11 @@ const Map<String, String> stringsUr = {
   "Time to study": "پڑھنے کا وقت ہو گیا",
   "One-time purchase. Does not renew.": "ایک بار کی خریداری۔ تجدید نہیں ہوتی۔",
   "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "پاس اور تاحیات رسائی ایک بار کی خریداریاں ہیں۔ کچھ بھی تجدید نہیں ہوتا۔ ادائیگی آپ کے اسٹور اکاؤنٹ سے لی جاتی ہے۔",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "اشتہارات ہٹائیں اور لامحدود مشقی ٹیسٹ، کمزور حصوں کی مشق، چیلنج درجہ اور بلند آواز سے پڑھنا کھولیں۔",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "مسلسل ترقی کی حمایت کریں اور لامحدود مشقی ٹیسٹ، کمزور مقامات کی مشقیں، چیلنج ٹئیر اور پڑھ کر سنانے کی سہولت کھولیں۔",
   "Read questions aloud": "سوالات بلند آواز سے پڑھیں",
   "Questions stay in English and French. Menus and buttons use your language.": "سوالات انگریزی اور فرانسیسی میں ہی رہتے ہیں۔ مینو اور بٹن آپ کی زبان میں ہیں۔",
-  "Translations are new. Tell us if something reads wrong.": "ترجمے نئے ہیں۔ کچھ غلط لگے تو ہمیں بتائیں۔",
+  "Translations are new. Tell us if something reads wrong.":
+      "ترجمے نئے ہیں۔ کچھ غلط لگے تو ہمیں بتائیں۔",
   "Lessons": "اسباق",
   "Short reads for each chapter": "ہر باب کی مختصر تحریریں",
   "Glossary": "لغت",
@@ -193,28 +199,41 @@ const Map<String, String> stringsUr = {
   "Listen to lesson": "سبق سنیں",
   "{n} key points": "{n} اہم نکات",
   "Practice this chapter": "اس باب کی مشق کریں",
-  "You have used today's free mock test": "آپ آج کا مفت مشقی ٹیسٹ استعمال کر چکے ہیں",
-  "The purchase did not go through. You were not charged.": "خریداری مکمل نہیں ہوئی۔ آپ سے رقم نہیں لی گئی۔",
+  "You have used today's free mock test":
+      "آپ آج کا مفت مشقی ٹیسٹ استعمال کر چکے ہیں",
+  "The purchase did not go through. You were not charged.":
+      "خریداری مکمل نہیں ہوئی۔ آپ سے رقم نہیں لی گئی۔",
   "Weak-spot drills and the Challenge tier": "کمزور حصوں کی مشق اور چیلنج درجہ",
   "Works offline, no account needed": "آف لائن چلتی ہے، اکاؤنٹ کی ضرورت نہیں",
   "Purchases are not available right now.": "خریداری ابھی دستیاب نہیں۔",
-  "You scored {n} or more. The real test allows three attempts.": "آپ نے {n} یا زیادہ حاصل کیے۔ اصل امتحان میں تین کوششیں ملتی ہیں۔",
-  "You need {n} of {t}. Review the misses below and try again.": "{t} میں سے {n} درکار ہیں۔ نیچے غلطیاں دیکھیں اور دوبارہ کوشش کریں۔",
-  "Off until you turn it on. Stays on this device.": "آپ کے آن کرنے تک بند ہے۔ صرف اسی ڈیوائس پر رہتا ہے۔",
-  "Remove ads and unlock everything": "اشتہارات ہٹائیں اور سب کچھ کھولیں",
-  "Estimated chance of passing a 20 question test today.": "آج 20 سوالات کا ٹیسٹ دینے پر پاس ہونے کا تخمینہ۔",
+  "You scored {n} or more. The real test allows three attempts.":
+      "آپ نے {n} یا زیادہ حاصل کیے۔ اصل امتحان میں تین کوششیں ملتی ہیں۔",
+  "You need {n} of {t}. Review the misses below and try again.":
+      "{t} میں سے {n} درکار ہیں۔ نیچے غلطیاں دیکھیں اور دوبارہ کوشش کریں۔",
+  "Off until you turn it on. Stays on this device.":
+      "آپ کے آن کرنے تک بند ہے۔ صرف اسی ڈیوائس پر رہتا ہے۔",
+  "Support ongoing development and unlock everything":
+      "مسلسل ترقی کی حمایت کریں اور سب کچھ کھولیں",
+  "Estimated chance of passing a 20 question test today.":
+      "آج 20 سوالات کا ٹیسٹ دینے پر پاس ہونے کا تخمینہ۔",
   "20 questions, 45 minutes, pass at 15": "20 سوالات، 45 منٹ، پاس کے لیے 15",
   "The hardest questions, 20 at a time": "سب سے مشکل سوالات، ایک بار میں 20",
-  "Tap the events from earliest to latest.": "واقعات کو قدیم ترین سے تازہ ترین ترتیب میں ٹیپ کریں۔",
+  "Tap the events from earliest to latest.":
+      "واقعات کو قدیم ترین سے تازہ ترین ترتیب میں ٹیپ کریں۔",
   "Not quite. Years are shown above.": "بالکل نہیں۔ سال اوپر دکھائے گئے ہیں۔",
-  "Your answers in this attempt will be lost.": "اس کوشش کے آپ کے جوابات ضائع ہو جائیں گے۔",
-  "{n} questions, multiple choice and true or false": "{n} سوالات، متعدد انتخاب اور درست یا غلط",
+  "Your answers in this attempt will be lost.":
+      "اس کوشش کے آپ کے جوابات ضائع ہو جائیں گے۔",
+  "{n} questions, multiple choice and true or false":
+      "{n} سوالات، متعدد انتخاب اور درست یا غلط",
   "Tap the province, match the capital": "صوبے پر ٹیپ کریں، دارالحکومت ملائیں",
-  "Browse key dates, then put them in order": "اہم تاریخیں دیکھیں، پھر انہیں ترتیب دیں",
-  "Read it, then recite it with words hidden": "پہلے پڑھیں، پھر الفاظ چھپا کر دہرائیں",
+  "Browse key dates, then put them in order":
+      "اہم تاریخیں دیکھیں، پھر انہیں ترتیب دیں",
+  "Read it, then recite it with words hidden":
+      "پہلے پڑھیں، پھر الفاظ چھپا کر دہرائیں",
   "Correct. Joined in {y}.": "درست۔ {y} میں شامل ہوا۔",
   "That was {name}. New target above.": "وہ {name} تھا۔ اوپر نیا ہدف ہے۔",
-  "Your {n} questions are ready. A short session keeps your streak going.": "آپ کے {n} سوالات تیار ہیں۔ مختصر سیشن آپ کا سلسلہ برقرار رکھتا ہے۔",
+  "Your {n} questions are ready. A short session keeps your streak going.":
+      "آپ کے {n} سوالات تیار ہیں۔ مختصر سیشن آپ کا سلسلہ برقرار رکھتا ہے۔",
   "{n} questions, {p}% mastered": "{n} سوالات، {p}% مہارت",
   "{i} of {n}": "{n} میں سے {i}",
   "Later": "بعد میں",

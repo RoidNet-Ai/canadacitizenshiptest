@@ -178,7 +178,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                           const SizedBox(height: 8),
                           Text(
                             tr(
-                              'Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.',
+                              'Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.',
                             ),
                             textAlign: TextAlign.center,
                             style: text.bodyLarge?.copyWith(
@@ -188,7 +188,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                           ),
                           const SizedBox(height: 20),
                           for (final b in [
-                            tr('Remove ads'),
+                            tr('Support ongoing development'),
                             tr('Unlimited Test Day mock tests'),
                             tr('Weak-spot drills and the Challenge tier'),
                             tr('Read questions aloud'),

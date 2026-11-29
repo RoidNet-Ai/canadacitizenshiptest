@@ -155,8 +155,8 @@
 156|/buwan
 157|/linggo
 158|Magbayad nang minsan. Sa iyo na habambuhay.
-159|Alisin ang ads, kumuha ng walang limitasyong mock test at panatilihing bukas ang lahat ng study tool.
-160|Alisin ang ads
+159|Suportahan ang tuloy-tuloy na pagpapaunlad, kumuha ng walang limitasyong mock test at panatilihing bukas ang bawat study tool.
+160|Suportahan ang tuloy-tuloy na pagpapaunlad
 161|Walang limitasyong Test Day mock test
 162|Welcome offer
 163|Pinakamagandang halaga
@@ -178,7 +178,7 @@
 179|Oras na para mag-aral
 180|Isang beses na pagbili. Hindi nagre-renew.
 181|Ang mga pass at panghabambuhay na access ay minsanang pagbili. Walang nagre-renew. Sisingilin ang bayad sa store account mo.
-182|Alisin ang ads at i-unlock ang walang limitasyong mock test, drill sa mahihinang bahagi, Challenge tier at pagbabasa nang malakas.
+182|Suportahan ang tuloy-tuloy na pagpapaunlad at i-unlock ang walang limitasyong mock test, weak-spot drills, Challenge tier at read-aloud.
 183|Basahin nang malakas ang mga tanong
 184|Nananatiling English at French ang mga tanong. Nasa wika mo ang mga menu at button.
 185|Bago ang mga salin. Sabihin sa amin kung may mali.
@@ -198,7 +198,7 @@
 199|Nakakuha ka ng {n} o higit pa. Tatlong subok ang pinapayagan sa totoong pagsusulit.
 200|Kailangan mo ng {n} sa {t}. Tingnan ang mga mali sa ibaba at subukan ulit.
 201|Naka-off hangga't hindi mo ino-on. Nasa device na ito lang.
-202|Alisin ang ads at i-unlock ang lahat
+202|Suportahan ang tuloy-tuloy na pagpapaunlad at i-unlock ang lahat
 203|Tantiyang tsansang pumasa sa 20-tanong na test ngayon.
 204|20 tanong, 45 minuto, 15 tama para pumasa
 205|Ang pinakamahihirap na tanong, 20 bawat beses

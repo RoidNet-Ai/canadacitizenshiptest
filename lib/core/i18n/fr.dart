@@ -196,8 +196,8 @@ const Map<String, String> frStrings = {
   "/month": "/mois",
   "/week": "/semaine",
   "Pay once. Yours to keep.": "Payez une fois. C'est à vous pour toujours.",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "Retirez les publicités, passez autant d'examens blancs que vous voulez et gardez tous les outils d'étude ouverts.",
-  "Remove ads": "Retirer les publicités",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.": "Soutenez le développement continu, passez autant d'examens blancs que vous voulez et gardez tous les outils d'étude ouverts.",
+  "Support ongoing development": "Soutenez le développement continu",
   "Unlimited Test Day mock tests": "Examens blancs Jour du test illimités",
   "Works offline, no account needed":
       "Fonctionne hors ligne, aucun compte requis",
@@ -211,8 +211,8 @@ const Map<String, String> frStrings = {
       "Les achats ne sont pas disponibles pour le moment.",
   "Try again": "Réessayer",
   "Pro is active": "Pro est activé",
-  "Remove ads and unlock everything":
-      "Retirer les publicités et tout débloquer",
+  "Support ongoing development and unlock everything":
+      "Soutenez le développement continu et débloquez tout",
   "Ad privacy options": "Options de confidentialité des publicités",
   "Unlock this with Pro": "Débloquez cela avec Pro",
   "Read aloud": "Lecture à voix haute",
@@ -231,7 +231,7 @@ const Map<String, String> frStrings = {
       "Vos {n} questions sont prêtes. Une courte séance maintient votre série.",
   "One-time purchase. Does not renew.": "Achat unique. Aucun renouvellement.",
   "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "Les accès temporaires et l'accès à vie sont des achats uniques. Rien ne se renouvelle. Le paiement est débité de votre compte de la boutique.",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "Retirez les publicités et débloquez les examens blancs illimités, les exercices sur vos points faibles, le niveau Défi et la lecture à voix haute.",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "Soutenez le développement continu et débloquez les examens blancs illimités, les exercices sur vos points faibles, le niveau Défi et la lecture à voix haute.",
   "Weak-spot drills and the Challenge tier":
       "Exercices sur vos points faibles et niveau Défi",
   "Read questions aloud": "Lire les questions à voix haute",

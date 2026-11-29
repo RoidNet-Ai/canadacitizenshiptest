@@ -10,7 +10,8 @@ const Map<String, String> stringsAr = {
   "Round complete": "اكتملت الجولة",
   "You passed": "لقد نجحت",
   "Not yet": "ليس بعد",
-  "Every miss goes to your memory box so you see it again soon.": "كل إجابة خاطئة تذهب إلى صندوق الذاكرة لتراها مجددًا قريبًا.",
+  "Every miss goes to your memory box so you see it again soon.":
+      "كل إجابة خاطئة تذهب إلى صندوق الذاكرة لتراها مجددًا قريبًا.",
   "of {n}": "من {n}",
   "Time {t}": "الوقت {t}",
   "By chapter": "حسب الفصل",
@@ -62,7 +63,8 @@ const Map<String, String> stringsAr = {
   "Start today's session": "ابدأ جلسة اليوم",
   "Today": "اليوم",
   "Readiness": "الجاهزية",
-  "Answer {n} more questions to unlock your readiness estimate.": "أجب عن {n} أسئلة أخرى لفتح تقدير الجاهزية.",
+  "Answer {n} more questions to unlock your readiness estimate.":
+      "أجب عن {n} أسئلة أخرى لفتح تقدير الجاهزية.",
   "Study": "الدراسة",
   "Memory box": "صندوق الذاكرة",
   "Nothing due right now": "لا شيء مستحق الآن",
@@ -118,7 +120,8 @@ const Map<String, String> stringsAr = {
   "Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.": "تعلّم الدليل فصلًا فصلًا، وتدرّب بصيغة الاختبار الحقيقي وشاهد جاهزيتك تنمو. يعمل دون اتصال. بلا حساب.",
   "Set your test date (optional)": "حدد تاريخ اختبارك (اختياري)",
   "Start": "ابدأ",
-  "Independent study aid. Not affiliated with the Government of Canada or IRCC.": "أداة دراسة مستقلة. غير تابعة لحكومة كندا أو IRCC.",
+  "Independent study aid. Not affiliated with the Government of Canada or IRCC.":
+      "أداة دراسة مستقلة. غير تابعة لحكومة كندا أو IRCC.",
   "answered": "تمت الإجابة",
   "accuracy": "الدقة",
   "Test and Oath": "الاختبار والقسم",
@@ -158,8 +161,8 @@ const Map<String, String> stringsAr = {
   "/month": "/شهر",
   "/week": "/أسبوع",
   "Pay once. Yours to keep.": "ادفع مرة واحدة. ويبقى لك.",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "أزل الإعلانات وقدّم اختبارات تجريبية غير محدودة وأبقِ كل أدوات الدراسة مفتوحة.",
-  "Remove ads": "إزالة الإعلانات",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.": "ادعم استمرار التطوير وقدّم اختبارات تجريبية غير محدودة وأبقِ كل أدوات الدراسة مفتوحة.",
+  "Support ongoing development": "ادعم استمرار التطوير",
   "Unlimited Test Day mock tests": "اختبارات يوم الاختبار غير محدودة",
   "Welcome offer": "عرض ترحيبي",
   "Best value": "الأفضل قيمة",
@@ -181,10 +184,12 @@ const Map<String, String> stringsAr = {
   "Time to study": "حان وقت الدراسة",
   "One-time purchase. Does not renew.": "شراء لمرة واحدة. لا يتجدد.",
   "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "التصاريح والوصول مدى الحياة مشتريات لمرة واحدة. لا شيء يتجدد. يُخصم المبلغ من حساب المتجر.",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "أزل الإعلانات وافتح الاختبارات التجريبية غير المحدودة وتدريبات نقاط الضعف ومستوى التحدي والقراءة بصوت عالٍ.",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "ادعم استمرار التطوير وافتح الاختبارات التجريبية غير المحدودة وتدريبات نقاط الضعف ومستوى التحدي والقراءة بصوت عالٍ.",
   "Read questions aloud": "قراءة الأسئلة بصوت عالٍ",
-  "Questions stay in English and French. Menus and buttons use your language.": "تبقى الأسئلة بالإنجليزية والفرنسية. القوائم والأزرار بلغتك.",
-  "Translations are new. Tell us if something reads wrong.": "الترجمات جديدة. أخبرنا إن بدا شيء غير صحيح.",
+  "Questions stay in English and French. Menus and buttons use your language.":
+      "تبقى الأسئلة بالإنجليزية والفرنسية. القوائم والأزرار بلغتك.",
+  "Translations are new. Tell us if something reads wrong.":
+      "الترجمات جديدة. أخبرنا إن بدا شيء غير صحيح.",
   "Lessons": "الدروس",
   "Short reads for each chapter": "قراءات قصيرة لكل فصل",
   "Glossary": "المسرد",
@@ -193,28 +198,40 @@ const Map<String, String> stringsAr = {
   "Listen to lesson": "استمع إلى الدرس",
   "{n} key points": "{n} نقاط رئيسية",
   "Practice this chapter": "تدرّب على هذا الفصل",
-  "You have used today's free mock test": "لقد استخدمت اختبار اليوم التجريبي المجاني",
-  "The purchase did not go through. You were not charged.": "لم تتم عملية الشراء. لم يتم خصم أي مبلغ.",
+  "You have used today's free mock test":
+      "لقد استخدمت اختبار اليوم التجريبي المجاني",
+  "The purchase did not go through. You were not charged.":
+      "لم تتم عملية الشراء. لم يتم خصم أي مبلغ.",
   "Weak-spot drills and the Challenge tier": "تدريبات نقاط الضعف ومستوى التحدي",
   "Works offline, no account needed": "يعمل دون اتصال وبلا حساب",
   "Purchases are not available right now.": "الشراء غير متاح الآن.",
-  "You scored {n} or more. The real test allows three attempts.": "حصلت على {n} أو أكثر. الاختبار الحقيقي يتيح ثلاث محاولات.",
-  "You need {n} of {t}. Review the misses below and try again.": "تحتاج إلى {n} من {t}. راجع الأخطاء أدناه وحاول مجددًا.",
-  "Off until you turn it on. Stays on this device.": "متوقف حتى تشغّله. يبقى على هذا الجهاز.",
-  "Remove ads and unlock everything": "أزل الإعلانات وافتح كل شيء",
-  "Estimated chance of passing a 20 question test today.": "احتمال النجاح المقدّر في اختبار من 20 سؤالًا اليوم.",
+  "You scored {n} or more. The real test allows three attempts.":
+      "حصلت على {n} أو أكثر. الاختبار الحقيقي يتيح ثلاث محاولات.",
+  "You need {n} of {t}. Review the misses below and try again.":
+      "تحتاج إلى {n} من {t}. راجع الأخطاء أدناه وحاول مجددًا.",
+  "Off until you turn it on. Stays on this device.":
+      "متوقف حتى تشغّله. يبقى على هذا الجهاز.",
+  "Support ongoing development and unlock everything":
+      "ادعم استمرار التطوير وافتح كل شيء",
+  "Estimated chance of passing a 20 question test today.":
+      "احتمال النجاح المقدّر في اختبار من 20 سؤالًا اليوم.",
   "20 questions, 45 minutes, pass at 15": "20 سؤالًا و45 دقيقة والنجاح بـ 15",
   "The hardest questions, 20 at a time": "أصعب الأسئلة، 20 في كل مرة",
-  "Tap the events from earliest to latest.": "اضغط على الأحداث من الأقدم إلى الأحدث.",
+  "Tap the events from earliest to latest.":
+      "اضغط على الأحداث من الأقدم إلى الأحدث.",
   "Not quite. Years are shown above.": "ليس تمامًا. السنوات معروضة في الأعلى.",
-  "Your answers in this attempt will be lost.": "ستفقد إجاباتك في هذه المحاولة.",
-  "{n} questions, multiple choice and true or false": "{n} سؤالًا، اختيار من متعدد وصح أو خطأ",
+  "Your answers in this attempt will be lost.":
+      "ستفقد إجاباتك في هذه المحاولة.",
+  "{n} questions, multiple choice and true or false":
+      "{n} سؤالًا، اختيار من متعدد وصح أو خطأ",
   "Tap the province, match the capital": "اضغط على المقاطعة وطابق العاصمة",
   "Browse key dates, then put them in order": "تصفّح التواريخ المهمة ثم رتّبها",
-  "Read it, then recite it with words hidden": "اقرأه أولًا ثم ردّده مع إخفاء الكلمات",
+  "Read it, then recite it with words hidden":
+      "اقرأه أولًا ثم ردّده مع إخفاء الكلمات",
   "Correct. Joined in {y}.": "صحيح. انضمت عام {y}.",
   "That was {name}. New target above.": "كانت {name}. هناك هدف جديد في الأعلى.",
-  "Your {n} questions are ready. A short session keeps your streak going.": "أسئلتك ({n}) جاهزة. جلسة قصيرة تحافظ على تتابع أيامك.",
+  "Your {n} questions are ready. A short session keeps your streak going.":
+      "أسئلتك ({n}) جاهزة. جلسة قصيرة تحافظ على تتابع أيامك.",
   "{n} questions, {p}% mastered": "{n} سؤالًا، أتقنت {p}%",
   "{i} of {n}": "{i} من {n}",
   "Later": "لاحقًا",

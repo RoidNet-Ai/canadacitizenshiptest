@@ -10,7 +10,8 @@ const Map<String, String> stringsHi = {
   "Round complete": "राउंड पूरा हुआ",
   "You passed": "आप पास हो गए",
   "Not yet": "अभी नहीं",
-  "Every miss goes to your memory box so you see it again soon.": "हर गलत उत्तर आपके मेमोरी बॉक्स में जाता है ताकि वह जल्द फिर दिखे।",
+  "Every miss goes to your memory box so you see it again soon.":
+      "हर गलत उत्तर आपके मेमोरी बॉक्स में जाता है ताकि वह जल्द फिर दिखे।",
   "of {n}": "{n} में से",
   "Time {t}": "समय {t}",
   "By chapter": "अध्याय के अनुसार",
@@ -48,7 +49,8 @@ const Map<String, String> stringsHi = {
   "About and sources": "जानकारी और स्रोत",
   "Data": "डेटा",
   "Reset all progress?": "सारी प्रगति रीसेट करें?",
-  "This clears answers, streaks and test history on this device.": "इससे इस डिवाइस पर उत्तर, स्ट्रीक और टेस्ट इतिहास मिट जाएगा।",
+  "This clears answers, streaks and test history on this device.":
+      "इससे इस डिवाइस पर उत्तर, स्ट्रीक और टेस्ट इतिहास मिट जाएगा।",
   "Cancel": "रद्द करें",
   "Reset": "रीसेट",
   "Reset progress": "प्रगति रीसेट करें",
@@ -58,11 +60,13 @@ const Map<String, String> stringsHi = {
   "{n} day streak": "{n} दिन की स्ट्रीक",
   "Test day is today": "आज टेस्ट डे है",
   "{n} days to your test": "परीक्षा में {n} दिन बाकी",
-  "Start today's session ({n} to review)": "आज का सत्र शुरू करें ({n} दोहराने हैं)",
+  "Start today's session ({n} to review)":
+      "आज का सत्र शुरू करें ({n} दोहराने हैं)",
   "Start today's session": "आज का सत्र शुरू करें",
   "Today": "आज",
   "Readiness": "तैयारी",
-  "Answer {n} more questions to unlock your readiness estimate.": "तैयारी का अनुमान खोलने के लिए {n} और प्रश्न हल करें।",
+  "Answer {n} more questions to unlock your readiness estimate.":
+      "तैयारी का अनुमान खोलने के लिए {n} और प्रश्न हल करें।",
   "Study": "पढ़ाई",
   "Memory box": "मेमोरी बॉक्स",
   "Nothing due right now": "अभी कुछ बाकी नहीं",
@@ -118,7 +122,8 @@ const Map<String, String> stringsHi = {
   "Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.": "गाइड को अध्याय दर अध्याय सीखें, असली परीक्षा के प्रारूप में अभ्यास करें और अपनी तैयारी बढ़ती देखें। ऑफ़लाइन काम करता है। खाता ज़रूरी नहीं।",
   "Set your test date (optional)": "परीक्षा की तारीख तय करें (वैकल्पिक)",
   "Start": "शुरू करें",
-  "Independent study aid. Not affiliated with the Government of Canada or IRCC.": "स्वतंत्र अध्ययन सहायक। कनाडा सरकार या IRCC से संबद्ध नहीं।",
+  "Independent study aid. Not affiliated with the Government of Canada or IRCC.":
+      "स्वतंत्र अध्ययन सहायक। कनाडा सरकार या IRCC से संबद्ध नहीं।",
   "answered": "उत्तर दिए",
   "accuracy": "सटीकता",
   "Test and Oath": "परीक्षा और शपथ",
@@ -158,8 +163,8 @@ const Map<String, String> stringsHi = {
   "/month": "/माह",
   "/week": "/सप्ताह",
   "Pay once. Yours to keep.": "एक बार भुगतान करें। हमेशा आपका।",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "विज्ञापन हटाएँ, असीमित मॉक टेस्ट दें और सारे अध्ययन टूल खुले रखें।",
-  "Remove ads": "विज्ञापन हटाएँ",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.": "निरंतर विकास का समर्थन करें, असीमित मॉक टेस्ट लें और हर अध्ययन टूल खुला रखें।",
+  "Support ongoing development": "निरंतर विकास का समर्थन करें",
   "Unlimited Test Day mock tests": "असीमित टेस्ट डे मॉक टेस्ट",
   "Welcome offer": "स्वागत ऑफ़र",
   "Best value": "सबसे बढ़िया",
@@ -179,12 +184,14 @@ const Map<String, String> stringsHi = {
   "Daily study reminder": "रोज़ पढ़ाई का रिमाइंडर",
   "Reminder time": "रिमाइंडर का समय",
   "Time to study": "पढ़ने का समय हो गया",
-  "One-time purchase. Does not renew.": "एक बार की खरीदारी। नवीनीकृत नहीं होती।",
+  "One-time purchase. Does not renew.":
+      "एक बार की खरीदारी। नवीनीकृत नहीं होती।",
   "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "पास और आजीवन पहुँच एक बार की खरीदारी हैं। कुछ भी नवीनीकृत नहीं होता। भुगतान आपके स्टोर खाते से लिया जाता है।",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "विज्ञापन हटाएँ और असीमित मॉक टेस्ट, कमज़ोर विषयों का अभ्यास, चुनौती स्तर और ज़ोर से पढ़ना अनलॉक करें।",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "निरंतर विकास का समर्थन करें और असीमित मॉक टेस्ट, कमज़ोर-स्थान अभ्यास, चैलेंज स्तर और रीड-अलाउड अनलॉक करें।",
   "Read questions aloud": "प्रश्न ज़ोर से पढ़ें",
   "Questions stay in English and French. Menus and buttons use your language.": "प्रश्न अंग्रेज़ी और फ़्रेंच में ही रहते हैं। मेनू और बटन आपकी भाषा में हैं।",
-  "Translations are new. Tell us if something reads wrong.": "अनुवाद नए हैं। कुछ गलत लगे तो हमें बताएँ।",
+  "Translations are new. Tell us if something reads wrong.":
+      "अनुवाद नए हैं। कुछ गलत लगे तो हमें बताएँ।",
   "Lessons": "पाठ",
   "Short reads for each chapter": "हर अध्याय के छोटे पाठ",
   "Glossary": "शब्दावली",
@@ -193,28 +200,41 @@ const Map<String, String> stringsHi = {
   "Listen to lesson": "पाठ सुनें",
   "{n} key points": "{n} मुख्य बिंदु",
   "Practice this chapter": "इस अध्याय का अभ्यास करें",
-  "You have used today's free mock test": "आज का मुफ़्त मॉक टेस्ट आप इस्तेमाल कर चुके हैं",
-  "The purchase did not go through. You were not charged.": "खरीदारी पूरी नहीं हुई। आपसे शुल्क नहीं लिया गया।",
-  "Weak-spot drills and the Challenge tier": "कमज़ोर विषयों का अभ्यास और चुनौती स्तर",
+  "You have used today's free mock test":
+      "आज का मुफ़्त मॉक टेस्ट आप इस्तेमाल कर चुके हैं",
+  "The purchase did not go through. You were not charged.":
+      "खरीदारी पूरी नहीं हुई। आपसे शुल्क नहीं लिया गया।",
+  "Weak-spot drills and the Challenge tier":
+      "कमज़ोर विषयों का अभ्यास और चुनौती स्तर",
   "Works offline, no account needed": "ऑफ़लाइन चलता है, खाता ज़रूरी नहीं",
   "Purchases are not available right now.": "अभी खरीदारी उपलब्ध नहीं है।",
   "You scored {n} or more. The real test allows three attempts.": "आपने {n} या उससे ज़्यादा अंक पाए। असली परीक्षा में तीन प्रयास मिलते हैं।",
-  "You need {n} of {t}. Review the misses below and try again.": "{t} में से {n} चाहिए। नीचे गलतियाँ देखें और फिर कोशिश करें।",
-  "Off until you turn it on. Stays on this device.": "आप चालू करेंगे तभी चलेगा। सिर्फ़ इसी डिवाइस पर रहता है।",
-  "Remove ads and unlock everything": "विज्ञापन हटाएँ और सब कुछ अनलॉक करें",
-  "Estimated chance of passing a 20 question test today.": "आज 20 प्रश्नों का टेस्ट देने पर पास होने की अनुमानित संभावना।",
+  "You need {n} of {t}. Review the misses below and try again.":
+      "{t} में से {n} चाहिए। नीचे गलतियाँ देखें और फिर कोशिश करें।",
+  "Off until you turn it on. Stays on this device.":
+      "आप चालू करेंगे तभी चलेगा। सिर्फ़ इसी डिवाइस पर रहता है।",
+  "Support ongoing development and unlock everything":
+      "निरंतर विकास का समर्थन करें और सब कुछ अनलॉक करें",
+  "Estimated chance of passing a 20 question test today.":
+      "आज 20 प्रश्नों का टेस्ट देने पर पास होने की अनुमानित संभावना।",
   "20 questions, 45 minutes, pass at 15": "20 प्रश्न, 45 मिनट, पास के लिए 15",
   "The hardest questions, 20 at a time": "सबसे कठिन प्रश्न, 20 एक बार में",
-  "Tap the events from earliest to latest.": "घटनाओं को सबसे पुरानी से नई के क्रम में टैप करें।",
+  "Tap the events from earliest to latest.":
+      "घटनाओं को सबसे पुरानी से नई के क्रम में टैप करें।",
   "Not quite. Years are shown above.": "पूरी तरह नहीं। साल ऊपर दिखाए गए हैं।",
-  "Your answers in this attempt will be lost.": "इस प्रयास के आपके उत्तर खो जाएँगे।",
-  "{n} questions, multiple choice and true or false": "{n} प्रश्न, बहुविकल्पीय और सही या गलत",
+  "Your answers in this attempt will be lost.":
+      "इस प्रयास के आपके उत्तर खो जाएँगे।",
+  "{n} questions, multiple choice and true or false":
+      "{n} प्रश्न, बहुविकल्पीय और सही या गलत",
   "Tap the province, match the capital": "प्रांत पर टैप करें, राजधानी मिलाएँ",
-  "Browse key dates, then put them in order": "मुख्य तारीखें देखें, फिर उन्हें क्रम में रखें",
-  "Read it, then recite it with words hidden": "पहले पढ़ें, फिर शब्द छिपाकर दोहराएँ",
+  "Browse key dates, then put them in order":
+      "मुख्य तारीखें देखें, फिर उन्हें क्रम में रखें",
+  "Read it, then recite it with words hidden":
+      "पहले पढ़ें, फिर शब्द छिपाकर दोहराएँ",
   "Correct. Joined in {y}.": "सही। {y} में शामिल हुआ।",
   "That was {name}. New target above.": "वह {name} था। ऊपर नया लक्ष्य है।",
-  "Your {n} questions are ready. A short session keeps your streak going.": "आपके {n} प्रश्न तैयार हैं। छोटा सत्र आपकी स्ट्रीक बनाए रखता है।",
+  "Your {n} questions are ready. A short session keeps your streak going.":
+      "आपके {n} प्रश्न तैयार हैं। छोटा सत्र आपकी स्ट्रीक बनाए रखता है।",
   "{n} questions, {p}% mastered": "{n} प्रश्न, {p}% सीखे",
   "{i} of {n}": "{n} में से {i}",
   "Later": "बाद में",

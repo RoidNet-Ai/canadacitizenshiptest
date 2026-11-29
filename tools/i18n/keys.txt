@@ -157,8 +157,8 @@ Pro
 /month
 /week
 Pay once. Yours to keep.
-Remove ads, take unlimited mock tests and keep every study tool open.
-Remove ads
+Support ongoing development, take unlimited mock tests and keep every study tool open.
+Support ongoing development
 Unlimited Test Day mock tests
 Welcome offer
 Best value
@@ -180,7 +180,7 @@ Reminder time
 Time to study
 One-time purchase. Does not renew.
 Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.
-Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.
+Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.
 Read questions aloud
 Questions stay in English and French. Menus and buttons use your language.
 Translations are new. Tell us if something reads wrong.
@@ -200,7 +200,7 @@ Purchases are not available right now.
 You scored {n} or more. The real test allows three attempts.
 You need {n} of {t}. Review the misses below and try again.
 Off until you turn it on. Stays on this device.
-Remove ads and unlock everything
+Support ongoing development and unlock everything
 Estimated chance of passing a 20 question test today.
 20 questions, 45 minutes, pass at 15
 The hardest questions, 20 at a time

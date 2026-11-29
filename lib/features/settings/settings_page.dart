@@ -41,7 +41,9 @@ class SettingsPage extends ConsumerWidget {
           if (Lang.code != 'en' && Lang.code != 'fr') ...[
             SizedBox(height: 8),
             Text(
-              tr('Questions stay in English and French. Menus and buttons use your language.'),
+              tr(
+                'Questions stay in English and French. Menus and buttons use your language.',
+              ),
               style: Theme.of(context).textTheme.bodySmall,
             ),
             Text(
@@ -215,7 +217,7 @@ class SettingsPage extends ConsumerWidget {
               title: Text(
                 ref.watch(proProvider)
                     ? tr('Pro is active')
-                    : tr('Remove ads and unlock everything'),
+                    : tr('Support ongoing development and unlock everything'),
               ),
               onTap: ref.watch(proProvider)
                   ? null

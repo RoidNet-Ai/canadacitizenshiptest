@@ -5,12 +5,14 @@ const Map<String, String> stringsZh = {
   "Correct": "正确",
   "Not quite": "不太对",
   "Answer: ": "答案：",
-  "This fact can change. It matches the study guide as published. Check the official site for updates.": "这个事实可能会变化。内容与已发布的学习指南一致。请查看官方网站了解更新。",
+  "This fact can change. It matches the study guide as published. Check the official site for updates.":
+      "这个事实可能会变化。内容与已发布的学习指南一致。请查看官方网站了解更新。",
   "Perfect round": "全对",
   "Round complete": "本轮完成",
   "You passed": "您通过了",
   "Not yet": "还没通过",
-  "Every miss goes to your memory box so you see it again soon.": "每个答错的题都会进入记忆盒，很快会再次出现。",
+  "Every miss goes to your memory box so you see it again soon.":
+      "每个答错的题都会进入记忆盒，很快会再次出现。",
   "of {n}": "共 {n} 题",
   "Time {t}": "用时 {t}",
   "By chapter": "按章节",
@@ -48,7 +50,8 @@ const Map<String, String> stringsZh = {
   "About and sources": "关于与资料来源",
   "Data": "数据",
   "Reset all progress?": "重置所有进度？",
-  "This clears answers, streaks and test history on this device.": "这将清除此设备上的答题记录、连续天数和考试历史。",
+  "This clears answers, streaks and test history on this device.":
+      "这将清除此设备上的答题记录、连续天数和考试历史。",
   "Cancel": "取消",
   "Reset": "重置",
   "Reset progress": "重置进度",
@@ -62,7 +65,8 @@ const Map<String, String> stringsZh = {
   "Start today's session": "开始今日学习",
   "Today": "今天",
   "Readiness": "备考程度",
-  "Answer {n} more questions to unlock your readiness estimate.": "再回答 {n} 题即可解锁备考程度估算。",
+  "Answer {n} more questions to unlock your readiness estimate.":
+      "再回答 {n} 题即可解锁备考程度估算。",
   "Study": "学习",
   "Memory box": "记忆盒",
   "Nothing due right now": "目前没有到期的题",
@@ -103,11 +107,13 @@ const Map<String, String> stringsZh = {
   "Tap to flip": "点按翻面",
   "Previous": "上一题",
   "Hide words": "隐藏词语",
-  "Say it aloud, then slide to hide more words. At 100% you recite it from memory.": "大声读出来，然后滑动以隐藏更多词语。到 100% 时就是凭记忆背诵。",
+  "Say it aloud, then slide to hide more words. At 100% you recite it from memory.":
+      "大声读出来，然后滑动以隐藏更多词语。到 100% 时就是凭记忆背诵。",
   "Check the official wording": "查看官方原文",
   "This app is an independent study aid. It is not affiliated with, endorsed by or connected to the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). It does not provide legal or immigration advice.\n\nAll questions are original and written from facts in the public study guide, Discover Canada. The official guide and test rules are the final authority.": "本应用是独立的学习辅助工具，与加拿大政府或加拿大移民、难民及公民部（IRCC）没有隶属、背书或关联关系，也不提供法律或移民建议。\n\n所有题目均为原创，依据公开学习指南《发现加拿大》中的事实编写。官方指南和考试规则为最终依据。",
   "Time-sensitive facts": "时效性事实",
-  "Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.": "有些事实会变化，例如选区数量、现任官员和费用。标记为时效性的内容与已发布的指南一致。请务必查看官方页面。",
+  "Some facts change, such as the number of electoral districts, office holders and fees. Items marked as time-sensitive match the guide as published. Always check the official pages.":
+      "有些事实会变化，例如选区数量、现任官员和费用。标记为时效性的内容与已发布的指南一致。请务必查看官方页面。",
   "Official sources": "官方资料来源",
   "Discover Canada study guide": "《发现加拿大》学习指南",
   "About the citizenship test": "关于公民入籍考试",
@@ -115,10 +121,12 @@ const Map<String, String> stringsZh = {
   "Elections Canada": "加拿大选举局",
   "Version": "版本",
   "Your road to citizenship": "您的入籍之路",
-  "Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.": "按章节学习指南，用真实考试格式练习，看着备考程度不断提高。可离线使用，无需账号。",
+  "Learn the guide chapter by chapter, practise with the real test format and see your readiness grow. Works offline. No account needed.":
+      "按章节学习指南，用真实考试格式练习，看着备考程度不断提高。可离线使用，无需账号。",
   "Set your test date (optional)": "设置考试日期（可选）",
   "Start": "开始",
-  "Independent study aid. Not affiliated with the Government of Canada or IRCC.": "独立学习辅助工具。与加拿大政府或 IRCC 没有隶属关系。",
+  "Independent study aid. Not affiliated with the Government of Canada or IRCC.":
+      "独立学习辅助工具。与加拿大政府或 IRCC 没有隶属关系。",
   "answered": "已回答",
   "accuracy": "正确率",
   "Test and Oath": "考试与宣誓",
@@ -141,9 +149,11 @@ const Map<String, String> stringsZh = {
   "Canada's Regions": "加拿大各地区",
   "Provinces, territories, capitals.": "省、地区、首府。",
   "Practise the real test": "练习真实考试",
-  "Test Day gives you 20 questions and 45 minutes, the same format as the official test. You need 15 correct.": "考试日模式有 20 道题、45 分钟，与官方考试格式相同。需要答对 15 题。",
+  "Test Day gives you 20 questions and 45 minutes, the same format as the official test. You need 15 correct.":
+      "考试日模式有 20 道题、45 分钟，与官方考试格式相同。需要答对 15 题。",
   "It remembers what you miss": "它记得您答错的题",
-  "Missed questions come back right before you would forget them, and your readiness estimate shows when you are ready.": "答错的题会在您快要忘记之前回来，备考程度估算会告诉您何时准备好了。",
+  "Missed questions come back right before you would forget them, and your readiness estimate shows when you are ready.":
+      "答错的题会在您快要忘记之前回来，备考程度估算会告诉您何时准备好了。",
   "Make it yours": "打造专属学习",
   "A one-time welcome offer": "限时欢迎优惠",
   "Keep your momentum going": "保持学习势头",
@@ -158,14 +168,16 @@ const Map<String, String> stringsZh = {
   "/month": "/月",
   "/week": "/周",
   "Pay once. Yours to keep.": "一次付费，永久拥有。",
-  "Remove ads, take unlimited mock tests and keep every study tool open.": "去除广告，无限次模拟考试，所有学习工具全部开放。",
-  "Remove ads": "去除广告",
+  "Support ongoing development, take unlimited mock tests and keep every study tool open.":
+      "支持持续开发，畅享无限次模拟考试，所有学习工具全部开放。",
+  "Support ongoing development": "支持持续开发",
   "Unlimited Test Day mock tests": "无限次考试日模拟考试",
   "Welcome offer": "欢迎优惠",
   "Best value": "最划算",
   "Continue": "继续",
   "Restore purchases": "恢复购买",
-  "Subscriptions renew automatically until you cancel in your Google Play or App Store settings. Payment is charged to your store account.": "订阅会自动续订，直到您在 Google Play 或 App Store 设置中取消。费用从您的商店账户扣除。",
+  "Subscriptions renew automatically until you cancel in your Google Play or App Store settings. Payment is charged to your store account.":
+      "订阅会自动续订，直到您在 Google Play 或 App Store 设置中取消。费用从您的商店账户扣除。",
   "Close": "关闭",
   "Try again": "重试",
   "Pro is active": "专业版已开通",
@@ -180,11 +192,15 @@ const Map<String, String> stringsZh = {
   "Reminder time": "提醒时间",
   "Time to study": "该学习了",
   "One-time purchase. Does not renew.": "一次性购买，不会续订。",
-  "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.": "通行证和终身权限均为一次性购买，不会自动续订。费用从您的商店账户扣除。",
-  "Remove ads and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.": "去除广告，解锁无限次模拟考试、薄弱环节练习、挑战级别和朗读功能。",
+  "Passes and lifetime access are one-time purchases. Nothing renews. Payment is charged to your store account.":
+      "通行证和终身权限均为一次性购买，不会自动续订。费用从您的商店账户扣除。",
+  "Support ongoing development and unlock unlimited mock tests, weak-spot drills, the Challenge tier and read-aloud.":
+      "支持持续开发，解锁无限次模拟考试、薄弱点练习、挑战层级和朗读功能。",
   "Read questions aloud": "朗读题目",
-  "Questions stay in English and French. Menus and buttons use your language.": "题目仍为英语和法语。菜单和按钮使用您的语言。",
-  "Translations are new. Tell us if something reads wrong.": "翻译为新内容。如有不妥之处，请告诉我们。",
+  "Questions stay in English and French. Menus and buttons use your language.":
+      "题目仍为英语和法语。菜单和按钮使用您的语言。",
+  "Translations are new. Tell us if something reads wrong.":
+      "翻译为新内容。如有不妥之处，请告诉我们。",
   "Lessons": "课程",
   "Short reads for each chapter": "每章简短阅读",
   "Glossary": "词汇表",
@@ -198,10 +214,12 @@ const Map<String, String> stringsZh = {
   "Weak-spot drills and the Challenge tier": "薄弱环节练习和挑战级别",
   "Works offline, no account needed": "可离线使用，无需账号",
   "Purchases are not available right now.": "目前无法购买。",
-  "You scored {n} or more. The real test allows three attempts.": "您答对了 {n} 题或更多。真实考试最多可考三次。",
-  "You need {n} of {t}. Review the misses below and try again.": "需要在 {t} 题中答对 {n} 题。请查看下面的错题后再试。",
+  "You scored {n} or more. The real test allows three attempts.":
+      "您答对了 {n} 题或更多。真实考试最多可考三次。",
+  "You need {n} of {t}. Review the misses below and try again.":
+      "需要在 {t} 题中答对 {n} 题。请查看下面的错题后再试。",
   "Off until you turn it on. Stays on this device.": "需要您开启后才会提醒。仅保存在此设备上。",
-  "Remove ads and unlock everything": "去除广告并解锁全部功能",
+  "Support ongoing development and unlock everything": "支持持续开发，解锁全部功能",
   "Estimated chance of passing a 20 question test today.": "按今天 20 题考试估算的通过概率。",
   "20 questions, 45 minutes, pass at 15": "20 题，45 分钟，答对 15 题通过",
   "The hardest questions, 20 at a time": "每次 20 题的最难题目",
@@ -214,7 +232,8 @@ const Map<String, String> stringsZh = {
   "Read it, then recite it with words hidden": "先读一遍，再隐藏词语背诵",
   "Correct. Joined in {y}.": "正确。{y} 年加入。",
   "That was {name}. New target above.": "刚才是 {name}。上方有新目标。",
-  "Your {n} questions are ready. A short session keeps your streak going.": "您有 {n} 道题待复习。短短一节学习就能保持连续天数。",
+  "Your {n} questions are ready. A short session keeps your streak going.":
+      "您有 {n} 道题待复习。短短一节学习就能保持连续天数。",
   "{n} questions, {p}% mastered": "{n} 题，已掌握 {p}%",
   "{i} of {n}": "第 {i} 张，共 {n} 张",
   "Later": "以后再说",
