@@ -1,18 +1,6 @@
 name: CI (analyze, test, debug-signed build)
 
-on:
-  push:
-    branches: [main]
-    paths:
-      - 'lib/**'
-      - 'test/**'
-      - 'assets/**'
-      - 'pubspec.yaml'
-      - 'pubspec.lock'
-      - 'android/**'
-      - '.github/workflows/ci.yml'
-      - '.github/scripts/**'
-  workflow_dispatch:
+on: workflow_dispatch
 
 concurrency:
   group: ci-${{ github.ref }}
