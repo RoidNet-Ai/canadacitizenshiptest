@@ -1,5 +1,4 @@
 # type | chapter | level | question | correct | wrong1 | wrong2 | wrong3 | explanation   (tf: statement | T/F | explanation). A trailing "~" in the explanation marks a time-sensitive fact.
-mc|symbols|1|Quand le drapeau canadien actuel a-t-il été hissé pour la première fois?|1965|1867|1921|1982|Le drapeau rouge et blanc a été hissé pour la première fois en 1965.
 mc|symbols|2|Depuis quelle année le rouge et le blanc sont-ils les couleurs nationales du Canada?|1921|1867|1965|1982|Le rouge et le blanc étaient déjà des couleurs de la France et de l'Angleterre, et sont devenus les couleurs nationales du Canada en 1921.
 mc|symbols|2|Pendant combien de temps le Red Ensign canadien a-t-il servi de drapeau?|Environ 100 ans|Environ 20 ans|Environ 50 ans|Environ 200 ans|Le Red Ensign a été le drapeau du Canada pendant environ un siècle.
 mc|symbols|2|Depuis quand les feuilles d'érable figurent-elles sur les uniformes et les insignes canadiens?|Depuis les années 1850|Depuis les années 1700|Depuis les années 1920|Depuis les années 1960|Les feuilles d'érable ornent les uniformes canadiens depuis les années 1850.
@@ -13,10 +12,8 @@ mc|symbols|2|Quand la tour de la Paix a-t-elle été achevée?|1927|1867|1916|19
 mc|symbols|2|Que contiennent les livres du Souvenir de la tour de la Paix?|Les noms des personnes mortes au service du Canada, en guerre ou en service|La liste de tous les premiers ministres du Canada|Tous les nouveaux citoyens chaque année|Seulement les récipiendaires de la croix de Victoria|La chapelle commémorative renferme les noms de ceux qui sont morts au service du Canada.
 mc|symbols|2|Qu'est-il arrivé à l'édifice du Centre en 1916?|Il a été détruit par un incendie accidentel|Il a été ouvert au public|Il a été bombardé en temps de guerre|Il a été déménagé ailleurs|L'édifice du Centre a brûlé en 1916 et a été reconstruit en 1922.
 mc|symbols|2|Quel est le sport le plus populaire à regarder au Canada?|Le hockey sur glace|Le soccer|Le curling|La crosse|Le hockey est le sport de spectacle le plus populaire et le sport national d'hiver.
-mc|symbols|2|Quel sport est le sport national d'été officiel?|La crosse|Le baseball|Le soccer|Le canot|La crosse, jouée d'abord par les peuples autochtones, est le sport national d'été.
 mc|symbols|2|Quel jeu compte le plus de joueurs inscrits au Canada?|Le soccer|Le hockey|Le football|Le curling|Le soccer compte plus de joueurs inscrits que tout autre jeu.
 mc|symbols|2|Qui a apporté au Canada le jeu sur glace appelé curling?|Les pionniers écossais|Les explorateurs français|Les colons hollandais|Les marins vikings|Le curling a été introduit par les pionniers écossais.
-mc|symbols|2|Qui a fait don de la coupe Stanley?|Lord Stanley, le gouverneur général|Wayne Gretzky|La Compagnie de la Baie d'Hudson|La reine Victoria|Lord Stanley a offert la coupe Stanley en 1892.
 mc|symbols|3|Quand la coupe Stanley a-t-elle été offerte?|1892|1867|1909|1934|Lord Stanley a fait don de la coupe en 1892.
 mc|symbols|3|Qui a créé la coupe Clarkson pour le hockey féminin?|Adrienne Clarkson|Lord Stanley|Lord Grey|Kim Campbell|Adrienne Clarkson, 26e gouverneure générale, l'a créée en 2005.
 mc|symbols|3|Qui a été la première gouverneure générale d'origine asiatique?|Adrienne Clarkson|Michaëlle Jean|Roland Michener|Vincent Massey|Adrienne Clarkson, 26e gouverneure générale, a été la première d'origine asiatique.
@@ -27,7 +24,6 @@ mc|symbols|2|Qu'est-ce que la fleur de lys?|Un lis qui symbolisait la royauté f
 mc|symbols|3|En quelle année le Québec a-t-il adopté son propre drapeau avec la croix et les fleurs de lys?|1948|1867|1965|1980|Le Québec a adopté son drapeau en 1948.
 mc|symbols|2|Depuis combien de temps la Couronne est-elle un symbole de l'État au Canada?|400 ans|50 ans|100 ans|1 000 ans|La Couronne est un symbole de l'État depuis 400 ans.
 mc|symbols|1|En quelle année le Canada est-il devenu une monarchie constitutionnelle à part entière?|1867|1759|1931|1982|Le Canada est une monarchie constitutionnelle depuis la Confédération, en 1867.
-mc|symbols|1|Quand l'hymne Ô Canada a-t-il été proclamé hymne national?|1980|1867|1965|1920|L'Ô Canada est devenu l'hymne national en 1980.
 mc|symbols|2|Où l'Ô Canada a-t-il été chanté pour la première fois?|À Québec|À Toronto|À Halifax|À Ottawa|Il a été chanté pour la première fois à Québec en 1880.
 mc|symbols|2|Quelle affirmation sur l'hymne national est exacte?|Les Canadiens français et anglais chantent des paroles différentes|Les paroles sont les mêmes dans les deux langues|Il n'a jamais été chanté en français|C'est une traduction de God Save the Queen|Les paroles anglaises et françaises sont différentes.
 mc|symbols|2|Qu'est-ce que la croix de Victoria?|La plus haute distinction pour acte de bravoure|Une médaille pour service public|Un trophée sportif|Une croix pour longs états de service|La croix de Victoria récompense la bravoure la plus remarquable.
@@ -43,7 +39,6 @@ mc|symbols|1|Quelle fête tombe le 1er juillet?|La fête du Canada|La fête de l
 mc|symbols|1|Quel jour est le jour du Souvenir?|Le 11 novembre|Le 9 avril|Le 24 juin|Le 26 décembre|Le jour du Souvenir est le 11 novembre.
 mc|symbols|2|Quand est la fête du Travail?|Le premier lundi de septembre|Le deuxième lundi d'octobre|Le 1er juillet|Le 11 janvier|La fête du Travail est le premier lundi de septembre.
 mc|symbols|2|Que célèbre-t-on lors de la fête de la Reine (fête de Victoria)?|L'anniversaire du souverain|La Confédération|La fin de la Première Guerre mondiale|Le premier Parlement|La fête de la Reine tombe le lundi précédant le 25 mai.
-mc|symbols|3|Quand est la Fête nationale du Québec?|Le 24 juin|Le 1er juillet|Le 9 avril|Le 11 novembre|Elle souligne la Saint-Jean-Baptiste, le 24 juin.
 mc|symbols|2|Que rappelle le jour de Vimy, le 9 avril?|La bataille de la crête de Vimy|L'Acte de Québec|La Charte des droits|La bataille des plaines d'Abraham|Le 9 avril rappelle la crête de Vimy, en 1917.
 mc|symbols|3|Quelles deux journées honorent d'anciens premiers ministres du Canada?|Le 11 janvier et le 20 novembre|Le 1er janvier et le 1er juillet|Le 24 juin et le 1er septembre|Le 9 avril et le 25 mai|Ce sont le jour de Sir John A. Macdonald et le jour de Sir Wilfrid Laurier.
 mc|symbols|2|Quelle est la date du lendemain de Noël (Boxing Day)?|Le 26 décembre|Le 25 décembre|Le 1er janvier|Le 11 janvier|Le Boxing Day est le 26 décembre.
@@ -59,7 +54,6 @@ mc|symbols|3|Lequel de ces énoncés n'est PAS un objectif de la Loi sur les lan
 mc|economy|2|Quelle part des exportations canadiennes est destinée aux États-Unis?|Plus des trois quarts|Environ un dixième|Environ un tiers|Exactement la moitié|Plus des trois quarts des exportations vont aux États-Unis.~
 mc|economy|3|Que symbolise l'Arche de la paix à Blaine, dans l'État de Washington?|Les liens étroits entre le Canada et les États-Unis|L'indépendance du Canada à l'égard de la Grande-Bretagne|La fin de la guerre de 1812|La frontière de l'Alaska|Son inscription parle d'« enfants d'une même mère ».
 mc|economy|2|Quels sont les trois grands types d'industries du Canada?|Les industries manufacturières, des ressources naturelles et des services|La banque, la mode et le tourisme|L'agriculture, l'exploitation minière et le sport|Les médias, le commerce de détail et le transport maritime|Le guide nomme les industries manufacturières, des ressources naturelles et des services.
-mc|economy|2|Quelle part des Canadiens qui travaillent occupe un emploi dans les services?|Plus de 75 %|Environ 10 %|Environ 25 %|Environ 50 %|Plus des trois quarts travaillent dans les services.~
 mc|economy|2|Laquelle de ces industries est une industrie des ressources naturelles?|La foresterie|La banque|Le commerce de détail|L'éducation|La foresterie, la pêche, l'agriculture, les mines et l'énergie sont des industries de ressources naturelles.
 mc|economy|2|Laquelle de ces industries est une industrie de services?|Le tourisme|L'exploitation minière|La pêche|La foresterie|Les emplois de services comprennent le tourisme, la banque, l'éducation et les soins de santé.
 mc|economy|2|En quelle année le Mexique est-il devenu partenaire de l'ALENA?|1994|1988|1867|2008|Le Mexique s'est joint à l'Accord de libre-échange nord-américain élargi en 1994.
@@ -72,15 +66,12 @@ mc|regions|2|Qui a choisi Ottawa comme capitale en 1857?|La reine Victoria|Sir J
 mc|regions|3|Que représente aujourd'hui le canal Rideau?|Une attraction touristique et une patinoire hivernale|Un fort militaire|Une grande voie ferrée|Un barrage hydroélectrique|C'était autrefois une voie navigable militaire.
 mc|regions|2|Combien de régions le guide attribue-t-il au Canada?|Cinq|Trois|Quatre|Sept|Les régions sont l'Atlantique, le Centre, les Prairies, la côte Ouest et le Nord.
 mc|regions|1|Le Canada est le deuxième plus grand pays du monde. Quelle est environ sa superficie?|10 millions de kilomètres carrés|1 million de kilomètres carrés|5 millions de kilomètres carrés|20 millions de kilomètres carrés|Le guide donne 10 millions de kilomètres carrés.
-mc|regions|2|Quelle province a son propre fuseau horaire et le point le plus à l'est de l'Amérique du Nord?|Terre-Neuve-et-Labrador|La Nouvelle-Écosse|L'Île-du-Prince-Édouard|Le Nouveau-Brunswick|Terre-Neuve-et-Labrador a son propre fuseau horaire.
 mc|regions|2|Qu'est-ce qui contribue aujourd'hui pour beaucoup à l'économie de Terre-Neuve-et-Labrador?|Le pétrole et le gaz extracôtiers|Le blé|La fabrication d'automobiles|Les diamants|Le pétrole et le gaz extracôtiers contribuent de façon substantielle à l'économie.
 mc|regions|2|Quelle province, fondée par les loyalistes, possède le réseau fluvial de la rivière Saint-Jean?|Le Nouveau-Brunswick|La Nouvelle-Écosse|Le Québec|L'Île-du-Prince-Édouard|Le Nouveau-Brunswick a le deuxième réseau fluvial en importance de la côte atlantique.
 mc|regions|2|Quel est le principal centre acadien du Nouveau-Brunswick?|Moncton|Saint John|Fredericton|Halifax|Moncton est le principal centre francophone acadien.
 mc|regions|2|Quelle est la plus grande ville et le principal port du Nouveau-Brunswick?|Saint John|Moncton|Fredericton|Bathurst|Saint John est la plus grande ville, le principal port et un centre manufacturier.
 mc|regions|2|Quelle part de la population du Nouveau-Brunswick vit et travaille en français?|Environ un tiers|Environ un dixième|Environ la moitié|Presque tous|Environ le tiers de la population vit en français.~
-mc|regions|2|Quelle est la plus petite province?|L'Île-du-Prince-Édouard|La Nouvelle-Écosse|Le Nouveau-Brunswick|Terre-Neuve-et-Labrador|L'Î.-P.-É. est la plus petite province.
 mc|regions|2|Pour quelle culture l'Î.-P.-É. est-elle surtout connue?|Les pommes de terre|Le blé|Le canola|Le raisin|L'Î.-P.-É. est connue pour son sol rouge et ses pommes de terre.
-mc|regions|2|Qu'est-ce qui relie l'Î.-P.-É. au continent?|Le pont de la Confédération|Le canal Rideau|L'Arche de la paix|Seulement la Transcanadienne|C'est l'un des plus longs ponts continus à travées multiples du monde.
 mc|regions|2|Qui a écrit Anne... la maison aux pignons verts?|Lucy Maud Montgomery|Pauline Johnson|Margaret Laurence|Stephen Leacock|L'histoire se déroule à l'Î.-P.-É.
 mc|regions|2|Quelle province est appelée le berceau de la Confédération?|L'Île-du-Prince-Édouard|Le Québec|L'Ontario|La Nouvelle-Écosse|La Conférence de Charlottetown de 1864 explique ce surnom de l'Î.-P.-É.
 mc|regions|2|Quelle province de l'Atlantique est la plus peuplée?|La Nouvelle-Écosse|Le Nouveau-Brunswick|Terre-Neuve-et-Labrador|L'Île-du-Prince-Édouard|La Nouvelle-Écosse est la province de l'Atlantique la plus peuplée.~
@@ -96,7 +87,6 @@ mc|regions|2|Montréal est la deuxième ville francophone du monde après quelle
 mc|regions|2|Quelle est la deuxième plus grande ville du Canada?|Montréal|Vancouver|Ottawa|Calgary|Montréal est la deuxième ville du pays et est réputée pour sa diversité.~
 mc|regions|2|Quelle est la plus grande ville et le principal centre financier du Canada?|Toronto|Montréal|Ottawa|Vancouver|Toronto est la plus grande ville et le principal centre financier.
 mc|regions|2|Quelle part des Canadiens vivent en Ontario?|Plus du tiers|Environ un dixième|Environ la moitié|Environ un quart|L'Ontario compte plus de 12 millions d'habitants.~
-mc|regions|2|Quel est le plus grand lac d'eau douce du monde, situé entre l'Ontario et les États-Unis?|Le lac Supérieur|Le lac Érié|Le lac Huron|Le lac Ontario|Le lac Supérieur est le plus grand lac d'eau douce du monde.
 mc|regions|3|Quel Grand Lac se trouve entièrement aux États-Unis?|Le lac Michigan|Le lac Huron|Le lac Érié|Le lac Ontario|Le lac Michigan se trouve seulement aux États-Unis.
 mc|regions|2|Quelle région de l'Ontario est connue pour ses vignobles et ses fruits?|Niagara|Muskoka|Algonquin|Windsor|Niagara est connue pour ses vignobles, ses vins et ses fruits.
 mc|regions|2|Comment est le climat des Prairies?|Surtout sec, avec des hivers froids et des étés chauds|Doux et humide toute l'année|Tropical|Frais et humide toute l'année|Les Prairies sont surtout sèches.
@@ -109,7 +99,6 @@ mc|regions|3|De quels deux minéraux la Saskatchewan possède-t-elle les plus ri
 mc|regions|2|Quelle ville abrite l'académie de formation de la GRC?|Regina|Edmonton|Winnipeg|Ottawa|Regina abrite l'académie de formation de la GRC.
 mc|regions|2|Quelle est la plus grande ville de la Saskatchewan?|Saskatoon|Regina|Moose Jaw|Prince Albert|Saskatoon est la plus grande ville.
 mc|regions|2|Qui a donné son nom à l'Alberta et au lac Louise?|La princesse Louise Caroline Alberta|La reine Victoria|La reine Élisabeth Ire|Lord Strathcona|Elle était la quatrième fille de la reine Victoria.
-mc|regions|2|Quand le parc national Banff a-t-il été créé?|1885|1867|1905|1949|Le parc Banff a été créé en 1885.
 mc|regions|2|Que contiennent les Badlands de l'Alberta?|De riches gisements de fossiles préhistoriques|Des mines de diamants|Des champs de blé|Des barrages hydroélectriques|Ils renferment certains des plus riches gisements de dinosaures au monde.
 mc|regions|2|Quelle province est le plus grand producteur de pétrole et de gaz?|L'Alberta|La Saskatchewan|La Colombie-Britannique|Terre-Neuve-et-Labrador|L'Alberta est en tête, avec les sables bitumineux du Nord.
 mc|regions|2|Pour quoi l'industrie forestière de la C.-B., la plus précieuse du Canada, est-elle connue?|Le bois d'oeuvre, le papier journal et les pâtes et papiers|Le blé|La potasse|La morue|Environ la moitié des produits de la C.-B. sont des produits forestiers.
@@ -203,7 +192,6 @@ tf|history|2|Les loyalistes étaient des gens qui appuyaient la Révolution amé
 tf|history|2|Lord Durham a recommandé un gouvernement responsable.|T|Il a recommandé de réunir les Canadas et de leur accorder un gouvernement responsable.
 tf|history|2|L'Acte de Québec de 1774 permettait aux catholiques d'occuper des charges publiques.|T|Cela n'était pas alors permis en Grande-Bretagne.
 tf|history|2|Le Dominion du Canada a été créé par une guerre.|F|Il a été créé par entente et par l'Acte de l'Amérique du Nord britannique.
-tf|history|2|John A. Macdonald a été le premier premier ministre du Canada.|T|Il est entré en fonction en 1867.
 tf|history|2|Le drapeau de la Compagnie de la Baie d'Hudson a flotté sur l'Ouest canadien pendant 200 ans avant la Confédération.|T|Le guide le mentionne au sujet du fort Garry, en 1863.
 mc|modern|2|Quelle guerre a commencé en 1939 quand l'Allemagne a envahi la Pologne?|La Seconde Guerre mondiale|La Première Guerre mondiale|La guerre de Corée|La guerre froide|Le Canada s'est joint à ses alliés démocratiques.
 mc|modern|2|Combien de soldats canadiens ont pris d'assaut la plage Juno le jour J?|15 000|1 500|150 000|500|La plage Juno a été un grand exploit national.
@@ -259,9 +247,7 @@ tf|modern|2|L'assurance-chômage s'appelle maintenant l'assurance-emploi.|T|Elle
 tf|modern|2|La plupart des Canadiens d'origine asiatique ont obtenu le droit de vote après 1948.|T|Les Canadiens d'origine japonaise ont été les derniers, en 1948.
 tf|modern|2|Le Canada n'a jamais participé à des missions de maintien de la paix de l'ONU.|F|Il a participé à de nombreuses missions.
 mc|gov|2|Quels sont les trois faits clés du système de gouvernement du Canada?|État fédéral, démocratie parlementaire et monarchie constitutionnelle|République, dictature et fédération|Empire, colonie et union|Confédération, empire et république|Ce sont les trois faits clés.
-mc|gov|2|Qui est le chef du gouvernement du Canada?|Le premier ministre|Le souverain|Le gouverneur général|Le juge en chef|Le premier ministre dirige le gouvernement du pays.
 mc|gov|2|Quelle est la durée habituelle du mandat d'un gouverneur général?|Environ cinq ans|Un an|Deux ans|Dix ans|Le mandat habituel est de cinq ans.
-mc|gov|2|Qui représente le gouvernement fédéral dans les territoires?|Le commissaire|Le premier ministre territorial|Le lieutenant-gouverneur|Le maire|Le commissaire joue un rôle cérémoniel.
 mc|gov|2|Combien de temps un sénateur peut-il siéger?|Jusqu'à 75 ans|Quatre ans|Dix ans|À vie|Les sénateurs siègent jusqu'à l'âge de 75 ans.
 mc|gov|2|Qui nomme les sénateurs?|Le gouverneur général sur avis du premier ministre|Les électeurs|Les provinces|La Cour suprême|Ils sont nommés, pas élus.
 mc|gov|3|Qui accorde la sanction royale?|Le gouverneur général au nom du souverain|Le premier ministre|Le président de la Chambre|Le juge en chef|C'est la dernière étape.
@@ -270,7 +256,6 @@ mc|gov|3|Quelle est la première étape pour qu'un projet de loi devienne loi?|L
 mc|gov|3|Que se passe-t-il à l'étape du comité?|Les membres étudient le projet de loi article par article|Les membres débattent et votent|Le projet de loi reçoit la sanction royale|Le Sénat l'examine|Elle suit la deuxième lecture.
 mc|gov|2|Quel ordre de gouvernement est responsable de la défense nationale?|Le gouvernement fédéral|Les provinces|Les municipalités|Les tribunaux|La défense est une responsabilité fédérale.
 mc|gov|2|Laquelle est une responsabilité provinciale?|L'éducation|La citoyenneté|La monnaie|La défense|Les provinces s'occupent de l'éducation et de la santé.
-mc|gov|2|Quelles responsabilités le gouvernement fédéral et les provinces se partagent-ils?|L'agriculture et l'immigration|La défense et la politique étrangère|L'éducation et la santé|Les routes et le déneigement|Elles sont partagées.
 mc|gov|2|Qui est responsable du gouvernement municipal?|Les provinces|Le gouvernement fédéral|Le souverain|Le Sénat|Les provinces s'occupent des gouvernements municipaux.
 mc|gov|2|Quels services sont généralement municipaux?|Le déneigement, la collecte des ordures et le transport en commun|La défense et la monnaie|Le droit criminel et la citoyenneté|La politique étrangère|Les municipalités offrent les services locaux.
 mc|gov|2|Qui dirige le gouvernement d'une province?|Le premier ministre provincial|Le maire|Le lieutenant-gouverneur|Le commissaire|Il joue un rôle semblable à celui du premier ministre.
@@ -278,7 +263,6 @@ mc|gov|3|Qui dirige une municipalité?|Le maire ou le préfet|Le premier ministr
 mc|gov|3|Comment appelle-t-on les membres de l'Assemblée nationale du Québec?|Des députés de l'Assemblée nationale (MNA)|Des MPP|Des MLA|Des MHA|Ce sont les membres de l'Assemblée nationale.
 mc|gov|3|Comment appelle-t-on les membres du Parlement provincial de l'Ontario?|Des députés provinciaux (MPP)|Des MNA|Des MLA|Des MHA|L'Ontario utilise le titre MPP.
 mc|gov|3|Comment appelle-t-on les membres de la House of Assembly?|Des MHA|Des MPP|Des MLA|Des MNA|Terre-Neuve-et-Labrador et la Nouvelle-Écosse utilisent MHA.
-mc|gov|3|Quels trois pouvoirs travaillent ensemble dans une tension créatrice?|Exécutif, législatif et judiciaire|Fédéral, provincial et municipal|Sénat, Communes et Couronne|Police, tribunaux et prisons|Ils aident à protéger les droits et libertés.
 mc|gov|2|Que signifie « la confiance de la Chambre »?|Les ministres doivent conserver l'appui de la majorité des députés|Les députés doivent aimer le premier ministre|Le Sénat approuve le budget|Les électeurs appuient le Parlement|S'il est défait lors d'un vote de défiance, le gouvernement doit démissionner.
 mc|elect|2|Quel organisme neutre du Parlement produit les listes électorales fédérales?|Élections Canada|La GRC|Le Sénat|Statistique Canada|Il tient le Registre national des électeurs.
 mc|gov|2|À combien d'autres pays du Commonwealth le souverain relie-t-il le Canada?|53|10|100|20|À titre de chef du Commonwealth, le souverain relie le Canada à 53 autres nations.~
@@ -290,10 +274,8 @@ mc|elect|1|Quel âge faut-il avoir pour voter à une élection fédérale?|18 an
 mc|elect|2|Quelles sont les trois conditions pour voter à l'échelon fédéral?|Être citoyen, avoir au moins 18 ans et figurer sur la liste électorale|Être résident, contribuable et avoir 21 ans|Être né au Canada, avoir 25 ans et avoir un emploi|Être citoyen, avoir 21 ans et être propriétaire|La liste électorale est produite par Élections Canada.
 mc|elect|2|Quel jour les élections fédérales sont-elles prévues?|Le troisième lundi d'octobre tous les quatre ans|Le premier lundi de mai|Le 1er juillet|N'importe quel jour choisi par le premier ministre|Selon la loi, aux quatre ans.~
 mc|elect|2|Comment appelle-t-on aussi les membres de la Chambre des communes?|Députés ou membres du Parlement|Sénateurs|Premiers ministres provinciaux|Gouverneurs|Ils sont élus par les électeurs.
-mc|elect|2|Combien de circonscriptions électorales le Canada compte-t-il?|308|100|500|308 000|Chacune élit un député.~
 mc|elect|2|Quel est un autre mot pour circonscription électorale?|Comté|Province|Région|Division|On dit circonscriptions ou comtés.
 mc|elect|2|Qui devient le député d'une circonscription?|Le candidat qui obtient le plus de votes|Le chef du parti|Le plus âgé des candidats|N'importe qui ayant la majorité des électeurs|Le gagnant prend le siège.
-mc|elect|2|Qui peut se présenter comme candidat à une élection fédérale?|Les citoyens canadiens de 18 ans ou plus|Toute personne qui vit au Canada|Seulement les avocats|Seulement les députés|Les citoyens peuvent se présenter s'ils ont 18 ans ou plus.
 mc|elect|2|Que signifie le scrutin secret?|Personne ne peut vous regarder voter ni exiger de savoir pour qui vous avez voté|Seule votre famille peut voir|Votre patron doit voir|La police voit|La loi garantit ce droit.
 mc|elect|2|Qui invite le chef du parti ayant le plus de sièges à former le gouvernement?|Le gouverneur général|Le juge en chef|Le Sénat|Le président de la Chambre|Le chef devient alors premier ministre.
 mc|elect|2|Qu'est-ce qu'un gouvernement majoritaire?|Le parti détient au moins la moitié des sièges|Le parti a moins de la moitié des sièges|Deux partis gouvernent ensemble|Le Sénat le contrôle|C'est le contraire d'un gouvernement minoritaire.
@@ -304,9 +286,6 @@ mc|elect|2|Qui choisit les ministres de la Couronne?|Le premier ministre|Le gouv
 mc|elect|2|Quel rôle les ministres du Cabinet jouent-ils?|Ils dirigent les ministères fédéraux|Ils nomment les juges|Ils président le Sénat|Ils représentent le souverain|Ils préparent le budget et proposent la plupart des nouvelles lois.
 mc|elect|2|Qu'envoie-t-on aux électeurs une fois les élections déclenchées?|Une carte d'information de l'électeur|Un passeport|Un bulletin de vote par la poste|Un formulaire d'impôt|Elle indique quand et où voter.
 mc|elect|2|Que faire si vous ne recevez pas de carte d'information de l'électeur?|Appeler votre bureau local d'Élections Canada|Ne pas voter|Attendre la prochaine élection|Appeler la GRC|Vous pouvez aussi être ajouté à la liste électorale le jour du scrutin.
-mc|elect|2|Que pouvez-vous faire si vous ne pouvez pas voter le jour du scrutin?|Voter par anticipation ou par bulletin spécial|Voter par téléphone|Voter à la banque|Ne pas voter|Les dates et les lieux sont sur votre carte.
-mc|elect|2|Que devez-vous apporter au bureau de vote?|Votre carte et une preuve d'identité et d'adresse|Seulement votre passeport|Seulement votre certificat de naissance|Rien|Ces pièces montrent que vous êtes admissible.
-mc|elect|2|Comment marque-t-on le bulletin de vote?|Un X dans le cercle à côté du candidat|Une coche dans une case|Une signature|Un cercle autour du candidat|On met un X dans le cercle.
 mc|elect|3|Que se passe-t-il après avoir marqué le bulletin?|Vous le pliez et le remettez au scrutateur|Vous le postez|Vous le gardez|Vous le publiez en ligne|Le scrutateur déchire le numéro du bulletin.
 mc|elect|2|Où peut-on voir les résultats des élections fédérales?|À la télévision ou sur le site d'Élections Canada|Seulement dans les journaux|Seulement à la radio|Seulement en personne|Ils sont rendus publics après le dépouillement.
 mc|elect|3|Quels autres dirigeants les Premières Nations ont-elles?|Des chefs de bande et des conseillers|Des lieutenants-gouverneurs|Des premiers ministres|Des commissaires|Ils assurent des services dans les réserves.
@@ -326,15 +305,11 @@ mc|justice|2|Que pouvez-vous faire si vous ne pouvez pas payer un avocat?|Recour
 mc|justice|2|À quoi servent les prisons?|À punir les criminels et à dissuader le crime|À faire les lois|À entendre les causes|À nommer les juges|Les prisons jouent un rôle essentiel.
 tf|justice|1|Au Canada, une personne est considérée coupable jusqu'à preuve du contraire.|F|Toute personne est innocente jusqu'à preuve du contraire.
 tf|justice|2|On peut interroger la police sur sa conduite au Canada.|T|La plupart des forces ont une procédure pour entendre les plaintes.
-tf|justice|2|La GRC fait respecter les lois fédérales partout au Canada.|T|Elle sert aussi de police provinciale dans la plupart des provinces.
 mc|rights|2|Qu'a ajouté à la Constitution la modification de 1982?|La Charte canadienne des droits et libertés|L'Acte de Québec|La Proclamation royale|La Loi sur les langues officielles|La Constitution a été modifiée en 1982.
 mc|rights|3|Quels mots ouvrent la Charte?|Le Canada est fondé sur des principes qui reconnaissent la suprématie de Dieu et la primauté du droit|Nous, le peuple|Tous les hommes sont créés égaux|Paix, ordre et bon gouvernement|Le préambule souligne la dignité de la personne.
 mc|rights|2|Quel droit de la Charte permet aux Canadiens de travailler n'importe où au Canada?|La liberté de circulation et d'établissement|Les droits linguistiques|Les droits des Autochtones|L'habeas corpus|Les Canadiens peuvent vivre et travailler où ils veulent.
 mc|rights|2|Quel droit de la Charte porte sur l'égalité du français et de l'anglais au Parlement?|Les droits linguistiques officiels|La liberté de circulation|Le multiculturalisme|La liberté de réunion|Le français et l'anglais ont un statut égal.
 mc|rights|2|Quelle caractéristique fondamentale du patrimoine et de l'identité canadiens la Charte reconnaît-elle?|Le multiculturalisme|L'impérialisme|La monarchie seulement|L'isolement|Les Canadiens respectent le pluralisme.
-mc|rights|3|Que dit la Charte au sujet des peuples autochtones?|Les droits de la Charte ne portent pas atteinte à leurs droits issus de traités ou autres|Ils ne sont pas couverts|Ils doivent renoncer à leurs droits issus de traités|Ils ont les mêmes droits que les visiteurs|Leurs droits sont protégés.
-mc|rights|2|Le service militaire est-il obligatoire au Canada?|Non, il n'y a pas de service militaire obligatoire|Oui, pour tous les adultes|Oui, pour les hommes seulement|Oui, pendant deux ans|Servir dans les Forces canadiennes est volontaire.
-mc|rights|2|Quel programme permet aux jeunes d'apprendre la discipline et la responsabilité?|Les cadets|Les scouts|Les Rangers|La réserve|Les cadets enseignent la discipline et des compétences.
 mc|rights|2|Lequel de ces moyens permet de servir sa collectivité?|La marine, la milice et la réserve aérienne à temps partiel|Le service obligatoire|Les rassemblements politiques|Garde-frontière|On peut aussi servir à la Garde côtière ou dans les services d'urgence.
 mc|rights|2|Quelle responsabilité est liée au devoir de juré?|Il est obligatoire légalement quand on est appelé|Il est facultatif|Il est bien payé|Il est réservé aux avocats|C'est un privilège et un devoir légal.
 mc|rights|2|À quoi le guide dit-il que le travail contribue?|À la dignité personnelle, au respect de soi et à la prospérité|À la richesse seulement|À l'intimité|À la célébrité|Le travail contribue à la prospérité du Canada.
@@ -359,7 +334,6 @@ mc|who|2|En quelle année Ottawa a-t-il présenté officiellement des excuses au
 mc|who|3|Quel roi a garanti les droits territoriaux par la Proclamation royale de 1763?|Le roi George III|Le roi Charles II|Le roi François Ier|Le roi Louis XIV|Elle a posé les bases des traités.
 tf|who|2|Les Inuits vivent surtout dans les Prairies.|F|Ils vivent dans l'Arctique.
 tf|who|2|Le français est l'une des langues fondatrices du Canada.|T|L'anglais et le français définissent la réalité quotidienne de la plupart des gens.
-tf|who|2|La plupart des Canadiens d'aujourd'hui sont nés à l'étranger.|F|La majorité sont nés au Canada.
 mc|apply|2|Quel âge faut-il avoir pour passer le test de connaissances?|De 18 à 54 ans|55 ans et plus|Moins de 18 ans|N'importe quel âge|Les 55 ans et plus en sont dispensés.
 mc|apply|2|Qui devriez-vous demander pour vous aider à vous exercer à répondre aux questions?|Un ami ou un membre de la famille|La police|Le premier ministre|Une banque|Le guide le recommande.
 mc|apply|2|Quel service gouvernemental pour les nouveaux arrivants est gratuit?|Les cours d'anglais ou de français|Les passeports|Les permis de conduire|Les certificats de citoyenneté|Le gouvernement offre gratuitement des cours de langue.
