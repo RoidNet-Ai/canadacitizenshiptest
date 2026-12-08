@@ -13,6 +13,7 @@ import '../../core/i18n/tr.dart';
 import '../../core/purchases/purchases.dart';
 import '../../core/services/reminder_service.dart';
 
+import '../../core/widgets/roidnet_settings_section.dart';
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
 
@@ -282,6 +283,8 @@ class SettingsPage extends ConsumerWidget {
             },
             child: Text(tr('Reset progress')),
           ),
+          const SizedBox(height: 12),
+          RoidnetSettingsSection(skip: {'privacy', 'rate', 'share', 'terms'}),
         ],
       ),
     );
