@@ -39,4 +39,25 @@ class AppConfig {
   static const String oathUrl =
       'https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/oath-citizenship.html';
   static const String electionsUrl = 'https://www.elections.ca';
+
+  // Standard RoidNet settings/contact config (skills: roidnet-standards)
+  static const bool isReligiousApp = false;
+  static const String feedbackCollection = 'feedback';
+  static String get iqraUrl =>
+      'https://roidnet.com/links/iqra.html?utm_source=$packageSuffix';
+  static String get ourAppsUrl =>
+      'https://roidnet.com/links/apps.html?utm_source=$packageSuffix';
+  static String get whatsappChannelUrl =>
+      'https://roidnet.com/l/wa-channel/?utm_source=$packageSuffix';
+  static const String roidnetUrl = 'https://roidnet.com/';
+  static const String whatsappNumber = '+963933025098';
+  static const String contactPhone = '+963 933 025 098';
+  static String getWhatsappUrl(String languageCode) {
+    final isArabic = languageCode == 'ar';
+    final appName = isArabic ? appName : appName;
+    final message = isArabic
+        ? 'السلام عليكم، أنا قادم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
+        : 'Hello, I am coming from ($appName) app and I want to inquire about custom app development services.';
+    return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
+  }
 }
