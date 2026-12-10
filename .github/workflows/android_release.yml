@@ -188,9 +188,9 @@ jobs:
             exit 1
           fi
           CAPTION="Canadian Citizenship Test Prep
-الحجم ٢٥٫١ ميغابايت
-الأسئلة بالإنجليزية والفرنسية
-افتح اختبار وكمّله وشوف شاشة النتيجة"
+          الحجم ٢٥٫١ ميغابايت
+          الأسئلة بالإنجليزية والفرنسية
+          افتح اختبار وكمّله وشوف شاشة النتيجة"
           python .github/scripts/send_to_telegram.py "$APK_PATH" "$CAPTION"
 
       # --- Notify on build FAILURE (short message, no logs) ---
