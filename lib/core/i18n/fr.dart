@@ -1,7 +1,7 @@
 // ignore_for_file: prefer_single_quotes
 /// French UI strings, keyed by the English source text.
 const Map<String, String> frStrings = {
-  "True or false?": "Vrai ou faux?",
+  "True or false?": "Vrai ou faux ?",
   "Correct": "Bonne réponse",
   "Not quite": "Pas tout à fait",
   "Answer: ": "Réponse : ",
@@ -51,7 +51,7 @@ const Map<String, String> frStrings = {
   "Contact support": "Contacter l'assistance",
   "About and sources": "À propos et sources",
   "Data": "Données",
-  "Reset all progress?": "Réinitialiser toute la progression?",
+  "Reset all progress?": "Réinitialiser toute la progression ?",
   "This clears answers, streaks and test history on this device.": "Cela efface les réponses, les séries et l'historique des tests sur cet appareil.",
   "Cancel": "Annuler",
   "Reset": "Réinitialiser",
@@ -89,7 +89,7 @@ const Map<String, String> frStrings = {
   "Not quite. Years are shown above.":
       "Pas tout à fait. Les années sont affichées ci-dessus.",
   "Next round": "Série suivante",
-  "Leave the test?": "Quitter le test?",
+  "Leave the test?": "Quitter le test ?",
   "Your answers in this attempt will be lost.":
       "Vos réponses de cette tentative seront perdues.",
   "Keep going": "Continuer",
@@ -119,7 +119,7 @@ const Map<String, String> frStrings = {
   "Flip through key facts by chapter": "Feuilletez les faits clés par chapitre",
   "Official links and non-affiliation": "Liens officiels et non-affiliation",
   "Score {a} / {b}": "Score {a} / {b}",
-  "What is the capital of {name}?": "Quelle est la capitale de : {name}?",
+  "What is the capital of {name}?": "Quelle est la capitale de : {name} ?",
   "Tap {name}": "Touchez : {name}",
   "Correct. Joined in {y}.":
       "Bonne réponse. Entrée dans la Confédération en {y}.",
