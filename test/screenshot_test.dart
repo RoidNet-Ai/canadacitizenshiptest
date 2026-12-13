@@ -7,6 +7,7 @@ import 'dart:math';
 import 'dart:ui' as ui;
 
 import 'package:canada_citizenship_test/app.dart';
+import 'package:canada_citizenship_test/core/data/chapters.dart';
 import 'package:canada_citizenship_test/core/data/models.dart';
 import 'package:canada_citizenship_test/core/engine/leitner.dart';
 import 'package:canada_citizenship_test/core/i18n/tr.dart';
@@ -189,10 +190,17 @@ void main() {
       await _save(t, 'explore$sfx');
       if (dark) return;
 
-      final qs = c.inChapter('gov').take(5).toList();
+      // The quiz header is the chapter's own title in the app language. A
+      // hardcoded English/French pair printed English in the other six
+      // interface languages this app publishes. The guide's longest chapter
+      // titles truncate in the bar, so the frame uses the chapter whose own
+      // title fits, with that chapter's questions.
+      Lang.code = _lang;
+      final shotChapter = chapters.reduce((a, b) => b.title.length < a.title.length ? b : a);
+      final qs = c.inChapter(shotChapter.id).take(5).toList();
       r().push(
         '/quiz',
-        extra: QuizConfig(title: _lang == 'fr' ? 'Gouvernement' : 'Government', questions: qs),
+        extra: QuizConfig(title: shotChapter.title, questions: qs),
       );
       await _settle(t);
       final opts = find.byType(InkWell);
