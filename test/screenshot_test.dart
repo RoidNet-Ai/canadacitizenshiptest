@@ -57,11 +57,12 @@ Future<void> _loadFonts() async {
       ),
     );
   await i.load();
-  // Non-Latin captures: load Noto fonts fetched to /tmp/nf (not committed).
+  // Non-Latin captures: the Noto fonts are committed beside the other test
+  // fonts, so a clean checkout can regenerate every locale it ships.
   const noto = ['NotoSansSC', 'NotoSansDevanagari', 'NotoSansGurmukhi', 'NotoSansArabic', 'NotoNastaliqUrdu'];
   final used = <String>[];
   for (final n in noto) {
-    final file = File('/tmp/nf/$n.ttf');
+    final file = File('test/fonts/noto/$n.ttf');
     if (!file.existsSync()) continue;
     final l = FontLoader(n)
       ..addFont(Future.value(ByteData.sublistView(file.readAsBytesSync())));
