@@ -9,9 +9,7 @@
 		<key>NSAllowsArbitraryLoads</key>
 		<true/>
 	</dict>
-	<key>NSUserTrackingUsageDescription</key>
-	<string>Used to show you ads that match your interests and to measure how those ads perform.</string>
-	<key>SKAdNetworkItems</key>
+<key>SKAdNetworkItems</key>
 	<array>
 	  <!-- Google -->
 	  <dict><key>SKAdNetworkIdentifier</key><string>cstr6suwn9.skadnetwork</string></dict>
