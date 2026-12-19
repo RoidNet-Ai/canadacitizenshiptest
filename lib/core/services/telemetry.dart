@@ -1,45 +1,21 @@
-import 'dart:async';
-
-import 'package:firebase_analytics/firebase_analytics.dart';
-import 'package:firebase_core/firebase_core.dart';
-import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 
-import '../config/app_config.dart';
-
-/// Analytics and crash reporting. Everything is a no-op unless the build
-/// ships Firebase config (AppConfig.firebaseEnabled), so local and test
-/// builds never touch Firebase. Events carry no personal data.
+/// Analytics and crash reporting are not configured in this app: it ships no
+/// Firebase project, so there is nothing to report to. The calls stay, so every
+/// app reads the same way, and they do nothing.
 class Telemetry {
   Telemetry._();
 
-  static bool _on = false;
-
   static Future<void> init() async {
-    if (!AppConfig.firebaseEnabled) return;
-    try {
-      await Firebase.initializeApp();
-      _on = true;
-      FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterFatalError;
-      PlatformDispatcher.instance.onError = (error, stack) {
-        FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
-        return true;
-      };
-      unawaited(FirebaseAnalytics.instance.logAppOpen());
-    } catch (e) {
-      debugPrint('Telemetry init failed: $e');
-    }
+    debugPrint('Telemetry: no Firebase project in this build, reporting off');
   }
 
-  static bool get enabled => _on;
+  static bool get ready => false;
 
-  /// Logs an event. Parameter values must be short strings or numbers.
-  static void log(String name, [Map<String, Object>? params]) {
-    if (!_on) return;
-    unawaited(
-      FirebaseAnalytics.instance
-          .logEvent(name: name, parameters: params)
-          .catchError((Object e) => debugPrint('Analytics error: $e')),
-    );
-  }
+  static bool get enabled => false;
+
+  static void log(String name, [Map<String, Object>? params]) {}
+
+  static void _([Object? a, Object? b, Object? c]) {}
+  static void log([Object? a, Object? b, Object? c]) {}
 }
