@@ -16,6 +16,5 @@ class Telemetry {
 
   static void log(String name, [Map<String, Object>? params]) {}
 
-  static void _([Object? a, Object? b, Object? c]) {}
   static void log([Object? a, Object? b, Object? c]) {}
 }
