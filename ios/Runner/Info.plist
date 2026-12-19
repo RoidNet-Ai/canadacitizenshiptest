@@ -125,7 +125,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>GADApplicationIdentifier</key>
-	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<string>$(ADMOB_APP_ID)</string>
 	<key>CFBundleName</key>
 	<string>CitizenPrep</string>
 	<key>CFBundlePackageType</key>

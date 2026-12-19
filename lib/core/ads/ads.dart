@@ -66,7 +66,7 @@ class AdService {
     if (!ready || interstitialId.isEmpty || _interstitial != null) return;
     InterstitialAd.load(
       adUnitId: interstitialId,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       adLoadCallback: InterstitialAdLoadCallback(
         onAdLoaded: (ad) => _interstitial = ad,
         onAdFailedToLoad: (e) =>
@@ -144,7 +144,7 @@ class _AdBannerState extends ConsumerState<AdBanner> {
     _ad = BannerAd(
       adUnitId: AdService.bannerId,
       size: AdSize.banner,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       listener: BannerAdListener(
         onAdLoaded: (_) => mounted ? setState(() {}) : null,
         onAdFailedToLoad: (ad, _) {
