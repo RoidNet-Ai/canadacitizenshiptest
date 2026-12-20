@@ -1,0 +1,51 @@
+name: Store screenshots (capture + frames)
+
+# One dispatch produces every language the app ships. Before this workflow the
+# harness had no caller at all: the sets in store/ were made by hand, so
+# nothing refreshed them and the harness's SHOT_LANG default (en) meant a
+# hand-run produced English whatever the app ships.
+on:
+  workflow_dispatch:
+    inputs:
+      langs:
+        description: "space-separated; empty means every UI language"
+        required: false
+        default: ""
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Capture and frame every language
+        run: |
+          set -e
+          LANGS="${{ inputs.langs }}"
+          if [ -z "$LANGS" ]; then LANGS="en fr zh hi ar ur pa tl"; fi
+          echo "languages: $LANGS"
+          for LANG in $LANGS; do
+            echo "::group::capture $LANG"
+            flutter test test/screenshot_test.dart --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
+            grep -q "store shots: lang=$LANG frames=12" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report twelve frames for lang=$LANG"
+              exit 1
+            }
+            echo "::endgroup::"
+            echo "::group::frame $LANG"
+            python3 tools/build_frames.py $LANG
+            echo "::endgroup::"
+          done
+          echo "framed languages: $(ls -d store/*/apple store/apple 2>/dev/null | wc -l)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: canadacitizenshiptest-store
+          path: |
+            /tmp/storeshots*
+            store/

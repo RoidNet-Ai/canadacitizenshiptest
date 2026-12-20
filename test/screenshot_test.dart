@@ -29,6 +29,10 @@ final _now = DateTime(2026, 11, 26, 9);
 const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
 final _dir = _lang == 'en' ? '/tmp/storeshots' : '/tmp/storeshots_$_lang';
 
+/// Frames this run wrote. Printed at the end, so a run that drew one
+/// language or stopped halfway cannot read as a complete set.
+var _frames = 0;
+
 Future<void> _loadFonts() async {
   final f = FontLoader('Roboto')
     ..addFont(
@@ -134,6 +138,7 @@ Future<void> _save(WidgetTester t, String name) async {
     File('$_dir/$name.png').writeAsBytesSync(bytes!.buffer.asUint8List());
     img.dispose();
   });
+  _frames++;
 }
 
 void main() {
@@ -282,6 +287,14 @@ void main() {
       r().go('/path');
       await _settle(t);
       await _save(t, 'path_dark');
+
+      print('store shots: lang=$_lang frames=$_frames dir=$_dir');
+      // Twelve frames a language: the ten the store frames are cut from plus
+      // the two dark-theme screens. A run that writes fewer has stopped early
+      // and must not read as a complete set.
+      expect(_frames, 12,
+          reason: 'the capture wrote $_frames frames for lang=$_lang, not 12: '
+              'a short run must not read as a complete set');
     });
   }
 }
