@@ -100,23 +100,25 @@ class HomePage extends ConsumerWidget {
                                   : tr('Today\'s goal'),
                               style: text.titleLarge,
                             ),
-                            const SizedBox(height: 4),
-                            Row(
-                              children: [
-                                Icon(
-                                  Icons.local_fire_department_rounded,
-                                  size: 18,
-                                  color: AppColors.gold(context),
-                                ),
-                                const SizedBox(width: 4),
-                                Text(
-                                  tr('{n} day streak', {
-                                    'n': progress.streak(today),
-                                  }),
-                                  style: text.labelLarge,
-                                ),
-                              ],
-                            ),
+                            if (progress.streak(today) > 0) ...[
+                              const SizedBox(height: 4),
+                              Row(
+                                children: [
+                                  Icon(
+                                    Icons.local_fire_department_rounded,
+                                    size: 18,
+                                    color: AppColors.gold(context),
+                                  ),
+                                  const SizedBox(width: 4),
+                                  Text(
+                                    tr('{n} day streak', {
+                                      'n': progress.streak(today),
+                                    }),
+                                    style: text.labelLarge,
+                                  ),
+                                ],
+                              ),
+                            ],
                             if (daysLeft != null && daysLeft >= 0) ...[
                               const SizedBox(height: 4),
                               Text(
