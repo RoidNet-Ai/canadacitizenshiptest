@@ -23,7 +23,7 @@ class AdConfig {
   static const Duration interstitialMinGap = Duration(minutes: 3);
 
   /// True only when a real unit id is configured for this build.
-  /// No test id is ever used as a fallback: without a real unit the app
-  /// shows no ads at all.
+  /// No test id is ever used as a fallback: without a real unit id every
+  /// placement stays off and advertising is switched off entirely.
   static bool get isConfigured => bannerAndroid.isNotEmpty || bannerIos.isNotEmpty;
 }

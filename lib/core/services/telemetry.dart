@@ -15,6 +15,4 @@ class Telemetry {
   static bool get enabled => false;
 
   static void log(String name, [Map<String, Object>? params]) {}
-
-  static void log([Object? a, Object? b, Object? c]) {}
 }
