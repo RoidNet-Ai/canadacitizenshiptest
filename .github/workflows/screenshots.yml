@@ -27,7 +27,7 @@ jobs:
         run: |
           set -e
           LANGS="${{ inputs.langs }}"
-          if [ -z "$LANGS" ]; then LANGS="en fr zh hi ar ur pa tl"; fi
+          if [ -z "$LANGS" ]; then LANGS="$(bash tool/app_langs.sh)"; fi
           echo "languages: $LANGS"
           for LANG in $LANGS; do
             echo "::group::capture $LANG"
