@@ -82,13 +82,13 @@ class _GlossaryPageState extends ConsumerState<GlossaryPage> {
                     final t = shown[i];
                     return ListTile(
                       contentPadding: EdgeInsets.zero,
-                      title: Text(
+                      title: Directionality(textDirection: TextDirection.ltr, child: Text(
                         t.term,
                         style: Theme.of(context).textTheme.titleMedium,
-                      ),
+                      )),
                       subtitle: Padding(
                         padding: const EdgeInsets.only(top: 4),
-                        child: Text(t.definition),
+                        child: Directionality(textDirection: TextDirection.ltr, child: Text(t.definition)),
                       ),
                       trailing: IconButton(
                         tooltip: tr('Read aloud'),

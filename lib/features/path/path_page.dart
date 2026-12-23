@@ -151,7 +151,7 @@ class ChapterPage extends ConsumerWidget {
                                 ?.copyWith(fontWeight: FontWeight.w700),
                           ),
                           const SizedBox(height: 6),
-                          Text(f.body, style: const TextStyle(height: 1.4)),
+                          Directionality(textDirection: TextDirection.ltr, child: Text(f.body, style: const TextStyle(height: 1.4))),
                         ],
                       ),
                     ),

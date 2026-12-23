@@ -48,14 +48,14 @@ class _CardsPageState extends ConsumerState<CardsPage> {
                             children: [
                               ChapterChip(f.chapter),
                               const SizedBox(height: 20),
-                              Text(
+                              Directionality(textDirection: TextDirection.ltr, child: Text(
                                 _flipped ? f.body : f.title,
                                 textAlign: TextAlign.center,
                                 style: _flipped
                                     ? Theme.of(context).textTheme.titleMedium
                                           ?.copyWith(height: 1.4)
                                     : Theme.of(context).textTheme.headlineSmall,
-                              ),
+                              )),
                               const SizedBox(height: 20),
                               Text(
                                 _flipped ? '' : tr('Tap to flip'),

@@ -101,11 +101,11 @@ class LessonPage extends ConsumerWidget {
                           style: Theme.of(context).textTheme.titleMedium,
                         ),
                         const SizedBox(height: 6),
-                        Text(
+                        Directionality(textDirection: TextDirection.ltr, child: Text(
                           f.body,
                           style: Theme.of(context).textTheme.bodyMedium
                               ?.copyWith(height: 1.45),
-                        ),
+                        )),
                       ],
                     ),
                   ),
