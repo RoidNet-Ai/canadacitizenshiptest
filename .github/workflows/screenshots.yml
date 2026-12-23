@@ -25,6 +25,7 @@ jobs:
       - run: flutter pub get
       - name: Capture and frame every language
         run: |
+          set -o pipefail
           set -e
           LANGS="${{ inputs.langs }}"
           if [ -z "$LANGS" ]; then LANGS="$(bash tool/app_langs.sh)"; fi
