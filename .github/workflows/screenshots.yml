@@ -30,6 +30,12 @@ jobs:
           LANGS="${{ inputs.langs }}"
           if [ -z "$LANGS" ]; then LANGS="$(bash tool/app_langs.sh)"; fi
           echo "languages: $LANGS"
+          # build_frames.py imports PIL, which is not on the runner image. The
+          # first real run of this workflow died here with ModuleNotFoundError:
+          # No module named 'PIL' - and until pipefail was added above, that
+          # failure exited 0 through tee and the step reported success over a
+          # frame build that never happened.
+          python3 -m pip install --quiet pillow"
           for LANG in $LANGS; do
             echo "::group::capture $LANG"
             flutter test test/screenshot_test.dart --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
